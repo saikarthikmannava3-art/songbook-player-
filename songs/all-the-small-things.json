@@ -1,0 +1,848 @@
+{
+ "songbook": 1,
+ "songs": [
+  {
+   "id": "all-the-small-things",
+   "order": 9,
+   "title": "All the Small Things",
+   "artist": "Blink-182",
+   "from": "Enema of the State (1999)",
+   "key": "C major",
+   "capo": 0,
+   "bpm": 148,
+   "beatsPerBar": 4,
+   "subdiv": 2,
+   "timeLabel": "4/4 · 8ths",
+   "rev": 1,
+   "practiceOnly": true,
+   "patterns": {
+    "full": {
+     "label": "Practice: eighth-note downstrokes, accent beat 1 (50%; practice placement, not recording)",
+     "s": "Dddddddd",
+     "src": {
+      "label": "JustinGuitar official lesson: C5, F5, G5, downstrokes, palm muting, octave embellishments",
+      "url": "https://www.justinguitar.com/songs/blink-182-all-the-small-things-chords-tabs-guitar-lesson-bs-809"
+     },
+     "conf": 50
+    },
+    "muted": {
+     "label": "Practice: same downstrokes with palm mute (50%; not recording-measured)",
+     "s": "Dddddddd",
+     "src": {
+      "label": "JustinGuitar official lesson: C5, F5, G5, downstrokes, palm muting, octave embellishments",
+      "url": "https://www.justinguitar.com/songs/blink-182-all-the-small-things-chords-tabs-guitar-lesson-bs-809"
+     },
+     "conf": 50
+    },
+    "hold": {
+     "label": "Practice: strike once, let ring (50%; simplified)",
+     "s": "D.......",
+     "src": {
+      "label": "Independent guitar transcription: two-note muted verse and layered intro; unverified against user's recording",
+      "url": "https://www.guitartabsexplorer.com/blink-182/all-the-small-things-tab"
+     },
+     "conf": 50
+    }
+   },
+   "strums": [],
+   "versions": {
+    "simple": {
+     "label": "Easy · power chords (Draft)",
+     "desc": "Two-note C5, F5 and G5; start slow, one chord per bar. Practice chart, not an exact recording transcription. 50% arrangement confidence; not release-qualified under existing Easy open-chord rule.",
+     "src": {
+      "label": "JustinGuitar official lesson: C5, F5, G5, downstrokes, palm muting, octave embellishments",
+      "url": "https://www.justinguitar.com/songs/blink-182-all-the-small-things-chords-tabs-guitar-lesson-bs-809"
+     },
+     "sections": [
+      {
+       "name": "Intro practice",
+       "bars": [
+        "C5",
+        "F5",
+        "G5",
+        "F5",
+        "C5",
+        "F5",
+        "G5",
+        "F5"
+       ],
+       "feel": "full"
+      },
+      {
+       "name": "Verse 1 practice",
+       "bars": [
+        "C5",
+        "G5",
+        "F5",
+        "G5",
+        "C5",
+        "G5",
+        "F5",
+        "G5",
+        "C5",
+        "G5",
+        "F5",
+        "G5",
+        "C5",
+        "G5",
+        "F5",
+        "G5"
+       ],
+       "feel": "muted"
+      },
+      {
+       "name": "Pre-chorus practice",
+       "bars": [
+        "C5",
+        "C5",
+        "G5",
+        "F5"
+       ],
+       "feel": "hold"
+      },
+      {
+       "name": "Chorus 1 practice",
+       "bars": [
+        "C5",
+        "C5",
+        "G5",
+        "F5",
+        "C5",
+        "C5",
+        "G5",
+        "F5"
+       ],
+       "feel": "full"
+      },
+      {
+       "name": "Instrumental practice",
+       "bars": [
+        "C5",
+        "F5",
+        "G5",
+        "F5",
+        "C5",
+        "F5",
+        "G5",
+        "F5"
+       ],
+       "feel": "full"
+      },
+      {
+       "name": "Verse 2 practice",
+       "bars": [
+        "C5",
+        "G5",
+        "F5",
+        "G5",
+        "C5",
+        "G5",
+        "F5",
+        "G5"
+       ],
+       "feel": "muted"
+      },
+      {
+       "name": "Pre-chorus 2 practice",
+       "bars": [
+        "C5",
+        "C5",
+        "G5",
+        "F5"
+       ],
+       "feel": "hold"
+      },
+      {
+       "name": "Chorus 2 practice",
+       "bars": [
+        "C5",
+        "C5",
+        "G5",
+        "F5",
+        "C5",
+        "C5",
+        "G5",
+        "F5"
+       ],
+       "feel": "full"
+      },
+      {
+       "name": "Bridge practice",
+       "bars": [
+        "C5",
+        "C5",
+        "F5",
+        "G5",
+        "C5",
+        "C5",
+        "F5",
+        "G5",
+        "C5",
+        "C5",
+        "F5",
+        "G5",
+        "C5",
+        "C5",
+        "F5",
+        "G5"
+       ],
+       "feel": "muted"
+      },
+      {
+       "name": "Final chorus practice",
+       "bars": [
+        "C5",
+        "C5",
+        "G5",
+        "F5",
+        "C5",
+        "C5",
+        "G5",
+        "F5",
+        "C5",
+        "C5",
+        "G5",
+        "F5",
+        "C5",
+        "C5",
+        "G5",
+        "F5"
+       ],
+       "feel": "full"
+      },
+      {
+       "name": "Ending practice",
+       "bars": [
+        "F5",
+        "C5"
+       ],
+       "feel": "hold"
+      }
+     ]
+    },
+    "intermediate": {
+     "label": "Intermediate · power chords (Draft)",
+     "desc": "Use the same practice harmony with palm-muted verse eighth notes and fuller three-note chorus shapes. 50% arrangement confidence; section timing not measured.",
+     "src": {
+      "label": "Independent guitar transcription: two-note muted verse and layered intro; unverified against user's recording",
+      "url": "https://www.guitartabsexplorer.com/blink-182/all-the-small-things-tab"
+     },
+     "sections": [
+      {
+       "name": "Intro practice",
+       "bars": [
+        "C5",
+        "F5",
+        "G5",
+        "F5",
+        "C5",
+        "F5",
+        "G5",
+        "F5"
+       ],
+       "feel": "full"
+      },
+      {
+       "name": "Verse 1 practice",
+       "bars": [
+        "C5",
+        "G5",
+        "F5",
+        "G5",
+        "C5",
+        "G5",
+        "F5",
+        "G5",
+        "C5",
+        "G5",
+        "F5",
+        "G5",
+        "C5",
+        "G5",
+        "F5",
+        "G5"
+       ],
+       "feel": "muted"
+      },
+      {
+       "name": "Pre-chorus practice",
+       "bars": [
+        "C5",
+        "C5",
+        "G5",
+        "F5"
+       ],
+       "feel": "hold"
+      },
+      {
+       "name": "Chorus 1 practice",
+       "bars": [
+        "C5",
+        "C5",
+        "G5",
+        "F5",
+        "C5",
+        "C5",
+        "G5",
+        "F5"
+       ],
+       "feel": "full"
+      },
+      {
+       "name": "Instrumental practice",
+       "bars": [
+        "C5",
+        "F5",
+        "G5",
+        "F5",
+        "C5",
+        "F5",
+        "G5",
+        "F5"
+       ],
+       "feel": "full"
+      },
+      {
+       "name": "Verse 2 practice",
+       "bars": [
+        "C5",
+        "G5",
+        "F5",
+        "G5",
+        "C5",
+        "G5",
+        "F5",
+        "G5"
+       ],
+       "feel": "muted"
+      },
+      {
+       "name": "Pre-chorus 2 practice",
+       "bars": [
+        "C5",
+        "C5",
+        "G5",
+        "F5"
+       ],
+       "feel": "hold"
+      },
+      {
+       "name": "Chorus 2 practice",
+       "bars": [
+        "C5",
+        "C5",
+        "G5",
+        "F5",
+        "C5",
+        "C5",
+        "G5",
+        "F5"
+       ],
+       "feel": "full"
+      },
+      {
+       "name": "Bridge practice",
+       "bars": [
+        "C5",
+        "C5",
+        "F5",
+        "G5",
+        "C5",
+        "C5",
+        "F5",
+        "G5",
+        "C5",
+        "C5",
+        "F5",
+        "G5",
+        "C5",
+        "C5",
+        "F5",
+        "G5"
+       ],
+       "feel": "muted"
+      },
+      {
+       "name": "Final chorus practice",
+       "bars": [
+        "C5",
+        "C5",
+        "G5",
+        "F5",
+        "C5",
+        "C5",
+        "G5",
+        "F5",
+        "C5",
+        "C5",
+        "G5",
+        "F5",
+        "C5",
+        "C5",
+        "G5",
+        "F5"
+       ],
+       "feel": "full"
+      },
+      {
+       "name": "Ending practice",
+       "bars": [
+        "F5",
+        "C5"
+       ],
+       "feel": "hold"
+      }
+     ]
+    },
+    "band": {
+     "label": "Advanced · technique study (Draft)",
+     "desc": "Same unaligned practice harmony; add octave embellishments and low F5 where appropriate using the lesson. Not a transcription of the layered original. 50% arrangement confidence.",
+     "src": {
+      "label": "JustinGuitar Songs video lesson (power chords 1:30, palm muting 2:35, rhythm 3:03, progression 3:28, play-through 5:08, intro 7:17, tone 14:25)",
+      "url": "https://www.youtube.com/watch?v=1-5CdAmGH4o"
+     },
+     "sections": [
+      {
+       "name": "Intro practice",
+       "bars": [
+        "C5",
+        "F5",
+        "G5",
+        "F5",
+        "C5",
+        "F5",
+        "G5",
+        "F5"
+       ],
+       "feel": "full"
+      },
+      {
+       "name": "Verse 1 practice",
+       "bars": [
+        "C5",
+        "G5",
+        "F5",
+        "G5",
+        "C5",
+        "G5",
+        "F5",
+        "G5",
+        "C5",
+        "G5",
+        "F5",
+        "G5",
+        "C5",
+        "G5",
+        "F5",
+        "G5"
+       ],
+       "feel": "muted"
+      },
+      {
+       "name": "Pre-chorus practice",
+       "bars": [
+        "C5",
+        "C5",
+        "G5",
+        "F5"
+       ],
+       "feel": "hold"
+      },
+      {
+       "name": "Chorus 1 practice",
+       "bars": [
+        "C5",
+        "C5",
+        "G5",
+        "F5",
+        "C5",
+        "C5",
+        "G5",
+        "F5"
+       ],
+       "feel": "full"
+      },
+      {
+       "name": "Instrumental practice",
+       "bars": [
+        "C5",
+        "F5",
+        "G5",
+        "F5",
+        "C5",
+        "F5",
+        "G5",
+        "F5"
+       ],
+       "feel": "full"
+      },
+      {
+       "name": "Verse 2 practice",
+       "bars": [
+        "C5",
+        "G5",
+        "F5",
+        "G5",
+        "C5",
+        "G5",
+        "F5",
+        "G5"
+       ],
+       "feel": "muted"
+      },
+      {
+       "name": "Pre-chorus 2 practice",
+       "bars": [
+        "C5",
+        "C5",
+        "G5",
+        "F5"
+       ],
+       "feel": "hold"
+      },
+      {
+       "name": "Chorus 2 practice",
+       "bars": [
+        "C5",
+        "C5",
+        "G5",
+        "F5",
+        "C5",
+        "C5",
+        "G5",
+        "F5"
+       ],
+       "feel": "full"
+      },
+      {
+       "name": "Bridge practice",
+       "bars": [
+        "C5",
+        "C5",
+        "F5",
+        "G5",
+        "C5",
+        "C5",
+        "F5",
+        "G5",
+        "C5",
+        "C5",
+        "F5",
+        "G5",
+        "C5",
+        "C5",
+        "F5",
+        "G5"
+       ],
+       "feel": "muted"
+      },
+      {
+       "name": "Final chorus practice",
+       "bars": [
+        "C5",
+        "C5",
+        "G5",
+        "F5",
+        "C5",
+        "C5",
+        "G5",
+        "F5",
+        "C5",
+        "C5",
+        "G5",
+        "F5",
+        "C5",
+        "C5",
+        "G5",
+        "F5"
+       ],
+       "feel": "full"
+      },
+      {
+       "name": "Ending practice",
+       "bars": [
+        "F5",
+        "C5"
+       ],
+       "feel": "hold"
+      }
+     ]
+    }
+   },
+   "notes": [
+    "DRAFT: approximate section exercises only. This chart is not aligned to the original recording. Use Practice mode; the official video is a separate listening reference.",
+    "The recording includes layered guitar parts; all three versions share the same simplified harmony. The advanced version is a technique study, not a complete original guitar transcription.",
+    "Start at 60–80 BPM, work toward 148 BPM only after clean changes. Reference tempo estimates disagree; measure your authorized audio before release.",
+    "For the pre-chorus Justin's community discusses holding C5 while other instruments change. The chart here is a harmony practice simplification, not exact guitar-part timing.",
+    "Grade 2 Module 12 techniques; Justin lists the song lesson under Grade 3.",
+    "Easy uses power chords at your request, so the existing open-chord-only gate remains failed. No gates have been bypassed."
+   ],
+   "sources": [
+    {
+     "label": "JustinGuitar official lesson: C5, F5, G5, downstrokes, palm muting, octave embellishments",
+     "url": "https://www.justinguitar.com/songs/blink-182-all-the-small-things-chords-tabs-guitar-lesson-bs-809"
+    },
+    {
+     "label": "Rock Out School: section-level chord chart (not recording-measured)",
+     "url": "https://www.rockoutschool.com/assets/ugc/docs/Blink_182_-_All_The_Small_Things_chords.pdf"
+    },
+    {
+     "label": "Independent guitar transcription: two-note muted verse and layered intro; unverified against user's recording",
+     "url": "https://www.guitartabsexplorer.com/blink-182/all-the-small-things-tab"
+    },
+    {
+     "label": "Tency Music licensed cover metadata: original key C, approximately 148 BPM",
+     "url": "https://www.tencymusic.com/music-licensing/blink-182/all-the-small-things.html"
+    },
+    {
+     "label": "Official artist recording (listen externally; not synchronized to this draft)",
+     "url": "https://www.youtube.com/watch?v=9Ht5RZpzPqw"
+    }
+   ],
+   "links": [
+    {
+     "label": "JustinGuitar official lesson: C5, F5, G5, downstrokes, palm muting, octave embellishments",
+     "url": "https://www.justinguitar.com/songs/blink-182-all-the-small-things-chords-tabs-guitar-lesson-bs-809"
+    },
+    {
+     "label": "JustinGuitar Songs video lesson (power chords 1:30, palm muting 2:35, rhythm 3:03, progression 3:28, play-through 5:08, intro 7:17, tone 14:25)",
+     "url": "https://www.youtube.com/watch?v=1-5CdAmGH4o"
+    },
+    {
+     "label": "Justin's lesson play-through (5:08)",
+     "url": "https://www.youtube.com/watch?v=1-5CdAmGH4o&t=308s"
+    },
+    {
+     "label": "Official artist recording (listen externally; not synchronized to this draft)",
+     "url": "https://www.youtube.com/watch?v=9Ht5RZpzPqw"
+    },
+    {
+     "label": "JustinGuitar palm muting",
+     "url": "https://www.justinguitar.com/guitar-lessons/palm-muting-bg-1203"
+    },
+    {
+     "label": "Photo: Wooblz!, CC BY-SA 3.0, Wikimedia Commons; unmodified source image",
+     "url": "https://commons.wikimedia.org/wiki/File:Blink-182_tour_picture.jpg"
+    },
+    {
+     "label": "CC BY-SA 3.0 license",
+     "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+   ],
+   "learning": {
+    "tuning": "E A D G B E",
+    "guitar": "Squier by Fender Debut Series Stratocaster SSS · Sunburst",
+    "pickup": "Position 1 — bridge",
+    "controls": "Volume 10 · Tone 1 10 · Tone 2 10 · no capo",
+    "guitarReason": "The bridge single coil gives a focused bright attack. Moderate gain and midrange keep fast muted notes distinct. These are personal practice presets, not studio settings.",
+    "amp": "BOSS Katana Mini 7W (original)",
+    "presets": [
+     {
+      "name": "Punk rock",
+      "mode": "Brown",
+      "gain": 7,
+      "volume": 2,
+      "bass": 5,
+      "middle": 7,
+      "treble": 6,
+      "delayTime": 0,
+      "delayLevel": 0
+     },
+     {
+      "name": "Crunch practice",
+      "mode": "Crunch",
+      "gain": 4,
+      "volume": 2,
+      "bass": 5,
+      "middle": 6,
+      "treble": 5,
+      "delayTime": 0,
+      "delayLevel": 0
+     },
+     {
+      "name": "Clean technique",
+      "mode": "Clean",
+      "gain": 2,
+      "volume": 2,
+      "bass": 5,
+      "middle": 5,
+      "treble": 5,
+      "delayTime": 0,
+      "delayLevel": 0
+     }
+    ],
+    "shapes": [
+     {
+      "name": "G5",
+      "string": 6,
+      "fret": 3
+     },
+     {
+      "name": "C5",
+      "string": 5,
+      "fret": 3
+     },
+     {
+      "name": "A5",
+      "string": 6,
+      "fret": 5
+     },
+     {
+      "name": "D5",
+      "string": 5,
+      "fret": 5
+     },
+     {
+      "name": "B5",
+      "string": 6,
+      "fret": 7
+     },
+     {
+      "name": "E5",
+      "string": 5,
+      "fret": 7
+     },
+     {
+      "name": "C5",
+      "string": 6,
+      "fret": 8
+     },
+     {
+      "name": "F5",
+      "string": 5,
+      "fret": 8
+     },
+     {
+      "name": "F5",
+      "string": 6,
+      "fret": 1
+     }
+    ],
+    "band": "Tom DeLonge (guitar/vocals), Mark Hoppus (bass/vocals), Travis Barker (drums). Album: Enema of the State, 1999.",
+    "techniques": [
+     "Two notes: finger 1 on root, finger 3 two frets higher on the adjacent thinner string. Three notes: add finger 4 on the next thinner string at the same fret as finger 3.",
+     "Root on string 5: touch low E lightly with the index fingertip; rest the index across unused treble strings without fretting them. Root on string 6: mute unused thinner strings with the index underside.",
+     "Palm muting: rest the picking-hand outer edge close to the saddles. Shift slightly toward the neck for a tighter sound; avoid silencing the notes. Release palm pressure for open ringing chords.",
+     "Downstrokes: keep wrist relaxed, small motion; count 1 & 2 & 3 & 4 &. Accentuate beat 1. The grid is a practice exercise, not verified studio strumming.",
+     "For a dead stroke, relax fretting pressure while touching the strings. Do not lift off completely."
+    ],
+    "exercises": [
+     {
+      "title": "Slow string switching",
+      "minutes": 3,
+      "text": "C5 (A3) → G5 (E3) → C5 (A3). One change every four beats at 60 BPM. Keep index finger near fret 3."
+     },
+     {
+      "title": "Slide and switch",
+      "minutes": 3,
+      "text": "C5 (A3) → F5 (A8) → G5 (E3) → F5 (E1). Try one change per bar. All are original drills, not exact riffs."
+     },
+     {
+      "title": "Palm mute and accents",
+      "minutes": 4,
+      "text": "Four bars of C5: first bar unmuted, second lightly palm-muted, third muted with beat 1 accented, fourth ringing. Use eight downstrokes per bar."
+     },
+     {
+      "title": "Progression practice",
+      "minutes": 5,
+      "text": "Practice the four-bar C5–G5–F5–G5 loop; start at 60–80 BPM. Increase 5 BPM only after three clean repetitions."
+     },
+     {
+      "title": "Scale study",
+      "minutes": 3,
+      "text": "Supplementary C major pentatonic, not taught as a scale in Justin's song lesson. Ascend and descend with alternating picking."
+     },
+     {
+      "title": "Lesson play-through",
+      "minutes": 5,
+      "text": "Use Justin's 5:08 play-through externally. Work on the song at your own pace; this draft has no audio sync."
+     }
+    ],
+    "scale": {
+     "title": "C major pentatonic — supplementary, not part of Justin’s song lesson",
+     "notes": [
+      "C",
+      "D",
+      "E",
+      "G",
+      "A"
+     ],
+     "strings": [
+      {
+       "name": "A",
+       "positions": [
+        {
+         "f": 3,
+         "n": "C",
+         "finger": 1
+        },
+        {
+         "f": 5,
+         "n": "D",
+         "finger": 3
+        }
+       ]
+      },
+      {
+       "name": "D",
+       "positions": [
+        {
+         "f": 2,
+         "n": "E",
+         "finger": 1
+        },
+        {
+         "f": 5,
+         "n": "G",
+         "finger": 4
+        }
+       ]
+      },
+      {
+       "name": "G",
+       "positions": [
+        {
+         "f": 2,
+         "n": "A",
+         "finger": 1
+        },
+        {
+         "f": 5,
+         "n": "C",
+         "finger": 4
+        }
+       ]
+      }
+     ],
+     "ascending": "A3 A5 D2 D5 G2 G5",
+     "descending": "G5 G2 D5 D2 A5 A3"
+    },
+    "riff": {
+     "title": "Original transition exercise (not the song riff)",
+     "text": "Alternate C5 and G5 for four beats each; play each power chord twice, then pause and switch. Use the Justin lesson at 7:17 for the actual intro riff.",
+     "tab": [
+      "e|----------------|",
+      "B|----------------|",
+      "G|--5---5---------|",
+      "D|--5---5---5---5-|",
+      "A|--3---3---5---5-|",
+      "E|----------3---3-|"
+     ]
+    }
+   },
+   "qa": {
+    "g1": true,
+    "g2": false,
+    "g3": false,
+    "g4": false,
+    "g5": false,
+    "g6": false,
+    "g7": false,
+    "g8": false,
+    "g9": false,
+    "release_ok": false,
+    "disputed": "Independent references agree on C/F/G harmony but differ on exact intro voicings, tempo and the pre-chorus guitar hold. No authorized local recording, stems, lyrics sheet or measured section map is available. Practice-only chart; no measured scores."
+   }
+  }
+ ]
+}

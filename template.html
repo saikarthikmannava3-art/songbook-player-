@@ -1,4 +1,25 @@
-<title>Katha's Songbook Player</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Songbook"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0e1320"><link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png"><link rel="icon" href="images/icons/icon-512.png"><link rel="manifest" href="manifest.webmanifest"><style>[hidden]:not([hidden=until-found i]){display:none!important}img{max-width:100%}.coach .crow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:6px 0}
+.coach .clab{font-size:12px;color:var(--muted);min-width:70px}
+.coach .cvol{width:120px}
+.chips.ts button{font-family:var(--mono)}
+.slots small.beat{color:var(--fg);font-weight:700}
+.slots small.now{color:var(--accent);font-weight:700}
+.callrow{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:10px;font:700 13px var(--mono)}
+.callrow i{font-style:normal;color:var(--muted);font-weight:400}
+.callrow span{padding:3px 7px;border-radius:6px;border:1px solid var(--line);background:var(--bg)}
+.callrow span.acc{border-color:var(--fg)}
+.callrow span.ghost{opacity:.45;font-weight:400;border-style:dashed}
+.callrow span.now{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);opacity:1;transform:scale(1.1)}
+.vcap{font:800 40px var(--mono);color:var(--fg);letter-spacing:.5px;min-height:48px;flex:1;text-align:center}
+.drill .dstage .dnow{flex-direction:row;align-items:center;flex-wrap:wrap}
+.vcap.count{color:var(--accent)}
+.vcap.ghost{opacity:.45}
+.slots.lane b{font:800 13px var(--mono);text-align:center;min-height:16px;color:var(--muted)}
+.slots.lane b.chg{border-bottom:2px solid currentColor}
+.slots.lane b.now{text-decoration:underline}
+.dnow .big.flash{animation:chgflash .45s ease-out}
+@keyframes chgflash{0%{transform:scale(1.25);text-shadow:0 0 18px currentColor}100%{transform:scale(1)}}
+</style><title>Katha's Songbook Player</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@500;700&display=swap">
 <style>
@@ -431,28 +452,7 @@ body.live-on .livetab{display:none}
 .empty{text-align:center;padding:40px 16px;color:var(--muted)}
 @media (max-width:560px){.pickers{grid-template-columns:1fr}.chart section{grid-template-columns:1fr;gap:6px}.slots i{width:26px}#clock{font-size:16px}}
 @media (prefers-reduced-motion:reduce){.ccard{transition:none}}
-.coach .crow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:6px 0}
-.coach .clab{font-size:12px;color:var(--muted);min-width:70px}
-.coach .cvol{width:120px}
-.chips.ts button{font-family:var(--mono)}
-.slots small.beat{color:var(--fg);font-weight:700}
-.slots small.now{color:var(--accent);font-weight:700}
-.callrow{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:10px;font:700 13px var(--mono)}
-.callrow i{font-style:normal;color:var(--muted);font-weight:400}
-.callrow span{padding:3px 7px;border-radius:6px;border:1px solid var(--line);background:var(--bg)}
-.callrow span.acc{border-color:var(--fg)}
-.callrow span.ghost{opacity:.45;font-weight:400;border-style:dashed}
-.callrow span.now{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);opacity:1;transform:scale(1.1)}
-.vcap{font:800 40px var(--mono);color:var(--fg);letter-spacing:.5px;min-height:48px;flex:1;text-align:center}
-.drill .dstage .dnow{flex-direction:row;align-items:center;flex-wrap:wrap}
-.vcap.count{color:var(--accent)}
-.vcap.ghost{opacity:.45}
-.slots.lane b{font:800 13px var(--mono);text-align:center;min-height:16px;color:var(--muted)}
-.slots.lane b.chg{border-bottom:2px solid currentColor}
-.slots.lane b.now{text-decoration:underline}
-.dnow .big.flash{animation:chgflash .45s ease-out}
-@keyframes chgflash{0%{transform:scale(1.25);text-shadow:0 0 18px currentColor}100%{transform:scale(1)}}
-</style>
+</style></head><body>
 
 <aside class="dash" id="dash" aria-label="Songs, tuner and guitar course">
   <div class="dhead"><h2>🎸 My guitar</h2><button class="dclose" id="dashClose" type="button" title="Hide this panel">✕</button></div>
@@ -528,6 +528,7 @@ const SONGS=/*SONGS*/[];
 const SONG_AUDIO=/*AUDIO*/{};   // song files built into this copy (local copy only)
 // ---------- chord shapes (low E → high e; -1 muted, 0 open) ----------
 const SHAPES={
+ F5:[1,3,3,-1,-1,-1],Bb5:[-1,1,3,3,-1,-1],Ab5:[4,6,6,-1,-1,-1],Db5:[-1,4,6,6,-1,-1],
  A:[-1,0,2,2,2,0],Am:[-1,0,2,2,1,0],Gsus2:[3,-1,0,2,3,3],A7:[-1,0,2,0,2,0],Am7:[-1,0,2,0,1,0],Asus2:[-1,0,2,2,0,0],Asus4:[-1,0,2,2,3,0],
  B7:[-1,2,1,2,0,2],Bm:[-1,2,4,4,3,2],Bb:[-1,1,3,3,3,1],B:[-1,2,4,4,4,2],
  C:[-1,3,2,0,1,0],"C/G":[3,3,2,0,1,0],Csus2:[-1,3,0,0,3,3],C7:[-1,3,2,3,1,0],Cadd9:[-1,3,2,0,3,0],Cmaj7:[-1,3,2,0,0,0],
@@ -626,11 +627,63 @@ function dropAudio(){fileAn=null;if(au){au.pause();try{URL.revokeObjectURL(au.sr
 function choose(id){
   const s=songs.find(x=>x.id===id);if(!s)return;
   building=false;locks=[];loopSec=null;mapping=null;tapMode=false;loadSeq++;hearHist=[];pause();dropAudio();if(LS.env)LS.env=[];pOff=0;cur=s;store.set("songbook-last",id);loadTune(s);
-  mode=SONG_AUDIO[s.id]?"file":(s.youtube?"tab":"practice");
+  mode=s.practiceOnly?"practice":(SONG_AUDIO[s.id]?"file":(s.youtube?"tab":"practice"));
   renderShelf();renderSong();if(cur.startSection&&mode!=="file"){pOff=songStart();paint(true);}autoConnect(id);
 }
 
 // ---------- render ----------
+
+const electricPresets={"three-little-birds":[2,10,10,9,"Clean",3,2,4,5,7,0,0,"Reggae: crisp offbeat chops with a lean bass and no echo."],"perfect":[4,10,8,9,"Clean",2,2,5,4,6,3,2,"Gentle 6/8 ballad: glassy paired pickups, ringing chords and a little ambience."],"sunflower":[4,10,7,8,"Clean",2,2,6,4,5,3,2,"Relaxed pop: rounded lows and softened highs for syncopated strums."],"7-years":[5,10,8,10,"Clean",2,2,5,5,6,3,1,"Piano-led pop: warm neck tone, clear open chords and restrained echo."],"parvati":[4,10,8,10,"Clean",2,2,5,5,6,3,2,"Devotional acoustic-style rhythm: clear held chords and muted accents with gentle ambience."],"nalone-pongenu":[4,10,9,10,"Clean",2,2,5,4,6,3,2,"Melodic film ballad: glassy ringing chords and light lead phrases."],"nenu-nuvvantu":[5,10,8,10,"Clean",2,2,5,5,6,3,2,"Romantic film pop: warm minor chords and expressive picking."],"the-nights":[2,10,10,9,"Clean",3,2,4,5,7,2,1,"Folk-pop: bright attack for energetic strumming; let chorus chords ring."]};
+const electricEasy=["Clean",2,2,5,5,5,0,0];
+const electricGenres={"Acoustic":[4,"Clean",2,2,5,5,5,0,0],"Reggae":[2,"Clean",3,2,4,5,7,0,0],"Pop":[4,"Clean",2,2,6,4,5,3,2],"Blues":[5,"Crunch",4,2,5,6,5,2,1],"Jazz":[5,"Clean",2,2,6,5,3,0,0],"Funk":[2,"Clean",3,2,4,5,7,0,0],"Rock":[1,"Crunch",6,2,5,6,6,2,1],"Hard Rock":[1,"Brown",6,2,5,6,6,2,1],"Metal":[1,"Brown",8,2,6,4,6,0,0]};
+function electricSection(s){
+ const d=el("details","sub");d.id="electricSetup";d.open=store.get("sb-electric-open",false);d.addEventListener("toggle",()=>store.set("sb-electric-open",d.open));d.append(el("summary",null,"Electric Guitar & Amp Settings"));
+ const root=el("div");root.style.cssText="display:grid;gap:12px;padding:12px 0;min-width:0";d.append(root);
+ const p=s.electric?[s.electric.pickup,s.electric.volume,s.electric.tone1,s.electric.tone2,...s.electric.sections["Distorted chorus"],"Bridge pickup gives attack; Brown mode approximates grunge distortion without pedals. Single coils can hum; mute unused strings and reduce gain if noisy. The original clean modulation chorus cannot be reproduced by delay alone."]:Object.hasOwn(electricPresets,s.id)?electricPresets[s.id]:[4,10,8,10,...electricEasy,"General clean practice fallback for a new song; adjust by ear."];
+ const names=["","Bridge","Bridge + Middle","Middle","Middle + Neck","Neck"],active=[[],["Bridge"],["Bridge","Middle"],["Middle"],["Middle","Neck"],["Neck"]];
+ const modes=el("div","seg");root.append(el("p","vdesc","Practice presets, not original studio settings. Set the physical controls manually. Begin with amp volume at zero and raise gently."),modes);
+ const body=el("div");root.append(body);
+ const chip=(label,on)=>{const q=el("span","pill",label);if(on){q.style.background="var(--accent)";q.style.color="var(--accent-ink)";q.style.fontWeight="bold"}return q};
+ const controls=(labels,values,why)=>{const grid=el("div");grid.style.cssText="display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:8px";labels.forEach((label,i)=>{const cell=el("div");cell.style.cssText="border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center;min-width:0";const dial=el("div");dial.setAttribute("aria-hidden","true");dial.style.cssText="width:48px;height:48px;margin:6px auto;border:2px solid var(--muted);border-radius:50%;background:var(--sunk);position:relative;transform:rotate("+(-135+27*values[i])+"deg)";const mark=el("div");mark.style.cssText="position:absolute;top:3px;left:calc(50% - 2px);width:4px;height:15px;background:var(--accent);border-radius:2px";dial.append(mark);cell.append(el("b",null,label),dial,el("b",null,values[i]+"/10"),el("p","vdesc",why[i]));grid.append(cell)});return grid};
+ const link=(label,url)=>{const a=el("a",null,label);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a};
+ let ampSection=store.get("sb-amp-part-"+s.id,"Distorted chorus");
+ function draw(){const easy=store.get("sb-electric-easy",false);modes.replaceChildren();[["Easy Setup",true],["Song-Specific Setup",false]].forEach(([label,v])=>{const b=el("button",null,label);b.type="button";b.setAttribute("aria-pressed",String(easy===v));b.onclick=()=>{store.set("sb-electric-easy",v);draw()};modes.append(b)});
+ body.replaceChildren();body.append(el("h3",null,"Squier Debut Stratocaster · Sunburst SSS"),el("p",null,"Tuning: "+(Array.isArray(s.tuning)?s.tuning.join(" – "):s.tuning||"E A D G B E (standard, assumed if unspecified)")+" · Capo: "+(s.capo==null?"not specified":Number(s.capo)===0?"none":s.capo)));
+ const pickups=el("div","seg");["Neck","Middle","Bridge"].forEach(n=>pickups.append(chip(n,active[p[0]].includes(n))));body.append(el("p",null,"Selector position "+p[0]+" — "+names[p[0]]),pickups);
+ const selector=el("div","seg");selector.style.marginTop="8px";for(let i=1;i<=5;i++)selector.append(chip(String(i),i===p[0]));body.append(selector,controls(["Volume","Tone 1","Tone 2"],p.slice(1,4),["Full input signal","Set neck tone; wiring may vary","Set second tone; test active pickup"]));
+ const a=easy?electricEasy:s.electric?(s.electric.sections[ampSection]||s.electric.sections["Distorted chorus"]):p.slice(4,12);body.append(el("h3",null,"BOSS Katana Mini · original 7W"));if(s.electric&&!easy){const parts=el("div","seg");Object.keys(s.electric.sections).forEach(n=>{const b=el("button",null,n);b.type="button";b.setAttribute("aria-pressed",String(n===ampSection));b.onclick=()=>{ampSection=n;store.set("sb-amp-part-"+s.id,n);draw()};parts.append(b)});body.append(parts,el("p","vdesc","Manual switch: Clean for verse/pre-chorus; Brown for loud intro, chorus, bridge and solo. Lower volume before switching; set by ear."));}
+ const row=el("div","seg");["Clean","Crunch","Brown"].forEach(n=>row.append(chip(n,n===a[0])));body.append(row,controls(["Gain","Volume","Bass","Middle","Treble","Delay Time","Delay Level"],a.slice(1),[a[0]==="Brown"?"High gain for saturated grunge":a[1]<=2?"Low drive for clean chords":"Extra attack at moderate picking","Quiet home practice",a[3]<5?"Lean low end":a[3]>5?"Fuller low end":"Balanced low end",a[4]<5?"Less midrange congestion":"Chord body",a[5]>5?"Extra pick definition":"Controlled brightness",a[7]===0?"Inactive with delay off":"Short-to-moderate repeat spacing",a[7]===0?"No audible echo":"Subtle echo for depth"]),el("p","vdesc",p[12]),el("p","vdesc",easy?"Shared clean amp preset: leave the amp fixed between songs.":"Adjust EQ by ear; reduce treble if sharp or bass if boomy."));
+ body.append(link("Official BOSS product photos and controls ↗","https://www.boss.info/global/products/katana-mini/"),document.createElement("br"),link("Sunburst Debut model photos and specifications ↗","https://fenderfamily.co.za/catalogue/squier-electric-guitars/stratocaster-squier-electric-guitars/squier-debut-collection-stratocaster-electric-guitar-2-color-sunburst/"));
+ }
+ draw();
+ const guide=el("details","sub");guide.append(el("summary",null,"Guitar & Amp Learning Guide"));
+ const sections=[["SSS vs HSS","SSS has three single coils: bright and clear, sometimes noisy. HSS replaces the bridge with a humbucker for thicker, typically lower-hum high gain."],["Pickup positions","1 bridge: sharp; 2 bridge + middle: crisp; 3 middle: balanced; 4 middle + neck: glassy; 5 neck: warm."],["Guitar controls","Volume 0 mute, 5 quieter and possibly cleaner, 10 full. Tone knobs roll off highs: 0 dark, 5 mellow, 10 bright. Debut wiring listings differ: Tone 1 is commonly neck, Tone 2 may be middle or bridge depending on revision. Test each knob at each position before relying on a wiring diagram."],["Amp controls (0 / 5 / 10)","Gain: minimum drive / moderate / maximum drive; volume: minimum / louder / maximum (avoid high levels). Bass: thin / balanced starting point / thick; middle: scooped / balanced / prominent; treble: dark / balanced / bright. Delay time: shortest / medium / longest repeats. Delay level: off / noticeable / strongest. Actual response depends on mode."],["Modes","Clean: clear chords; Crunch: overdrive for blues and rock; Brown: high gain for heavy rock and metal."],["Standard tuning","Thick to thin: E2 A2 D3 G3 B3 E4. Tune before placing the capo, then recheck."],["Practice exercises","Play the same chord through all five positions. Compare tone knobs at 0, 5, 10 on each pickup. Set amp volume low, compare gain at 2 and 6 in each mode, then try delay level 0 versus 3. Change only one EQ knob at a time."]];
+ sections.forEach(([h,t])=>guide.append(el("h4",null,h),el("p",null,t)));
+ guide.append(el("h4",null,"Genre starting points"),el("p","vdesc","Pickup / mode / gain / volume / bass / middle / treble / delay time / delay level. Guitar volume 10; tone controls start at 8–10 (jazz: active tone 4–6)."));
+ Object.entries(electricGenres).forEach(([n,a])=>guide.append(el("p",null,n+": "+a.join(" / "))));
+ guide.append(link("BOSS official manual and specifications ↗","https://www.boss.info/global/products/katana-mini/support/"));root.append(guide);return d;
+}
+
+
+function renderPowerStudy(s){
+ const d=el("details","card");d.id="powerStudy";d.open=store.get("sb-power-study",false);d.addEventListener("toggle",()=>store.set("sb-power-study",d.open));d.append(el("summary",null,"Scales, Riffs & Techniques · Module 12"));
+ const paragraph=(h,t)=>d.append(el("h3",null,h),el("p",null,t));
+ paragraph("Nirvana · Kurt Cobain","Nevermind (1991). Cobain: vocals and guitar; Krist Novoselic: bass; Dave Grohl: drums. This is a supplemental practice guide, not an exact recording transcription.");
+ const credit=el("p","sources");const a=el("a",null,"Photo: P.B. Rage, Wikimedia Commons");a.href="https://commons.wikimedia.org/wiki/File:Kurt_Cobain.jpg";a.target="_blank";a.rel="noopener";const lic=el("a",null,"CC BY-SA 2.0");lic.href="https://creativecommons.org/licenses/by-sa/2.0/";lic.target="_blank";lic.rel="noopener";credit.append(a," · ",lic," · source image, displayed cropped by avatar");d.append(credit);
+ paragraph("Four power chords","Index finger (1) on root; ring (3) on fifth two frets higher; optional pinky (4) on octave. Two-finger variation omits octave. X means mute, not open. Diagram dots show the three-note version.");
+ const g=el("div");g.style.cssText="display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px";
+ for(const [name,root,string,fret] of [["F5","F",6,1],["Bb5","Bb",5,1],["Ab5","Ab",6,4],["Db5","Db",5,4]]){const box=el("div","sub");const shape=SHAPES[name];const two=shape.slice();two[8-string]=-1;box.append(el("b",null,name+" · root "+root+" · string "+string+", fret "+fret),diagram(name),el("p","vdesc","Three fingers: "+shape.map(x=>x<0?"X":x).join(" – ")+" · fingers "+(string===6?"1–3–4–X–X–X":"X–1–3–4–X–X")),el("p","vdesc","Two fingers: "+two.map(x=>x<0?"X":x).join(" – ")));g.append(box)}d.append(g);
+ paragraph("Muting and rhythm","For E-root shapes lightly touch higher strings with the index; for A-root shapes also touch low E with the index tip. Keep pressure light on muted strings. Palm mute near the bridge with the picking hand; release pressure for fretting-hand scratches. Keep the hand moving down/up in sixteenths. Learn actual accents from Justin's lesson.");
+ paragraph("Sections and tone switches","Intro starts clean then switches to distortion. Verse and pre-chorus: Clean, practice the two-note texture and dynamics. Chorus and bridge: Brown, firm attacks and clean mutes. Solo: Brown with subtle delay. The built-in delay is not a chorus/modulation effect.");
+ const scale=(name,allowed)=>{d.append(el("h3",null,name));const wrap=el("div");wrap.style.overflowX="auto";const table=el("table");table.style.cssText="width:100%;border-collapse:collapse;text-align:center;min-width:300px";const row=el("tr");["String / fret","1","2","3","4"].forEach(x=>row.append(el("th",null,x)));table.append(row);const pcs=["C","Db","D","Eb","E","F","Gb","G","Ab","A","Bb","B"];for(const [label,open] of [["1 e",4],["2 B",11],["3 G",7],["4 D",2],["5 A",9],["6 E",4]]){const tr=el("tr");tr.append(el("th",null,label));for(let fret=1;fret<=4;fret++){const n=pcs[(open+fret)%12],td=el("td",null,allowed.includes(n)?n+" ("+fret+")":"·");td.style.cssText="border:1px solid var(--line);padding:7px";if(n==="F"){td.style.background="var(--accent)";td.style.color="var(--accent-ink)";td.style.fontWeight="bold"}tr.append(td)}table.append(tr)}wrap.append(table);d.append(wrap,el("p","vdesc","F roots highlighted. Parentheses indicate suggested fingers 1–4, one finger per fret. Ascend from string 6 to 1, then reverse. These are supplementary scale drills, not Justin's solo tab."))};
+ scale("F minor pentatonic · F Ab Bb C Eb",["F","Ab","Bb","C","Eb"]);scale("F natural minor · F G Ab Bb C Db Eb",["F","G","Ab","Bb","C","Db","Eb"]);
+ paragraph("Solo practice","The solo restates the vocal melody. Guitar Club describes primarily F minor pentatonic with natural minor additions. Learn the actual phrasing from Justin's solo chapter and the linked slow tutorial. Sing a phrase, find it by ear, then practise small slides, controlled vibrato and bending to a target pitch. Do not substitute a scale run for the solo.");
+ const steps=["Learn four power chord shapes","Transition cleanly","Mute unused strings with the fretting hand","Practise muted rhythmic strums","Practise intro slowly","Switch to Brown and balance volume","Practise clean verse","Practise distorted chorus","Learn scales and solo","Play along after timing validation"];
+ d.append(el("h3",null,"Practice progression"));steps.forEach((label,i)=>{const l=el("label");l.style.cssText="display:flex;gap:8px;align-items:center;margin:5px 0";const cb=document.createElement("input");cb.type="checkbox";const k="sb-power-step-"+s.id+"-"+i;cb.checked=store.get(k,false);cb.onchange=()=>store.set(k,cb.checked);l.append(cb,el("span",null,(i+1)+". "+label));d.append(l)});
+ paragraph("Tempo ladder","Use the existing metronome and speed controls in Practice mode. Start 50–60 BPM, then 70, 85, 100 and 117 BPM once clean. Draft chart lengths are not aligned to the album or video.");
+ main.append(d);
+}
+
 function renderSong(){
   const s=cur;main.innerHTML="";const keepT=songT();
 
@@ -655,6 +708,7 @@ function renderSong(){
    qp.textContent=st.ok?("✓ Release quality · "+Math.round((st.q.top1||0)*100)+"% measured"):("⚠ Draft · missing: "+st.miss.join(", "));
    qp.title=QA_GATES.map(([k,l])=>(st.q[k]?"✓ ":"✗ ")+l).join("\n")+((st.q.rules||[]).length?"\n\nRules:\n• "+st.q.rules.join("\n• "):"")+(st.q.disputed?"\nDisputed: "+st.q.disputed:"");pills.appendChild(qp);}
   vc.appendChild(pills);
+  vc.appendChild(electricSection(s));
 
   const pk=el("div","pickers");
   const vw=el("div");vw.appendChild(el("p","label","Chord version"));const vs=el("div","seg");
@@ -840,6 +894,7 @@ function renderSong(){
   ($("warm")||vc).after(chart);{const lb=$("lyrBox");if(lb)stage.after(lb);}
   {const wm=$("warm");if(wm){info.className="sub";const sm=wm.querySelector(":scope>summary");sm.after(info);if(ytBox)sm.after(ytBox);}else{chart.after(info);if(ytBox)vc.appendChild(ytBox);}}
 
+  if(s.id==="smells-like-teen-spirit")renderPowerStudy(s);
   // wire
   $("play").addEventListener("click",()=>isPlaying()?pause():play());
   $("restart").addEventListener("click",restart);
@@ -1335,7 +1390,7 @@ const NOTE={C:0,"C#":1,Db:1,D:2,"D#":3,Eb:3,E:4,F:5,"F#":6,Gb:6,G:7,"G#":8,Ab:8,
 function chordPCs(name){
   const [main,bass]=String(name).split("/");const m=main.match(/^([A-G][#b]?)(.*)$/);if(!m)return null;
   const r=NOTE[m[1]],q=m[2];let iv=/^m(?!aj)/.test(q)?[0,3,7]:[0,4,7];
-  if(/dim/.test(q))iv=[0,3,6];if(/aug|\+/.test(q))iv=[0,4,8];
+  if(q==="5")iv=[0,7];if(/dim/.test(q))iv=[0,3,6];if(/aug|\+/.test(q))iv=[0,4,8];
   if(/sus2/.test(q))iv=[0,2,7];if(/sus4|sus(?!2)/.test(q))iv=[0,5,7];
   if(/maj7/.test(q))iv.push(11);else if(/7/.test(q))iv.push(10);
   if(/add9|add2|(?<!d)9/.test(q))iv.push(2);if(/6/.test(q))iv.push(9);
@@ -1765,7 +1820,7 @@ async function renderSongbook(){
 
 
 // ---------- 👤 artist photos (Wikimedia Commons, see images/artists/CREDITS.json) · tap a photo to use your own ----------
-const ARTIST_IMG={"Lukas Graham": {"src": "images/artists/lukas-graham.jpg", "credit": "Warner Music New Zealand, CC BY 3.0 · Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:Lukas_Forchhammer.jpg"}, "Ed Sheeran": {"src": "images/artists/ed-sheeran.jpg", "credit": "Greg Williams, CC BY 3.0 · Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_-_2017_Press_(cropped).jpg"}, "Post Malone": {"src": "images/artists/post-malone.jpg", "credit": "Toglenn, CC BY-SA 4.0 · Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:Post_Malone_2018_(cropped).jpg"}, "Swae Lee": {"src": "images/artists/swae-lee.jpg", "credit": "Icebox, CC BY 3.0 · Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:Swae_Lee_(2019).png"}, "Bob Marley": {"src": "images/artists/bob-marley.jpg", "credit": "Public domain · Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:Bob_Marley_circa_1976_(cropped).jpg"}, "Harris Jayaraj": {"src": "images/artists/harris-jayaraj.jpg", "credit": "Silverscreen Media Inc., CC BY-SA 3.0 · Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:Harris_Jayaraj_at_Gethu_Audio_Launch_(cropped).jpg"}, "Avicii": {"src": "images/artists/avicii.jpg", "credit": "The Perfect World Foundation, CC BY 3.0 · Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:Avicii_2014_003cr.jpg"}};
+const ARTIST_IMG={"Nirvana":{src:"https://upload.wikimedia.org/wikipedia/commons/3/35/Kurt_Cobain.jpg",credit:"P.B. Rage · CC BY-SA 2.0 · Wikimedia Commons",url:"https://commons.wikimedia.org/wiki/File:Kurt_Cobain.jpg"},"Lukas Graham": {"src": "images/artists/lukas-graham.jpg", "credit": "Warner Music New Zealand, CC BY 3.0 · Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:Lukas_Forchhammer.jpg"}, "Ed Sheeran": {"src": "images/artists/ed-sheeran.jpg", "credit": "Greg Williams, CC BY 3.0 · Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:Ed_Sheeran_-_2017_Press_(cropped).jpg"}, "Post Malone": {"src": "images/artists/post-malone.jpg", "credit": "Toglenn, CC BY-SA 4.0 · Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:Post_Malone_2018_(cropped).jpg"}, "Swae Lee": {"src": "images/artists/swae-lee.jpg", "credit": "Icebox, CC BY 3.0 · Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:Swae_Lee_(2019).png"}, "Bob Marley": {"src": "images/artists/bob-marley.jpg", "credit": "Public domain · Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:Bob_Marley_circa_1976_(cropped).jpg"}, "Harris Jayaraj": {"src": "images/artists/harris-jayaraj.jpg", "credit": "Silverscreen Media Inc., CC BY-SA 3.0 · Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:Harris_Jayaraj_at_Gethu_Audio_Launch_(cropped).jpg"}, "Avicii": {"src": "images/artists/avicii.jpg", "credit": "The Perfect World Foundation, CC BY 3.0 · Wikimedia Commons", "url": "https://commons.wikimedia.org/wiki/File:Avicii_2014_003cr.jpg"}};
 const artistList=s=>String((s&&s.artist)||"").split(/\s*(?:,|&| and | feat\.? | ft\.? | x )\s*/i).map(x=>x.trim()).filter(Boolean);
 const artistSlug=n=>n.toLowerCase().replace(/[^a-z0-9]+/g,"-");
 function artistAvatar(name,size,editable){
@@ -2809,3 +2864,4 @@ $("dashTab").addEventListener("click",()=>toggleDash(true));$("dashClose").addEv
 toggleDash(store.get("sb-dash-open",innerWidth>=1100));renderDash();renderTuner();renderCloudStatus();
 (()=>{const last=store.get("songbook-last",null);choose((songs.find(s=>s.id===last)||songs[0]).id);})();
 </script>
+</body></html>

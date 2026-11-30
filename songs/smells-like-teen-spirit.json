@@ -1,0 +1,1008 @@
+{
+  "songbook": 1,
+  "songs": [
+    {
+      "id": "smells-like-teen-spirit",
+      "order": 9,
+      "rev": 1,
+      "title": "Smells Like Teen Spirit",
+      "artist": "Nirvana",
+      "from": "Nevermind (1991) · Kurt Cobain, Krist Novoselic, Dave Grohl",
+      "key": "F minor (standard tuning, no capo)",
+      "tuning": "E A D G B E",
+      "capo": 0,
+      "bpm": 117,
+      "beatsPerBar": 4,
+      "subdiv": 4,
+      "timeLabel": "4/4 · 16ths",
+      "length": "5:01 (album; video edit shorter)",
+      "firstBeat": 0,
+      "practiceOnly": true,
+      "youtube": "https://www.youtube.com/watch?v=hTWKbfoikeg",
+      "links": [
+        {
+          "label": "JustinGuitar official lesson",
+          "url": "https://www.youtube.com/watch?v=2GlvsdC9Czk"
+        },
+        {
+          "label": "Official Nirvana video (not synced to draft chart)",
+          "url": "https://www.youtube.com/watch?v=hTWKbfoikeg"
+        },
+        {
+          "label": "Guitar tab play-along",
+          "url": "https://www.youtube.com/watch?v=lAuIWGsVgg4"
+        },
+        {
+          "label": "Solo lesson at three speeds",
+          "url": "https://goodguitarist.com/youtube-post/guitar-solo-smells-like-teen-spirit-guitar-tutorial/"
+        }
+      ],
+      "patterns": {
+        "ring": {
+          "label": "Practice only: one down per chord/bar",
+          "s": "D...............",
+          "src": {
+            "label": "User-requested slow transition exercise"
+          }
+        },
+        "mid": {
+          "label": "Practice only: down on beats 1 and 3",
+          "s": "D.......D.......",
+          "src": {
+            "label": "User-requested beginner transition exercise"
+          }
+        },
+        "full": {
+          "label": "Practice only: continuous muted sixteenths",
+          "s": "Xxxxxxxxxxxxxxxx",
+          "src": {
+            "label": "Riff Quest: continuous sixteenth motion and muted scratches",
+            "url": "https://riff.quest/song-library/smells-like-teen-spirit"
+          }
+        }
+      },
+      "strums": [
+        {
+          "label": "Practice exercise — one down per chord (not recording rhythm)",
+          "s": "D.......D.......",
+          "src": {
+            "label": "User-requested slow power-chord transition practice"
+          }
+        },
+        {
+          "label": "Practice exercise — muted sixteenths (not original accents)",
+          "s": "Xxxxxxxxxxxxxxxx",
+          "src": {
+            "label": "Riff Quest technique guide",
+            "url": "https://riff.quest/song-library/smells-like-teen-spirit"
+          }
+        }
+      ],
+      "versions": {
+        "simple": {
+          "label": "Easy · power-chord drill (draft)",
+          "desc": "One power chord per bar, deliberately slower than the recording. Not an open-chord arrangement. Use Practice mode only.",
+          "src": {
+            "label": "User-provided chord shapes + Guitar Kitchen",
+            "url": "https://www.guitarkitchen.com/guitar-lessons/rock/learning-to-play-smells-like-teen-spirit-by-nirvana/"
+          },
+          "sections": [
+            {
+              "name": "Intro — clean, then Brown",
+              "feel": "mid",
+              "bars": [
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5"
+              ]
+            },
+            {
+              "name": "Verse 1 — Clean; two-note figure separately",
+              "feel": "ring",
+              "bars": [
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5"
+              ]
+            },
+            {
+              "name": "Pre-chorus — Clean; build",
+              "feel": "ring",
+              "bars": [
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5"
+              ]
+            },
+            {
+              "name": "Chorus 1 — Brown",
+              "feel": "full",
+              "bars": [
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5"
+              ]
+            },
+            {
+              "name": "Bridge — Brown; riff lesson separately",
+              "feel": "full",
+              "bars": [
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5"
+              ]
+            },
+            {
+              "name": "Verse 2 — Clean",
+              "feel": "ring",
+              "bars": [
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5"
+              ]
+            },
+            {
+              "name": "Pre-chorus 2 — Clean",
+              "feel": "ring",
+              "bars": [
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5"
+              ]
+            },
+            {
+              "name": "Chorus 2 — Brown",
+              "feel": "full",
+              "bars": [
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5"
+              ]
+            },
+            {
+              "name": "Bridge 2 — Brown",
+              "feel": "full",
+              "bars": [
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5"
+              ]
+            },
+            {
+              "name": "Solo — Brown; melody lesson separately",
+              "feel": "mid",
+              "bars": [
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5"
+              ]
+            },
+            {
+              "name": "Verse 3 — Clean",
+              "feel": "ring",
+              "bars": [
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5"
+              ]
+            },
+            {
+              "name": "Pre-chorus 3 — Clean",
+              "feel": "ring",
+              "bars": [
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5"
+              ]
+            },
+            {
+              "name": "Final chorus / outro — Brown",
+              "feel": "full",
+              "bars": [
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5",
+                "F5",
+                "Bb5",
+                "Ab5",
+                "Db5"
+              ]
+            }
+          ]
+        },
+        "intermediate": {
+          "label": "Intermediate · rhythm scaffold (draft)",
+          "desc": "Two chords per bar for the core progression. Verse bars represent harmony, not the original two-note guitar part; section lengths are practice placeholders.",
+          "src": {
+            "label": "Guitoro core progression + Guitar Kitchen",
+            "url": "https://guitoro.com/songs/smells-like-teen-spirit-nirvana/?v=teen-spirit-riff"
+          },
+          "sections": [
+            {
+              "name": "Intro — clean, then Brown",
+              "feel": "mid",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Verse 1 — Clean; two-note figure separately",
+              "feel": "ring",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Pre-chorus — Clean; build",
+              "feel": "ring",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Chorus 1 — Brown",
+              "feel": "full",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Bridge — Brown; riff lesson separately",
+              "feel": "full",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Verse 2 — Clean",
+              "feel": "ring",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Pre-chorus 2 — Clean",
+              "feel": "ring",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Chorus 2 — Brown",
+              "feel": "full",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Bridge 2 — Brown",
+              "feel": "full",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Solo — Brown; melody lesson separately",
+              "feel": "mid",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Verse 3 — Clean",
+              "feel": "ring",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Pre-chorus 3 — Clean",
+              "feel": "ring",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Final chorus / outro — Brown",
+              "feel": "full",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            }
+          ]
+        },
+        "band": {
+          "label": "Advanced · section technique scaffold (draft)",
+          "desc": "Same harmonic scaffold; use the separate verse, bridge and solo tutorials for actual parts. Not a note-for-note chart or synchronized arrangement.",
+          "src": {
+            "label": "JustinGuitar official lesson (progression and technique; exact strokes not independently checked)",
+            "url": "https://www.youtube.com/watch?v=2GlvsdC9Czk"
+          },
+          "sections": [
+            {
+              "name": "Intro — clean, then Brown",
+              "feel": "mid",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Verse 1 — Clean; two-note figure separately",
+              "feel": "ring",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Pre-chorus — Clean; build",
+              "feel": "ring",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Chorus 1 — Brown",
+              "feel": "full",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Bridge — Brown; riff lesson separately",
+              "feel": "full",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Verse 2 — Clean",
+              "feel": "ring",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Pre-chorus 2 — Clean",
+              "feel": "ring",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Chorus 2 — Brown",
+              "feel": "full",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Bridge 2 — Brown",
+              "feel": "full",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Solo — Brown; melody lesson separately",
+              "feel": "mid",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Verse 3 — Clean",
+              "feel": "ring",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Pre-chorus 3 — Clean",
+              "feel": "ring",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            },
+            {
+              "name": "Final chorus / outro — Brown",
+              "feel": "full",
+              "bars": [
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5",
+                "F5 Bb5",
+                "Ab5 Db5"
+              ]
+            }
+          ]
+        }
+      },
+      "notes": [
+        "DRAFT: all section lengths are exercise placeholders. Do not synchronize this chart with a recording until measured alignment passes.",
+        "117 BPM is a published reference, not a measured tempo from your audio. Begin at 50–60 BPM and progress to 117.",
+        "Original verse is a clean two-note figure; chorus uses distorted power chords and muted strokes. The Mini has delay, not modulation chorus.",
+        "The original solo echoes the vocal melody; F minor pentatonic plus natural minor notes are useful, not a complete transcription.",
+        "No copyrighted lyrics, audio or tabs bundled. Load authorized personal files; backing and timing gates remain pending."
+      ],
+      "sources": [
+        {
+          "label": "JustinGuitar official lesson (progression and technique; exact strokes not independently checked)",
+          "url": "https://www.youtube.com/watch?v=2GlvsdC9Czk"
+        },
+        {
+          "label": "Guitar Kitchen: chord root positions, verse and bridge",
+          "url": "https://www.guitarkitchen.com/guitar-lessons/rock/learning-to-play-smells-like-teen-spirit-by-nirvana/"
+        },
+        {
+          "label": "Guitoro: standard tuning and progression",
+          "url": "https://guitoro.com/songs/smells-like-teen-spirit-nirvana/?v=teen-spirit-riff"
+        },
+        {
+          "label": "Hooktheory: F minor / 117 BPM",
+          "url": "https://www.hooktheory.com/theorytab/view/nirvana/smells-like-teen-spirit"
+        },
+        {
+          "label": "Guitar Club: solo scale analysis",
+          "url": "https://www.guitarclub.io/blog/smells-like-teen-spirit-guitar-lesson-nirvana"
+        },
+        {
+          "label": "Official music video",
+          "url": "https://www.youtube.com/watch?v=hTWKbfoikeg"
+        }
+      ],
+      "qa": {
+        "g1": true,
+        "g2": true,
+        "g3": false,
+        "g4": false,
+        "g5": false,
+        "g6": false,
+        "g7": false,
+        "g8": false,
+        "g9": false,
+        "disputed": "Electric beginner power chords conflict with existing open-chord-only gate. Practice patterns and section counts not validated; do not release as synchronized chart."
+      },
+      "electric": {
+        "pickup": 1,
+        "volume": 10,
+        "tone1": 10,
+        "tone2": 10,
+        "sections": {
+          "Clean verse": [
+            "Clean",
+            3,
+            2,
+            5,
+            5,
+            6,
+            0,
+            0
+          ],
+          "Distorted chorus": [
+            "Brown",
+            7,
+            2,
+            6,
+            6,
+            5,
+            0,
+            0
+          ],
+          "Solo": [
+            "Brown",
+            7,
+            2,
+            5,
+            7,
+            6,
+            3,
+            1
+          ]
+        }
+      }
+    }
+  ]
+}

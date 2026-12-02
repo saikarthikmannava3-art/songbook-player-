@@ -2863,5 +2863,57 @@ $("dashTab").addEventListener("click",()=>toggleDash(true));$("dashClose").addEv
 [["secTuner",true],["secCourse",true],["secSongs",true]].forEach(([id,d])=>{const e=$(id);e.open=store.get("sb-"+id,d);e.addEventListener("toggle",()=>{store.set("sb-"+id,e.open);if(id==="secTuner"&&!e.open)tunerStop();});});
 toggleDash(store.get("sb-dash-open",innerWidth>=1100));renderDash();renderTuner();renderCloudStatus();
 (()=>{const last=store.get("songbook-last",null);choose((songs.find(s=>s.id===last)||songs[0]).id);})();
+
+/* Piano accompaniment workspace — independent of guitar QA and progress. */
+(()=>{
+const sources={
+"perfect":[["Piano lesson","https://www.supersimplepiano.com/how-to-play/perfect-698647457720472500"],["Piano chord reference","https://www.bellandcomusic.com/perfect-chords.html"]],
+"three-little-birds":[["Piano lesson","https://www.supersimplepiano.com/how-to-play/three-little-birds-67099942216605370"]],
+"7-years":[["Piano lesson","https://www.supersimplepiano.com/how-to-play/7-years-816899417758581423"]],
+"sunflower":[["Piano chord lesson","https://supersimplechords.com/songs/sunflower-from-spider-man-into-the-spider-verse-post-malone-and-swae-lee"]],
+"the-nights":[["Piano notes and tutorial","https://www.pianokeyboardnotes.com/the-nights-avicii-piano.html"]],
+"smells-like-teen-spirit":[["Piano lesson","https://www.supersimplepiano.com/how-to-play/smells-like-teen-spirit-04640708299452796"],["Piano chord reference","https://www.bennysutton.com/piano/smells-like-teen-spirit-by-nirvana"]]
+};
+const noteNames=["C","Db","D","Eb","E","F","Gb","G","Ab","A","Bb","B"],sharpNames=["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"];
+const naturals={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
+const mod=n=>(n%12+12)%12;
+function pitch(n){const m=/^([A-G])([#b♯♭]?)$/.exec(n);return m?mod(naturals[m[1]]+(/[♯#]/.test(m[2])?1:/[♭b]/.test(m[2])?-1:0)):null}
+const qualities={"":[0,4,7],m:[0,3,7],"5":[0,7],"7":[0,4,7,10],m7:[0,3,7,10],maj7:[0,4,7,11],sus2:[0,2,7],sus4:[0,5,7],add9:[0,4,7,14]};
+function parseChord(raw,shift,preferSharp){const m=/^([A-G][#b♯♭]?)([^/]*)(?:\/([A-G][#b♯♭]?))?$/.exec(raw);if(!m||!Object.prototype.hasOwnProperty.call(qualities,m[2]))return null;const root=mod(pitch(m[1])+shift),bass=m[3]?mod(pitch(m[3])+shift):root;const names=preferSharp?sharpNames:noteNames;return {name:names[root]+m[2]+(m[3]?"/"+names[bass]:""),root,bass,intervals:qualities[m[2]],names};}
+function spell(ch){const m=/^([A-G])([#b]?)/.exec(ch.name);const letters="CDEFGAB",start=letters.indexOf(m[1]),degrees=ch.intervals.map(i=>({0:0,2:1,3:2,4:2,5:3,7:4,10:6,11:6,14:1})[i]);return ch.intervals.map((i,k)=>{const letter=letters[(start+degrees[k])%7],delta=mod(ch.root+i-naturals[letter]);return letter+(delta===1?"#":delta===11?"b":delta===2?"##":delta===10?"bb":"")})}
+function diagram(ch){const ns="http://www.w3.org/2000/svg",svg=document.createElementNS(ns,"svg");svg.setAttribute("viewBox","0 0 420 132");svg.setAttribute("role","img");svg.setAttribute("aria-label","Piano keys for "+ch.name+": "+spell(ch).join(", "));svg.style.cssText="width:100%;max-width:560px;display:block";
+const active=new Map(ch.intervals.map((n,i)=>[ch.root+n,i])),fingers=ch.intervals.length===2?[1,5]:ch.intervals.length===3?[1,3,5]:[1,2,3,5];const white=[0,2,4,5,7,9,11];
+function node(tag,attrs,txt){const e=document.createElementNS(ns,tag);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,String(v)));if(txt!=null)e.textContent=txt;svg.append(e)}
+for(let o=0;o<2;o++)for(let j=0;j<7;j++){const n=o*12+white[j],x=(o*7+j)*30,on=active.has(n);node("rect",{x,y:1,width:29,height:126,rx:3,fill:on?"#f2a24a":"#fafafa",stroke:"#596273"});node("text",{x:x+14.5,y:119,"text-anchor":"middle","font-size":10,fill:"#202124"},sharpNames[n%12]+(4+o));if(on)node("text",{x:x+14.5,y:96,"text-anchor":"middle","font-size":15,"font-weight":700,fill:"#202124"},fingers[active.get(n)])}
+for(let o=0;o<2;o++)for(const [j,n] of [[0,1],[1,3],[3,6],[4,8],[5,10]]){const p=o*12+n,x=(o*7+j)*30+21,on=active.has(p);node("rect",{x,y:1,width:17,height:77,rx:3,fill:on?"#f2a24a":"#202124",stroke:"#10131a"});if(on)node("text",{x:x+8.5,y:62,"text-anchor":"middle","font-size":11,"font-weight":700,fill:"#202124"},fingers[active.get(p)])}
+return svg}
+let instrument=store.get("sb-instrument","guitar");if(!["guitar","piano","both"].includes(instrument))instrument="guitar";
+const nav=el("nav","seg");nav.setAttribute("aria-label","Instrument selection");const panel=el("section","card");panel.id="pianoWorkspace";panel.hidden=true;const header=document.querySelector(".wrap > header");header.after(nav);main.before(panel);
+const style=document.createElement("style");style.textContent='body[data-instrument="piano"] #main,body[data-instrument="piano"] #secTuner,body[data-instrument="piano"] #secCourse,body[data-instrument="piano"] #liveTab,body[data-instrument="piano"] #live{display:none!important} #pianoWorkspace .piano-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px} #pianoWorkspace .piano-voicing{padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg)} #pianoWorkspace select{font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;color:var(--fg);background:var(--surface);max-width:100%} #pianoWorkspace h3{margin:0} #pianoWorkspace .piano-chart{display:flex;flex-wrap:wrap;gap:6px} #pianoWorkspace .piano-bar{padding:4px 8px;border:1px solid var(--line);border-radius:6px;font:700 13px var(--mono);color:var(--chord)}';document.head.append(style);
+function link(url,label){const a=el("a",null,label+" ↗");a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a}
+function renderPiano(){if(!cur||instrument==="guitar")return;const s=cur;panel.replaceChildren();panel.append(el("h2",null,"🎹 "+s.title+" — Piano"),el("p","sub",s.artist+" · Yamaha PSR-E383 · chord accompaniment (not a note-for-note melody transcription)"));
+const picks=el("div","seg"),select=el("select");select.setAttribute("aria-label","Select song for piano");songs.forEach(x=>{const opt=el("option",null,x.title+" — "+x.artist);opt.value=x.id;opt.selected=x.id===s.id;select.append(opt)});select.onchange=()=>choose(select.value);picks.append(select);panel.append(picks);
+const entries=Object.entries(s.versions||{});if(!entries.length){panel.append(el("p",null,"No chord chart available."));return}
+const version=el("select");version.setAttribute("aria-label","Piano chord arrangement");const saved=store.get("sb-piano-version-"+s.id,entries[0][0]);entries.forEach(([key,v])=>{const opt=el("option",null,v.label||key);opt.value=key;opt.selected=key===saved;version.append(opt)});version.onchange=()=>{store.set("sb-piano-version-"+s.id,version.value);renderPiano()};const arrangement=s.versions[version.value]||entries[0][1];
+const shift=Number(s.capo)||0;const preferSharp=/^(?:A|D|E|G|F#|C#|D#)(?:\s|m|$)/.test(s.key||"")&&!/^[A-G][b♭]/.test(s.key||"");const form=el("div","seg");form.append(el("span",null,"Arrangement:"),version);panel.append(form);
+panel.append(el("p","vdesc note","Sounding key: "+(s.key||"See song chart")+" · Guitar capo correction: +"+shift+" semitone(s). Keyboard transpose: 0. Songbook tempo: "+(s.bpm||"not set")+" BPM (guitar chart beat convention)."));
+const found=new Map(),unknown=new Set();const sections=arrangement.sections.map(sec=>({name:sec.name,bars:sec.bars.map(b=>String(b).split(/\s+/).filter(Boolean).map(t=>{const [raw,duration]=t.split(":");const c=parseChord(raw,shift,preferSharp);if(!c){unknown.add(raw);return raw+(duration?":"+duration:"")}found.set(c.name,c);return c.name+(duration?":"+duration:"")}).join(" → "))}));
+const d=el("div","seg");const done=el("button",null,store.get("sb-piano-done-"+s.id,false)?"✓ Piano practiced":"☐ Mark piano practiced");done.type="button";done.onclick=()=>{store.set("sb-piano-done-"+s.id,!store.get("sb-piano-done-"+s.id,false));renderPiano()};d.append(done);panel.append(d);
+panel.append(el("h3",null,"Chord shapes · right hand"),el("p","sub","Orange keys show the chord; numbers are suggested fingers (1 = thumb, 5 = little finger). Left hand: play the indicated bass note an octave lower. Use a comfortable inversion if needed."));
+const grid=el("div","piano-grid");found.forEach(c=>{const box=el("div","piano-voicing");box.append(el("h3",null,c.name),el("p","sub","RH: "+spell(c).join(" · ")+" | LH: "+c.names[c.bass]),diagram(c));if(c.intervals.length===2)box.append(el("p","sub","Power fifth: no major/minor third; optionally double the root."));grid.append(box)});panel.append(grid);
+if(unknown.size)panel.append(el("p","vdesc note","Unmapped chord symbols (kept as written): "+[...unknown].join(", ")));
+if(s.id==="smells-like-teen-spirit")panel.append(el("p","vdesc note","Optional fuller piano harmony for the main riff: Fm, Bbm, Ab, Db. The chart retains the original power fifths for guitar compatibility."));
+panel.append(el("h3",null,"Section practice chart"));sections.forEach(sec=>{const detail=el("details","sub");detail.append(el("summary",null,sec.name));const bars=el("div","piano-chart");sec.bars.forEach((b,i)=>bars.append(el("span","piano-bar",(i+1)+". "+b)));detail.append(bars);panel.append(detail)});
+panel.append(el("h3",null,"Practice on your Yamaha"),el("p","vdesc note","Select Grand Piano voice, transpose 0, accompaniment off. Start slowly: left hand plays the root or slash bass, right hand holds a block chord; then try broken chords. Follow the section chart and its beat counts. Use sustain lightly and release at chord changes."));
+const links=el("div","links");(sources[s.id]||[]).forEach(([l,u])=>links.append(link(u,l)));if(!sources[s.id]){(s.sources||[]).filter(x=>/^https?:\/\//.test(x.url||"")).slice(0,3).forEach(x=>links.append(link(x.url,"Existing chart source: "+x.label)));panel.append(el("p","sub","Draft piano adaptation: converted from the existing songbook chart; independent piano-specific lesson not verified."))}
+else panel.append(el("p","sub","Piano references confirm core harmony; the section chart is adapted from the existing guitar arrangement and has not been independently audio-validated."));
+links.append(link("https://www.youtube.com/results?search_query="+encodeURIComponent(s.title+" "+s.artist+" piano keyboard tutorial"),"Search piano tutorials"));panel.append(links);
+}
+const originalRender=renderSong;renderSong=function(){const result=originalRender.apply(this,arguments);renderPiano();return result};
+function apply(next){if(next==="piano"&&instrument!=="piano"){if(listening)stopListening();pause();toggleLive(false);tunerStop()}instrument=next;store.set("sb-instrument",next);document.body.dataset.instrument=next;panel.hidden=next==="guitar";nav.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.instrument===next)));renderPiano()}
+[["guitar","🎸 Guitar"],["piano","🎹 Piano"],["both","🎸 + 🎹 Both"]].forEach(([v,l])=>{const b=el("button",null,l);b.type="button";b.dataset.instrument=v;b.onclick=()=>apply(v);nav.append(b)});
+apply(instrument);
+})();
+
 </script>
 </body></html>

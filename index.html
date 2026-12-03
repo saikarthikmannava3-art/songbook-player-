@@ -2891,7 +2891,123 @@ let instrument=store.get("sb-instrument","guitar");if(!["guitar","piano","both"]
 const nav=el("nav","seg");nav.setAttribute("aria-label","Instrument selection");const panel=el("section","card");panel.id="pianoWorkspace";panel.hidden=true;const header=document.querySelector(".wrap > header");header.after(nav);main.before(panel);
 const style=document.createElement("style");style.textContent='body[data-instrument="piano"] #main,body[data-instrument="piano"] #secTuner,body[data-instrument="piano"] #secCourse,body[data-instrument="piano"] #liveTab,body[data-instrument="piano"] #live{display:none!important} #pianoWorkspace .piano-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px} #pianoWorkspace .piano-voicing{padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg)} #pianoWorkspace select{font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;color:var(--fg);background:var(--surface);max-width:100%} #pianoWorkspace h3{margin:0} #pianoWorkspace .piano-chart{display:flex;flex-wrap:wrap;gap:6px} #pianoWorkspace .piano-bar{padding:4px 8px;border:1px solid var(--line);border-radius:6px;font:700 13px var(--mono);color:var(--chord)}';document.head.append(style);
 function link(url,label){const a=el("a",null,label+" ↗");a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a}
-function renderPiano(){if(!cur||instrument==="guitar")return;const s=cur;panel.replaceChildren();panel.append(el("h2",null,"🎹 "+s.title+" — Piano"),el("p","sub",s.artist+" · Yamaha PSR-E383 · chord accompaniment (not a note-for-note melody transcription)"));
+
+const keyboardDays=[
+  [
+    "Find your way around",
+    "Find every C just left of two black keys. Use a grand piano voice, transpose 0, and turn accompaniment off. Sit so your elbows are near key height.",
+    "Land on three different Cs without guessing."
+  ],
+  [
+    "Five-finger position",
+    "Number your fingers 1 (thumb) to 5 (little finger). With the right hand play C–D–E–F–G and back using 1–2–3–4–5.",
+    "Play three relaxed rounds at 60 BPM."
+  ],
+  [
+    "Keep a steady beat",
+    "Clap four quarter notes, then clap on beats 1 and 3 for half notes. Play the same rhythms on C, holding each half note for two beats.",
+    "Keep counting through four bars at 60 BPM."
+  ],
+  [
+    "Play a short melody",
+    "With the right hand play C D E C | C D E C | E F G — | E F G —. Each letter is one beat and a dash holds the previous note.",
+    "Play the four bars twice without stopping."
+  ],
+  [
+    "Add a left-hand bass",
+    "Play low C with your left hand on beat 1 and hold for four beats. Loop that alone, then add the Day 4 melody above it.",
+    "Start both hands together on beat 1 three times."
+  ],
+  [
+    "Read your first notes",
+    "Find middle C on a grand staff, then D and E on the treble side. Write a four-bar phrase using those notes and read it back slowly.",
+    "Name and play C, D and E in mixed order."
+  ],
+  [
+    "Week 1 review",
+    "Play your five-finger exercise and Day 4 melody, then add the bass. Record one take and listen for steady timing.",
+    "Play the melody twice at a comfortable tempo."
+  ],
+  [
+    "Build major and minor chords",
+    "Play C–E–G and A–C–E with your right hand. Use 1–3–5 if comfortable. Compare how the major and minor chords sound.",
+    "Name and play C major and A minor three times."
+  ],
+  [
+    "Add F and G",
+    "Play F–A–C and G–B–D. Alternate C to F, then C to G. Release your hand between chords.",
+    "Make four clean changes in a row."
+  ],
+  [
+    "Play your first progression",
+    "Play C | G | Am | F with four beats per chord at 55 BPM. Move to the next shape on beat 1.",
+    "Complete three loops without losing the beat."
+  ],
+  [
+    "Put both hands together",
+    "Play each chord with your right hand and its root C, G, A or F with your left. Hold both for four beats.",
+    "Play two loops with both hands landing together."
+  ],
+  [
+    "Try broken chords",
+    "Keep the left-hand root on beat 1. In the right hand play each chord low–middle–high–middle over four beats.",
+    "Play one steady loop at 50 BPM."
+  ],
+  [
+    "Practice a Songbook section",
+    "Pick an Easy piano chart, such as Three Little Birds. Loop two to four bars with left-hand roots, then add right-hand chords.",
+    "Play the loop twice at a speed you can sustain."
+  ],
+  [
+    "Play and listen back",
+    "Record one take of the Day 10 progression or your Songbook section. Listen for even timing and relaxed changes. Repeat the day that needs work.",
+    "Play a complete take and name one thing to improve."
+  ]
+];
+function keyboardCourse(){
+  const course=el("details","piano-voicing");
+  const title=el("summary",null,"Beginner keyboard course");
+  const progress=el("p","sub");
+  course.append(title,progress,el("p",null,"14 days on your Yamaha PSR-E383. Each day: 2 minutes reviewing, 8 minutes practicing, and 5 minutes playing through. Repeat a day until its goal feels comfortable."));
+  const lessons=el("div","links");
+  lessons.append(link("https://www.musora.com/getting-started-on-the-piano","Pianote · Free 5-day video course"),link("https://www.musora.com/pianote/resources/level-1","Pianote · Level 1 lesson library"));
+  course.append(lessons);
+  const saved=store.get("sb-keyboard-course-days",[]);
+  const completed=new Set(Array.isArray(saved)?saved.filter(day=>Number.isInteger(day)&&day>=1&&day<=keyboardDays.length):[]);
+  function updateProgress(){
+    const next=keyboardDays.findIndex((_,index)=>!completed.has(index+1));
+    title.textContent="Beginner keyboard course · "+completed.size+"/"+keyboardDays.length;
+    progress.textContent=next===-1?"Course complete":"Up next: Day "+(next+1)+" · "+keyboardDays[next][0];
+  }
+  course.open=store.get("sb-keyboard-course-open",false);
+  course.ontoggle=()=>store.set("sb-keyboard-course-open",course.open);
+  keyboardDays.forEach(([name,exercise,goal],index)=>{
+    const day=index+1;
+    const lesson=el("details","piano-voicing");
+    const heading=el("summary");
+    const button=el("button");
+    button.type="button";
+    function updateDay(){
+      const done=completed.has(day);
+      heading.textContent=(done?"✓ ":"")+"Day "+day+" · "+name;
+      button.textContent=done?"Completed":"Mark complete";
+      button.setAttribute("aria-pressed",String(done));
+    }
+    button.onclick=()=>{
+      if(completed.has(day))completed.delete(day);
+      else completed.add(day);
+      store.set("sb-keyboard-course-days",[...completed]);
+      updateDay();
+      updateProgress();
+    };
+    updateDay();
+    lesson.append(heading,el("p",null,exercise),el("p","sub","Goal: "+goal),button);
+    course.append(lesson);
+  });
+  updateProgress();
+  return course;
+}
+function renderPiano(){if(!cur||instrument==="guitar")return;const s=cur;panel.replaceChildren();panel.append(el("h2",null,"🎹 "+s.title+" — Piano"),el("p","sub",s.artist+" · Yamaha PSR-E383 · chord accompaniment (not a note-for-note melody transcription)"),keyboardCourse());
 const picks=el("div","seg"),select=el("select");select.setAttribute("aria-label","Select song for piano");songs.forEach(x=>{const opt=el("option",null,x.title+" — "+x.artist);opt.value=x.id;opt.selected=x.id===s.id;select.append(opt)});select.onchange=()=>choose(select.value);picks.append(select);panel.append(picks);
 const entries=Object.entries(s.versions||{});if(!entries.length){panel.append(el("p",null,"No chord chart available."));return}
 const version=el("select");version.setAttribute("aria-label","Piano chord arrangement");const saved=store.get("sb-piano-version-"+s.id,entries[0][0]);entries.forEach(([key,v])=>{const opt=el("option",null,v.label||key);opt.value=key;opt.selected=key===saved;version.append(opt)});version.onchange=()=>{store.set("sb-piano-version-"+s.id,version.value);renderPiano()};const arrangement=s.versions[version.value]||entries[0][1];

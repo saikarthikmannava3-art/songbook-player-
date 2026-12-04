@@ -452,7 +452,81 @@ body.live-on .livetab{display:none}
 .empty{text-align:center;padding:40px 16px;color:var(--muted)}
 @media (max-width:560px){.pickers{grid-template-columns:1fr}.chart section{grid-template-columns:1fr;gap:6px}.slots i{width:26px}#clock{font-size:16px}}
 @media (prefers-reduced-motion:reduce){.ccard{transition:none}}
-</style></head><body>
+</style><style>
+/* OPTION_ONE_STUDIO */
+:root[data-theme="dark"]{--bg:#0d0b15;--surface:#181522;--sunk:#120f1d;--fg:#f6f1ff;--muted:#ada4be;--line:#372e49;--accent:#bb95ff;--accent-ink:#1d1033;--accent-soft:#372550;--chord:#d0b3ff;--now:#c6a1ff;--now-ink:#211235;--stage:#171223;--stage-ink:#f5f0ff;--good:#60d6a0;color-scheme:dark}
+:root{--display:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;--body:system-ui,-apple-system,BlinkMacSystemFont,sans-serif}
+body.studio{background:radial-gradient(ellipse at 65% 0%,color-mix(in srgb,var(--accent) 9%,var(--bg)),var(--bg) 45%);line-height:1.5}
+.studio .wrap{max-width:1560px;padding-block:22px 20vh;gap:14px}
+.studio .top{align-items:center;border-bottom:1px solid var(--line);padding:8px 0 14px}
+.studio h1{font-size:clamp(24px,3vw,35px);letter-spacing:-.055em;text-transform:none;line-height:1.1}
+.studio .top .sub{font-size:12px}.studio .card,.studio .stage{border-radius:16px;box-shadow:0 8px 30px #00000013}
+.studio .songhead h2{font-size:clamp(26px,4vw,39px);letter-spacing:-.045em;line-height:1.12}
+.studio .songhead .avatar{border-radius:14px}
+.studio .studio-hero{background:linear-gradient(115deg,var(--surface),color-mix(in srgb,var(--accent) 12%,var(--surface)))}
+.studio .dash{width:min(270px,90vw);padding:20px 12px 40px}
+.studio .dash .dhead h2{font-size:19px;text-transform:none;letter-spacing:-.04em;color:var(--fg)}
+@media(min-width:1100px){body.studio.dash-on{padding-left:286px}}
+.studio .shelf button[aria-pressed="true"]{background:var(--accent-soft);color:var(--fg);border-color:var(--accent)}
+.studio .libbtn.primary,.studio #play,.studio .seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.studio .libbtn,.studio .seg button,.studio .bar button,.studio .bar select{border-radius:10px;min-height:40px}
+.studio .studio-nav{display:flex;gap:6px;flex-wrap:wrap;padding:5px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.studio .studio-nav button{flex:1 1 auto}
+.studio .studio-transport{display:flex;flex-wrap:wrap;align-items:center;gap:7px;flex-basis:100%}
+.studio .studio-advanced{flex-basis:100%;font-size:12px}.studio .studio-advanced summary{cursor:pointer;color:var(--muted);font-weight:700}
+.studio .studio-advanced-body{display:flex;flex-wrap:wrap;gap:6px;padding-top:8px}
+.studio .bar{border:1px solid var(--line);border-radius:14px;padding:10px;background:var(--surface);z-index:6;box-shadow:0 5px 20px #0003}
+.studio #play{font:700 15px var(--body);text-transform:none;min-width:120px}
+.studio .bar .hint{font-size:12px;line-height:1.45}
+.studio .studio-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(225px,290px);gap:14px;align-items:start}
+.studio .studio-left{display:grid;gap:12px;min-width:0}.studio .studio-right{min-width:0;position:sticky;top:170px;max-height:calc(100vh - 185px);overflow:auto;scrollbar-width:thin}
+.studio .studio-live{display:grid;gap:12px}
+.studio .studio-section-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.studio .studio-title{font-size:18px;margin:0;letter-spacing:-.025em}
+.studio .studio-muted{font-size:12px;color:var(--muted);margin:0}
+.studio .studio-flow{display:flex;gap:6px;overflow-x:auto;padding:3px 0 7px;scrollbar-width:thin}
+.studio .studio-flow button{flex:0 0 auto;padding:8px 10px;border-radius:9px;background:var(--bg);border:1px solid var(--line);color:var(--muted);font:600 12px var(--body);cursor:pointer}
+.studio .studio-flow .is-current{color:var(--fg);border-color:var(--accent);background:var(--accent-soft)}
+.studio .studio-flow .is-next{border-color:var(--accent);color:var(--fg)}
+.studio .studio-feature{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.studio .studio-chord{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px;min-width:0}
+.studio .studio-chord.current{background:linear-gradient(145deg,var(--accent-soft),var(--surface));border-color:var(--accent)}
+.studio .studio-chord-content{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.studio .studio-chord-name{font:750 clamp(30px,5vw,60px)/1.1 var(--body);letter-spacing:-.04em;color:var(--chord);overflow-wrap:anywhere}
+.studio .studio-chord-content svg{width:74px;height:90px}
+.studio .studio-pattern-row{display:grid;gap:3px;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+.studio .studio-stroke{text-align:center;background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:5px 0;min-width:0}
+.studio .studio-stroke b{display:block;font:700 clamp(12px,2vw,20px) var(--mono)}
+.studio .studio-stroke small{display:block;color:var(--muted);font:500 10px var(--mono)}
+.studio .studio-stroke.is-current{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.studio .studio-stroke.is-current small{color:var(--accent-ink)}
+.studio .studio-stroke.is-accent b{color:var(--chord)}.studio .studio-stroke.is-accent.is-current b{color:var(--accent-ink)}
+.studio .studio-upcoming{display:flex;gap:7px;overflow-x:auto;padding:2px 0 7px;scrollbar-width:thin}
+.studio .studio-upcoming button{flex:0 0 110px;min-width:0;text-align:left;border:1px solid var(--line);border-radius:11px;padding:8px;background:var(--bg);color:var(--fg);cursor:pointer}
+.studio .studio-upcoming .is-current{border-color:var(--accent);background:var(--accent-soft)}
+.studio .studio-upcoming b{display:block;font-size:19px;overflow-wrap:anywhere;color:var(--chord)}
+.studio .studio-upcoming .studio-mini{font:600 10px var(--mono);overflow-wrap:anywhere}
+.studio .studio-map-sec{margin-bottom:8px;padding:8px;border:1px solid var(--line);border-radius:10px}
+.studio .studio-map-sec.is-current{border-color:var(--accent);background:var(--accent-soft)}
+.studio .studio-map-sec.is-next{border-color:var(--accent)}
+.studio .studio-map-sec h4{font-size:13px;margin:0 0 6px;overflow-wrap:anywhere}
+.studio .studio-map-bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(48px,1fr));gap:4px}
+.studio .studio-map-bars button{background:var(--bg);color:var(--chord);font:650 11px var(--mono);border:1px solid var(--line);border-radius:6px;padding:6px 3px;min-height:30px;overflow-wrap:anywhere;cursor:pointer}
+.studio .studio-map-bars .is-current{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.studio .stagehd .secname{display:block;font-size:20px}.studio .stagehd{justify-content:space-between}
+.studio .blk.next{opacity:.76}.studio .blk .blklab{text-transform:none;letter-spacing:-.02em}
+.studio .ccard.now{background:var(--accent-soft);border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.studio .ccard .st i.on{background:var(--accent);color:var(--accent-ink)}
+.studio .studio-trainer-shapes{display:flex;gap:10px;justify-content:center}.studio .studio-trainer-shapes .shape{flex:1;max-width:170px;padding:12px}
+.studio #sheet{max-height:360px;overflow:auto;position:relative}
+.studio #main{display:flex;flex-direction:column;gap:14px}
+.studio .studio-grid,.studio #warm,.studio #trainer,.studio #sahibaLead,.studio #electricSetup,.studio #pianoWorkspace,.studio #songbook{scroll-margin-top:170px}
+@media(max-width:1080px){.studio .studio-grid{grid-template-columns:minmax(0,1fr)}.studio .studio-right{position:static;max-height:480px}.studio .studio-right .studio-map-bars{grid-template-columns:repeat(auto-fit,minmax(60px,1fr))}}
+@media(max-width:600px){.studio .wrap{padding-block:12px 16vh}.studio .card,.studio .stage{padding:11px}.studio .studio-chord{padding:9px}.studio .studio-chord-content svg{width:54px;height:66px}.studio .studio-stroke small{font-size:8px}.studio .studio-nav button{font-size:12px}.studio .bar{position:static}.studio .studio-grid,.studio #warm,.studio #trainer,.studio #sahibaLead,.studio #electricSetup{scroll-margin-top:12px}}
+@media(prefers-reduced-motion:reduce){.studio *{scroll-behavior:auto!important;transition:none!important}}
+
+.studio-focus .studio-hero,.studio-focus #warm,.studio-focus .card.chart,.studio-focus #songbook,.studio-focus .wrap>.lib,.studio-focus .studio-nav{display:none!important}.studio-focus .studio-grid{scroll-margin-top:170px}
+.studio .bar:has(.studio-advanced:not([open]))>.hint{display:none}.studio .studio-transport .grp{max-width:100%}.studio .studio-map-bars button.libbtn,.studio .studio-upcoming button.libbtn{min-height:30px}.studio .studio-section-head .libbtn{min-height:32px;padding:5px 10px}.studio .studio-map-sec .studio-muted{font-family:var(--mono);overflow-wrap:anywhere;margin-bottom:6px}.studio .studio-flow button.libbtn{min-height:32px}</style></head><body>
 
 <aside class="dash" id="dash" aria-label="Songs, tuner and guitar course">
   <div class="dhead"><h2>🎸 My guitar</h2><button class="dclose" id="dashClose" type="button" title="Hide this panel">✕</button></div>
@@ -3046,6 +3120,76 @@ const originalRender=renderSong;renderSong=function(){const result=originalRende
 function apply(next){if(next==="piano"&&instrument!=="piano"){if(listening)stopListening();pause();toggleLive(false);tunerStop()}instrument=next;store.set("sb-instrument",next);document.body.dataset.instrument=next;panel.hidden=next==="guitar";nav.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.instrument===next)));renderPiano()}
 [["guitar","🎸 Guitar"],["piano","🎹 Piano"],["both","🎸 + 🎹 Both"]].forEach(([v,l])=>{const b=el("button",null,l);b.type="button";b.dataset.instrument=v;b.onclick=()=>apply(v);nav.append(b)});
 apply(instrument);
+})();
+
+
+/* OPTION_ONE_STUDIO */
+(()=>{
+document.body.classList.add("studio");
+const theme=store.get("studio-theme","dark");document.documentElement.dataset.theme=theme==="light"?"light":"dark";
+const heading=document.querySelector(".wrap > header h1");if(heading)heading.textContent="Karthik Songbook";
+const subhead=document.querySelector(".wrap > header .sub");if(subhead)subhead.textContent="Your music. Your practice. Your progress.";
+const themeBtn=el("button","libbtn","Appearance");themeBtn.type="button";themeBtn.setAttribute("aria-label","Toggle dark and light theme");themeBtn.onclick=()=>{const t=document.documentElement.dataset.theme==="dark"?"light":"dark";store.set("studio-theme",t);document.documentElement.dataset.theme=t};document.querySelector(".wrap > header").append(themeBtn);
+const brand=document.querySelector(".dash .dhead h2");if(brand)brand.textContent="Music library";
+let studio=null;
+const goTo=(target)=>{if(!target)return;for(let p=target;p;p=p.parentElement)if(p.tagName==="DETAILS")p.open=true;target.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"})};
+function btn(label,fn){const b=el("button","libbtn",label);b.type="button";b.onclick=fn;return b}
+function feature(label,on){const card=el("div","studio-chord"+(on?" current":""));card.append(el("p","studio-muted",label));const body=el("div","studio-chord-content"),name=el("div","studio-chord-name","—"),shape=el("div");body.append(name,shape);const desc=el("p","studio-muted","");card.append(body,desc);return {card,name,shape,desc,last:null}}
+function setFeature(f,name,desc){if(f.last!==name){f.last=name;f.name.textContent=name||"—";f.shape.replaceChildren();if(name){const d=diagram(name);if(d)f.shape.append(d)}}if(f.desc.textContent!==desc)f.desc.textContent=desc}
+function formatBar(f){return f.toks.map(t=>t.c).join(" › ")}
+function mini(f){return f.pat.map(p=>ARW[p.toLowerCase()]||"·").join(" ")}
+function mount(){
+studio=null;if(!cur||building||!flat.length||!main.querySelector(".stage"))return;
+const hero=main.firstElementChild,bar=main.querySelector(".bar"),stage=main.querySelector(".stage"),ly=$("lyrBox"),warm=$("warm");if(!hero||!bar||!stage)return;
+hero.classList.add("studio-hero");
+const nav=el("nav","seg studio-nav");nav.setAttribute("aria-label","Song workspace");
+const grid=el("div","studio-grid"),left=el("div","studio-left"),right=el("aside","card studio-right");right.setAttribute("aria-label","Complete song chart");grid.append(left,right);
+nav.append(btn("Overview",()=>goTo(hero)),btn("Chords",()=>goTo(warm?.querySelector(".shapes")||warm)),btn("Practice",()=>goTo(warm)),btn("Chord changes",()=>goTo($("trainer"))),btn("Play along",()=>goTo(grid)),btn("Lead / setup",()=>goTo($("sahibaLead")||$("electricSetup"))),btn("Songbook",()=>goTo($("songbook"))));hero.after(nav);
+const primary=el("div","studio-transport");const adv=document.createElement("details");adv.className="studio-advanced";adv.append(el("summary",null,"Advanced playback & sync"));const advBody=el("div","studio-advanced-body");adv.append(advBody);
+const mainIds=new Set(["play","restart","mode","speed","loopBtn","clock","beats","rampBtn","recBtn"]);
+[...bar.children].forEach(e=>{if(e.id==="hint"||e.id==="tapPanel"||e.id==="mapPanel")return;if(mainIds.has(e.id)||e.getAttribute("aria-label")==="Tempo"||e.getAttribute("aria-label")==="Metronome")primary.append(e);else advBody.append(e)});
+bar.prepend(primary,adv);const hint=$("hint");if(hint)advBody.append(hint);
+// Keep hint a direct bar child: original mapping and tapping insert panels before it.
+if(hint)bar.append(hint);
+nav.after(bar);bar.after(grid);
+const live=el("section","card studio-live");live.setAttribute("aria-label","Live chord and strumming flow");
+const hd=el("div","studio-section-head"),title=el("h2","studio-title","Play along"),focus=btn("Focus",()=>{const on=!document.body.classList.contains("studio-focus");document.body.classList.toggle("studio-focus",on);focus.textContent=on?"Exit focus":"Focus";if(on)goTo(grid)});
+hd.append(title,focus);
+const section=el("p","studio-muted",""),flow=el("div","studio-flow");flow.setAttribute("aria-label","Song sections");
+const secs=sections(),sectionButtons=secs.map((x,i)=>{const b=btn(x.name,()=>seekBar(secFirst[i]));flow.append(b);return b});
+const feats=el("div","studio-feature"),now=feature("PLAY NOW",true),next=feature("UP NEXT",false);feats.append(now.card,next.card);
+const patHeading=el("div","studio-section-head"),patText=el("p","studio-muted","");patHeading.append(el("b",null,"Strumming pattern"),patText);
+const pattern=el("div","studio-pattern-row");pattern.setAttribute("aria-label","Beat-by-beat strumming");
+const upHeading=el("div","studio-section-head"),barLabel=el("p","studio-muted","");upHeading.append(el("b",null,"Upcoming bars"),barLabel);
+const upcoming=el("div","studio-upcoming");upcoming.setAttribute("aria-label","Current and upcoming bars");
+live.append(hd,section,flow,feats,patHeading,pattern,upHeading,upcoming,el("p","studio-muted","↓ down · ↑ up · × mute · · rest · bold = accent. Tap any bar or section to jump. Uses your selected chart and playback timing."));
+left.append(live,stage);if(ly)left.append(ly);
+right.append(el("h2","studio-title","Full song chart"),el("p","studio-muted","Every section and every bar · tap to seek"));
+const mapButtons=[],mapSections=[];
+secs.forEach((sec,k)=>{const group=el("section","studio-map-sec");const h=el("h4",null,sec.name),p=el("p","studio-muted",mini(flat[secFirst[k]]));const bars=el("div","studio-map-bars");group.append(h,p,bars);
+(sec.bars||[]).forEach((_,i)=>{const index=secFirst[k]+i,f=flat[index],b=btn(formatBar(f),()=>seekBar(index));b.title="Bar "+(index+1)+" · "+sec.name+" · "+mini(f);b.setAttribute("aria-label",b.title+" · "+formatBar(f));bars.append(b);mapButtons[index]=b});right.append(group);mapSections.push(group)});
+studio={grid,now,next,section,sectionButtons,patText,pattern,upcoming,barLabel,mapButtons,mapSections,changes:buildChanges(),lastBar:-999,lastSlot:-999,lastSec:-999,lastChange:-999};
+const trainer=$("trainer");if(trainer&&!trainer.querySelector(".studio-trainer-shapes")){const a=$("trA"),b=$("trB");if(a&&b){const shapes=el("div","studio-trainer-shapes");const update=()=>{shapes.replaceChildren();[a,b].forEach(sel=>{const box=el("div","shape"),d=diagram(sel.value);if(d)box.append(d);box.append(el("span",null,sel.value));shapes.append(box)})};a.addEventListener("change",update);b.addEventListener("change",update);trainer.insertBefore(shapes,trainer.children[2]||null);update()}}
+studioPaint(true);
+}
+function studioPaint(force){
+const x=studio;if(!x||!x.grid.isConnected||!cur||!flat.length||building)return;const p=posAt(songT());if(!Number.isFinite(p))return;
+const b=Math.max(0,Math.min(flat.length-1,Math.floor(p))),f=flat[b],k=f.secIdx,slot=Math.max(0,Math.min(f.pat.length-1,Math.floor((p-Math.floor(p))*slots()))),last=secFirst[k]+secLen(k);
+let lo=0,hi=x.changes.length-1,ci=-1;while(lo<=hi){const m=(lo+hi)>>1;if(x.changes[m].pos<=p+1e-6){ci=m;lo=m+1}else hi=m-1}
+const active=x.changes[Math.max(0,ci)],nxt=x.changes[ci+1];setFeature(x.now,active?.c||f.toks[0]?.c,(p<0?"Get ready · ":"")+f.secName);
+setFeature(x.next,nxt?.c,nxt?"In "+Math.max(0,Math.ceil((nxt.pos-p)*bpb()-1e-6))+" beats · "+nxt.sec:"End of chart");
+if(force||b!==x.lastBar){if(x.mapButtons[x.lastBar])x.mapButtons[x.lastBar].classList.remove("is-current");x.mapButtons[b]?.classList.add("is-current");
+x.barLabel.textContent="Bar "+(b+1)+" / "+flat.length;
+x.upcoming.replaceChildren();for(let i=b;i<Math.min(flat.length,b+8);i++){const z=flat[i],c=btn("",()=>seekBar(i));c.classList.toggle("is-current",i===b);c.append(el("small","studio-muted","Bar "+(i+1)),el("b",null,formatBar(z)),el("small","studio-muted",z.secName),el("div","studio-mini",mini(z)));x.upcoming.append(c)}
+x.pattern.replaceChildren();const labels=countLabels();f.pat.forEach((a,i)=>{const z=el("div","studio-stroke"+(a!=="."&&a===a.toUpperCase()?" is-accent":""));z.append(el("b",null,ARW[a.toLowerCase()]||"·"),el("small",null,labels[i]||""));x.pattern.append(z)});x.patText.textContent=f.secName;x.lastSlot=-999;x.lastBar=b;
+}
+if(force||k!==x.lastSec){x.sectionButtons.forEach((z,i)=>{z.classList.toggle("is-current",i===k);z.classList.toggle("is-next",i===k+1)});x.mapSections.forEach((z,i)=>{z.classList.toggle("is-current",i===k);z.classList.toggle("is-next",i===k+1)});x.lastSec=k}
+if(force||slot!==x.lastSlot){[...x.pattern.children].forEach((z,i)=>z.classList.toggle("is-current",p>=0&&i===slot));x.lastSlot=slot}
+const label=f.secName+" · "+Math.max(0,last-b)+" bars left"+(sections()[k+1]?" · Coming up: "+sections()[k+1].name:" · Final section");if(x.section.textContent!==label)x.section.textContent=label;
+}
+const oldRender=renderSong;renderSong=function(){const result=oldRender.apply(this,arguments);mount();return result};
+const oldPaint=paint;paint=function(force){const result=oldPaint.apply(this,arguments);studioPaint(force);return result};
+mount();
 })();
 
 </script>

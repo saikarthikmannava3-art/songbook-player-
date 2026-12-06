@@ -3134,8 +3134,6 @@ const brand=document.querySelector(".dash .dhead h2");if(brand)brand.textContent
 let studio=null;
 const goTo=(target)=>{if(!target)return;for(let p=target;p;p=p.parentElement)if(p.tagName==="DETAILS")p.open=true;target.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"})};
 function btn(label,fn){const b=el("button","libbtn",label);b.type="button";b.onclick=fn;return b}
-function feature(label,on){const card=el("div","studio-chord"+(on?" current":""));card.append(el("p","studio-muted",label));const body=el("div","studio-chord-content"),name=el("div","studio-chord-name","—"),shape=el("div");body.append(name,shape);const desc=el("p","studio-muted","");card.append(body,desc);return {card,name,shape,desc,last:null}}
-function setFeature(f,name,desc){if(f.last!==name){f.last=name;f.name.textContent=name||"—";f.shape.replaceChildren();if(name){const d=diagram(name);if(d)f.shape.append(d)}}if(f.desc.textContent!==desc)f.desc.textContent=desc}
 function formatBar(f){return f.toks.map(t=>t.c).join(" › ")}
 function mini(f){return f.pat.map(p=>ARW[p.toLowerCase()]||"·").join(" ")}
 function mount(){
@@ -3152,40 +3150,28 @@ bar.prepend(primary,adv);const hint=$("hint");if(hint)advBody.append(hint);
 // Keep hint a direct bar child: original mapping and tapping insert panels before it.
 if(hint)bar.append(hint);
 nav.after(bar);bar.after(grid);
-const live=el("section","card studio-live");live.setAttribute("aria-label","Live chord and strumming flow");
-const hd=el("div","studio-section-head"),title=el("h2","studio-title","Play along"),focus=btn("Focus",()=>{const on=!document.body.classList.contains("studio-focus");document.body.classList.toggle("studio-focus",on);focus.textContent=on?"Exit focus":"Focus";if(on)goTo(grid)});
-hd.append(title,focus);
-const section=el("p","studio-muted",""),flow=el("div","studio-flow");flow.setAttribute("aria-label","Song sections");
-const secs=sections(),sectionButtons=secs.map((x,i)=>{const b=btn(x.name,()=>seekBar(secFirst[i]));flow.append(b);return b});
-const feats=el("div","studio-feature"),now=feature("PLAY NOW",true),next=feature("UP NEXT",false);feats.append(now.card,next.card);
-const patHeading=el("div","studio-section-head"),patText=el("p","studio-muted","");patHeading.append(el("b",null,"Strumming pattern"),patText);
-const pattern=el("div","studio-pattern-row");pattern.setAttribute("aria-label","Beat-by-beat strumming");
-const upHeading=el("div","studio-section-head"),barLabel=el("p","studio-muted","");upHeading.append(el("b",null,"Upcoming bars"),barLabel);
-const upcoming=el("div","studio-upcoming");upcoming.setAttribute("aria-label","Current and upcoming bars");
-live.append(hd,section,flow,feats,patHeading,pattern,upHeading,upcoming,el("p","studio-muted","↓ down · ↑ up · × mute · · rest · bold = accent. Tap any bar or section to jump. Uses your selected chart and playback timing."));
-left.append(live,stage);if(ly)left.append(ly);
+// Use the original production chord-card stage as the only main play-along surface.
+const secs=sections();
+const focus=btn(document.body.classList.contains("studio-focus")?"Exit focus":"Focus",()=>{const on=!document.body.classList.contains("studio-focus");document.body.classList.toggle("studio-focus",on);focus.textContent=on?"Exit focus":"Focus";if(on)goTo(grid)});
+const stageHeader=stage.querySelector(".stagehd");if(stageHeader)stageHeader.append(focus);
+left.append(stage);if(ly)left.append(ly);
 right.append(el("h2","studio-title","Full song chart"),el("p","studio-muted","Every section and every bar · tap to seek"));
 const mapButtons=[],mapSections=[];
 secs.forEach((sec,k)=>{const group=el("section","studio-map-sec");const h=el("h4",null,sec.name),p=el("p","studio-muted",mini(flat[secFirst[k]]));const bars=el("div","studio-map-bars");group.append(h,p,bars);
 (sec.bars||[]).forEach((_,i)=>{const index=secFirst[k]+i,f=flat[index],b=btn(formatBar(f),()=>seekBar(index));b.title="Bar "+(index+1)+" · "+sec.name+" · "+mini(f);b.setAttribute("aria-label",b.title+" · "+formatBar(f));bars.append(b);mapButtons[index]=b});right.append(group);mapSections.push(group)});
-studio={grid,now,next,section,sectionButtons,patText,pattern,upcoming,barLabel,mapButtons,mapSections,changes:buildChanges(),lastBar:-999,lastSlot:-999,lastSec:-999,lastChange:-999};
+studio={grid,mapButtons,mapSections,lastBar:-999,lastSec:-999};
 const trainer=$("trainer");if(trainer&&!trainer.querySelector(".studio-trainer-shapes")){const a=$("trA"),b=$("trB");if(a&&b){const shapes=el("div","studio-trainer-shapes");const update=()=>{shapes.replaceChildren();[a,b].forEach(sel=>{const box=el("div","shape"),d=diagram(sel.value);if(d)box.append(d);box.append(el("span",null,sel.value));shapes.append(box)})};a.addEventListener("change",update);b.addEventListener("change",update);trainer.insertBefore(shapes,trainer.children[2]||null);update()}}
 studioPaint(true);
 }
 function studioPaint(force){
-const x=studio;if(!x||!x.grid.isConnected||!cur||!flat.length||building)return;const p=posAt(songT());if(!Number.isFinite(p))return;
-const b=Math.max(0,Math.min(flat.length-1,Math.floor(p))),f=flat[b],k=f.secIdx,slot=Math.max(0,Math.min(f.pat.length-1,Math.floor((p-Math.floor(p))*slots()))),last=secFirst[k]+secLen(k);
-let lo=0,hi=x.changes.length-1,ci=-1;while(lo<=hi){const m=(lo+hi)>>1;if(x.changes[m].pos<=p+1e-6){ci=m;lo=m+1}else hi=m-1}
-const active=x.changes[Math.max(0,ci)],nxt=x.changes[ci+1];setFeature(x.now,active?.c||f.toks[0]?.c,(p<0?"Get ready · ":"")+f.secName);
-setFeature(x.next,nxt?.c,nxt?"In "+Math.max(0,Math.ceil((nxt.pos-p)*bpb()-1e-6))+" beats · "+nxt.sec:"End of chart");
-if(force||b!==x.lastBar){if(x.mapButtons[x.lastBar])x.mapButtons[x.lastBar].classList.remove("is-current");x.mapButtons[b]?.classList.add("is-current");
-x.barLabel.textContent="Bar "+(b+1)+" / "+flat.length;
-x.upcoming.replaceChildren();for(let i=b;i<Math.min(flat.length,b+8);i++){const z=flat[i],c=btn("",()=>seekBar(i));c.classList.toggle("is-current",i===b);c.append(el("small","studio-muted","Bar "+(i+1)),el("b",null,formatBar(z)),el("small","studio-muted",z.secName),el("div","studio-mini",mini(z)));x.upcoming.append(c)}
-x.pattern.replaceChildren();const labels=countLabels();f.pat.forEach((a,i)=>{const z=el("div","studio-stroke"+(a!=="."&&a===a.toUpperCase()?" is-accent":""));z.append(el("b",null,ARW[a.toLowerCase()]||"·"),el("small",null,labels[i]||""));x.pattern.append(z)});x.patText.textContent=f.secName;x.lastSlot=-999;x.lastBar=b;
+const x=studio;if(!x||!x.grid.isConnected||!cur||!flat.length||building)return;
+const p=posAt(songT());if(!Number.isFinite(p))return;
+const b=Math.max(0,Math.min(flat.length-1,Math.floor(p))),k=flat[b].secIdx;
+if(force||b!==x.lastBar){
+if(x.mapButtons[x.lastBar])x.mapButtons[x.lastBar].classList.remove("is-current");
+x.mapButtons[b]?.classList.add("is-current");x.lastBar=b;
 }
-if(force||k!==x.lastSec){x.sectionButtons.forEach((z,i)=>{z.classList.toggle("is-current",i===k);z.classList.toggle("is-next",i===k+1)});x.mapSections.forEach((z,i)=>{z.classList.toggle("is-current",i===k);z.classList.toggle("is-next",i===k+1)});x.lastSec=k}
-if(force||slot!==x.lastSlot){[...x.pattern.children].forEach((z,i)=>z.classList.toggle("is-current",p>=0&&i===slot));x.lastSlot=slot}
-const label=f.secName+" · "+Math.max(0,last-b)+" bars left"+(sections()[k+1]?" · Coming up: "+sections()[k+1].name:" · Final section");if(x.section.textContent!==label)x.section.textContent=label;
+if(force||k!==x.lastSec){x.mapSections.forEach((z,i)=>{z.classList.toggle("is-current",i===k);z.classList.toggle("is-next",i===k+1)});x.lastSec=k}
 }
 const oldRender=renderSong;renderSong=function(){const result=oldRender.apply(this,arguments);mount();return result};
 const oldPaint=paint;paint=function(force){const result=oldPaint.apply(this,arguments);studioPaint(force);return result};

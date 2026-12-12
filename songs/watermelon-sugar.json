@@ -1,0 +1,93 @@
+{
+ "songbook": 1,
+ "songs": [
+  {
+   "id": "watermelon-sugar",
+   "order": 11,
+   "title": "Watermelon Sugar",
+   "artist": "Harry Styles",
+   "from": "Fine Line",
+   "key": "C major / D Dorian (open shapes)",
+   "capo": 0,
+   "bpm": 95,
+   "beatsPerBar": 4,
+   "subdiv": 4,
+   "timeLabel": "4/4 · 16ths",
+   "firstBeat": 0,
+   "practiceOnly": true,
+   "patterns": {
+    "full": {
+     "label": "Screenshot pattern — 16ths · draft (50%, 1 source)",
+     "s": "D...D..U.UD.D.DU",
+     "src": {
+      "label": "Your @leveviolao Instagram screenshot (16th-note strumming; one source, 50%)"
+     }
+    }
+   },
+   "strums": [
+    {
+     "label": "Screenshot — D D U U D D D U · 50% (1 source)",
+     "s": "D...D..U.UD.D.DU",
+     "src": {
+      "label": "Your @leveviolao Instagram screenshot (16th-note strumming; one source, 50%)"
+     }
+    }
+   ],
+   "versions": {
+    "simple": {
+     "label": "Open chords · practice",
+     "desc": "Dm → Am → C → G, one bar each. Repeat this four-bar practice loop; not a complete recording-timed chart. Chords: 100% (2 sources).",
+     "src": {
+      "label": "Your @leveviolao screenshot + Yousician (open Dm, Am, C, G)",
+      "url": "https://yousician.com/songs/guitar/watermelon-sugar/65f333c1d84aad891b663346"
+     },
+     "sections": [
+      {
+       "name": "Four-chord practice loop",
+       "feel": "full",
+       "bars": [
+        "Dm",
+        "Am",
+        "C",
+        "G"
+       ]
+      }
+     ]
+    }
+   },
+   "notes": [
+    "Count each beat as 1 e & a, 2 e & a, 3 e & a, 4 e & a. Numbers and & are down; e and a are up. Keep the hand moving continuously, even over skipped slots.",
+    "Beat 1: D · · · | Beat 2: D · · U | Beat 3: · U D · | Beat 4: D · D U.",
+    "Strike only 1, 2, a of 2, e and & of 3, 4, & and a of 4. The first stroke on beat 3 is skipped.",
+    "Start at 50–60 BPM in Practice mode. Count out loud, practise the rhythm on muted strings, then on Dm alone, then add Am, C and G. Increase toward 95 BPM when steady.",
+    "The screenshot labels offbeats with e (Portuguese for 'and'); the 16-slot grid uses standard English sixteenth-note counting.",
+    "Practice-only draft: the exact screenshot rhythm has one source and has not been independently checked against the original recording. No synced lyrics, recording map or backing track is supplied."
+   ],
+   "sources": [
+    {
+     "label": "Your @leveviolao Instagram screenshot (16th-note strumming; one source, 50%)"
+    },
+    {
+     "label": "Yousician — open chord shapes, standard tuning, 95 BPM",
+     "url": "https://yousician.com/songs/guitar/watermelon-sugar/65f333c1d84aad891b663346"
+    },
+    {
+     "label": "Hooktheory — harmony and tempo",
+     "url": "https://api.hooktheory.com/theorytab/view/harry-styles/watermelon-sugar"
+    }
+   ],
+   "links": [
+    {
+     "label": "Guitar lesson reference (Yousician)",
+     "url": "https://yousician.com/songs/guitar/watermelon-sugar/65f333c1d84aad891b663346"
+    }
+   ],
+   "qa": {
+    "g1": true,
+    "g2": true,
+    "g3": false
+   },
+   "rev": 1
+  }
+ ]
+}

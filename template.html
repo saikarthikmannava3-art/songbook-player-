@@ -588,9 +588,11 @@ const main=$("main"),shelf=$("shelf");
 const bpb=()=>cur.beatsPerBar||4, slots=()=>bpb()*sub();
 // each strumming pattern keeps its own grid: an 8-box pattern shows 1 & 2 & …, a 16-box one 1 e & a … (song default = cur.subdiv)
 function sub(){const b=cur.beatsPerBar||4,p=strum!=="auto"&&cur.strums&&cur.strums[+strum];if(p){const n=String(p.s).length;if(n===b*2)return 2;if(n===b*3)return 3;if(n===b*4)return 4;}return cur.subdiv||2;}
-function countLabels(){const n=bpb(),s=sub(),o=[];
+function countLabels(s=sub()){const n=bpb(),o=[];
   if(s===3&&n===2)return ["1","2","3","4","5","6"];
   for(let b=1;b<=n;b++){o.push(String(b));if(s===2)o.push("&");if(s===3)o.push("&","a");if(s===4)o.push("e","&","a");}return o;}
+function patternGrid(pattern){const pat=String(pattern),n=pat.length,cl=countLabels(n/bpb()),sl=el("div","slots");sl.style.gridTemplateColumns=`repeat(${n},auto)`;[...pat].forEach(x=>sl.appendChild(el("i",x!=="."&&x===x.toUpperCase()?"acc":"",ARW[x.toLowerCase()]||"·")));cl.forEach(x=>sl.appendChild(el("small",null,x)));return sl;}
+function patternReferenceLinks(p){const refs=p.references||[];if(!refs.length)return null;const w=el("div","sources");w.append("References: ");refs.forEach((x,i)=>{if(i)w.append(" · ");const a=el("a",null,x.label);a.href=x.url;a.target="_blank";a.rel="noopener";w.appendChild(a);});return w;}
 function sections(){const v=(cur.versions||{})[ver]||(cur.versions||{}).intermediate;return v?v.sections:(cur.sections||[]);}
 function patFor(sec){
   const n=slots();let p;
@@ -716,14 +718,13 @@ function renderSong(){
     b.addEventListener("click",()=>{ver=k;store.set("sb-ver-"+s.id,k);renderSong();});vs.appendChild(b);});
   vw.appendChild(vs);const vd=(s.versions||{})[ver];if(vd&&vd.desc){const p=el("p","vdesc note");p.appendChild(chordText(vd.desc,s));if(vd.src)p.appendChild(el("small","srcl",srcText(vd)));vw.appendChild(p);}pk.appendChild(vw);
   const sw=el("div");sw.appendChild(el("p","label","Strumming"));const ss=el("div","seg");
-  [["auto","Auto"]].concat((s.strums||[]).map((x,i)=>[String(i),"Pattern "+(i+1)])).forEach(([k,lab])=>{
+  [["auto","Auto"]].concat((s.strums||[]).map((x,i)=>[String(i),x.difficulty||"Pattern "+(i+1)])).forEach(([k,lab])=>{
     const b=el("button",null,lab);b.type="button";b.setAttribute("aria-pressed",k===strum?"true":"false");
     b.addEventListener("click",()=>{strum=k;store.set("sb-strum-"+s.id,k);renderSong();});ss.appendChild(b);});
   sw.appendChild(ss);
   {const p=el("div","vdesc note");
-   if(strum==="auto")p.append("Changes with the song: one let-ring strum per bar in soft intros, fuller patterns in verses and choruses. Pick a pattern to use it everywhere.");
-   else{const sp=s.strums[+strum],n=slots();p.append(String(sp.label)+" · used for the whole song, intro included.");p.appendChild(el("small","srcl",sp.src?srcText(sp):" · ⚠ no source"));
-     const sl=el("div","slots");sl.style.gridTemplateColumns=`repeat(${n},auto)`;[...String(sp.s).padEnd(n,".").slice(0,n)].forEach(x=>sl.appendChild(el("i",x!=="."&&x===x.toUpperCase()?"acc":"",ARW[x.toLowerCase()]||"·")));countLabels().forEach(x=>sl.appendChild(el("small",null,x)));p.appendChild(sl);}
+   if(strum==="auto")p.append(s.autoStrumNote||"Changes with the song: one let-ring strum per bar in soft intros, fuller patterns in verses and choruses. Pick a pattern to use it everywhere.");
+   else{const sp=s.strums[+strum];p.append(String(sp.label)+" · used for the whole song, intro included.");if(sp.practiceBpm)p.appendChild(el("small","srcl","Practice from "+sp.practiceBpm+" BPM · target "+s.bpm+" BPM"));p.appendChild(el("small","srcl",sp.src?srcText(sp):" · ⚠ no source"));p.appendChild(patternGrid(sp.s));const refs=patternReferenceLinks(sp);if(refs)p.appendChild(refs);}
    sw.appendChild(p);}
   pk.appendChild(sw);vc.appendChild(pk);
 
@@ -843,16 +844,11 @@ function renderSong(){
   used.forEach(x=>{const d=el("div","shape");d.style.borderTop="4px solid "+chordColor(x);const g=diagram(x);if(g)d.appendChild(g);{const sn=el("span",null,x);sn.style.color=chordColor(x);d.appendChild(sn);}shp.appendChild(d);});
   cw.appendChild(shp);info.appendChild(cw);
   const st=el("div");st.appendChild(el("p","label","Strumming patterns"));const sg=el("div","strums");
-  const rows=(s.strums||[]).map((p,i)=>["Pattern "+(i+1)+": "+p.label.replace(/^Pattern \d+ — /,""),p.s]).concat(Object.values(s.patterns||{}).map(p=>["Auto · "+p.label,p.s]));
-  rows.forEach(([lab,ps])=>{
-    const r=el("div","srow");r.appendChild(el("span","sname",lab));
-    const sl=el("div","slots");sl.style.gridTemplateColumns=`repeat(${n},auto)`;const pat=String(ps).padEnd(n,".").slice(0,n);
-    [...pat].forEach(c=>sl.appendChild(el("i",c!=="."&&c===c.toUpperCase()?"acc":"",ARW[c.toLowerCase()]||"·")));
-    cl.forEach(c=>sl.appendChild(el("small",null,c)));
-    r.appendChild(sl);sg.appendChild(r);});
+  const rows=(s.strums||[]).map((p,i)=>["Pattern "+(i+1)+": "+p.label.replace(/^Pattern \d+ — /,""),p]).concat(Object.values(s.patterns||{}).map(p=>["Auto · "+p.label,p]));
+  rows.forEach(([lab,p])=>{const r=el("div","srow");r.appendChild(el("span","sname",lab));r.appendChild(patternGrid(p.s));if(p.practiceBpm)r.appendChild(el("small","srcl","Start "+p.practiceBpm+" BPM · target "+s.bpm+" BPM"));const refs=patternReferenceLinks(p);if(refs)r.appendChild(refs);sg.appendChild(r);});
   st.appendChild(sg);info.appendChild(st);
   if(s.notes&&s.notes.length){const nw=el("div");nw.appendChild(el("p","label","Tips"));const ul=el("ul","notes");s.notes.forEach(x=>ul.appendChild(el("li",null,x)));nw.appendChild(ul);info.appendChild(nw);}
-  if(s.sources&&s.sources.length){const sp=el("p","sources");sp.append("Chord sources: ");s.sources.forEach((x,i)=>{if(!x.url||x.url==="#"){sp.appendChild(el("b",null,x.label));}else{const a=el("a",null,x.label);a.href=x.url;a.target="_blank";a.rel="noopener";sp.appendChild(a);}if(i<s.sources.length-1)sp.append(" · ");});info.appendChild(sp);}
+  if(s.sources&&s.sources.length){const sp=el("p","sources");sp.append("Chord & rhythm sources: ");s.sources.forEach((x,i)=>{if(!x.url||x.url==="#"){sp.appendChild(el("b",null,x.label));}else{const a=el("a",null,x.label);a.href=x.url;a.target="_blank";a.rel="noopener";sp.appendChild(a);}if(i<s.sources.length-1)sp.append(" · ");});info.appendChild(sp);}
   info.appendChild(el("p","sources","Your BPM, sync, version, strum and lyrics are remembered in this browser on this device."));
   main.appendChild(info);
   renderLyrics();
@@ -1488,8 +1484,7 @@ function renderWarmup(){
   c.appendChild(pl);g.appendChild(c);
   // strum
   const sp=(cur.strums||[])[0],st=el("div","box");st.appendChild(el("h4",null,"Strum to start with"));
-  if(sp){st.appendChild(el("div",null,sp.label));const sl=el("div","slots");const n=slots();sl.style.gridTemplateColumns=`repeat(${n},auto)`;
-    [...String(sp.s).padEnd(n,".").slice(0,n)].forEach(x=>sl.appendChild(el("i",x!=="."&&x===x.toUpperCase()?"acc":"",ARW[x.toLowerCase()]||"·")));countLabels().forEach(x=>sl.appendChild(el("small",null,x)));st.appendChild(sl);}
+  if(sp){st.appendChild(el("div",null,sp.label));st.appendChild(patternGrid(sp.s));if(sp.practiceBpm)st.appendChild(el("p","vdesc","Suggested start: "+sp.practiceBpm+" BPM · target "+cur.bpm+" BPM"));}
   st.appendChild(el("p","vdesc",d.fast?"Some bars have two chords: change on the beat where the new chord starts, keep the strum hand moving.":"One chord per bar: change on beat 1 and keep the strum hand moving."));
   g.appendChild(st);box.appendChild(g);
   // plan

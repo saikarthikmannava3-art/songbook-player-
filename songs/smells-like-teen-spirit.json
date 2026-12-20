@@ -43,6 +43,13 @@
           "s": "D...............",
           "src": {
             "label": "User-requested slow transition exercise"
+          },
+          "accent": {
+            "slots": [
+              0
+            ],
+            "kind": "suggested",
+            "label": "Single-chord entrance: emphasize the first attack gently; practice anchor, not a recorded accent."
           }
         },
         "mid": {
@@ -50,6 +57,13 @@
           "s": "D.......D.......",
           "src": {
             "label": "User-requested beginner transition exercise"
+          },
+          "accent": {
+            "slots": [
+              0
+            ],
+            "kind": "suggested",
+            "label": "Practice anchor on beat 1; not the original guitar riff accents."
           }
         },
         "full": {
@@ -58,6 +72,13 @@
           "src": {
             "label": "Riff Quest: continuous sixteenth motion and muted scratches",
             "url": "https://riff.quest/song-library/smells-like-teen-spirit"
+          },
+          "accent": {
+            "slots": [
+              0
+            ],
+            "kind": "suggested",
+            "label": "Existing muted-sixteenth transition exercise: stronger first scratch only; not the original guitar riff accents."
           }
         }
       },
@@ -67,6 +88,13 @@
           "s": "D.......D.......",
           "src": {
             "label": "User-requested slow power-chord transition practice"
+          },
+          "accent": {
+            "slots": [
+              0
+            ],
+            "kind": "suggested",
+            "label": "Practice anchor on beat 1; not the original guitar riff accents."
           }
         },
         {
@@ -75,6 +103,13 @@
           "src": {
             "label": "Riff Quest technique guide",
             "url": "https://riff.quest/song-library/smells-like-teen-spirit"
+          },
+          "accent": {
+            "slots": [
+              0
+            ],
+            "kind": "suggested",
+            "label": "Existing muted-sixteenth transition exercise: stronger first scratch only; not the original guitar riff accents."
           }
         }
       ],

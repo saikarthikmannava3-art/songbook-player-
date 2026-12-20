@@ -1,0 +1,217 @@
+{
+  "songbook": 1,
+  "songs": [
+    {
+      "id": "sahiba",
+      "order": 10,
+      "rev": 1,
+      "title": "Sahiba (Saheba) — Electric Lead",
+      "artist": "Aditya Rikhari",
+      "from": "Sahiba (2023)",
+      "key": "Bb minor",
+      "tuning": "E A D G B E",
+      "capo": 0,
+      "bpm": 100,
+      "beatsPerBar": 4,
+      "subdiv": 2,
+      "timeLabel": "4/4 · practice",
+      "firstBeat": 0,
+      "practiceOnly": true,
+      "youtube": "https://youtu.be/ZhhBlQC_5N8?is=E23UbSqfe_VhQnna",
+      "links": [
+        {
+          "label": "Your requested full-song video",
+          "url": "https://youtu.be/ZhhBlQC_5N8?is=E23UbSqfe_VhQnna"
+        },
+        {
+          "label": "Kush Plays — electric guitar solo lesson with tab",
+          "url": "https://www.youtube.com/watch?v=mLytRj-I31k"
+        },
+        {
+          "label": "Mike Atsushi — electric guitar cover with tabs",
+          "url": "https://www.youtube.com/watch?v=rT2uoeqy8HI"
+        },
+        {
+          "label": "E-Chords — lead tab reference (community transcription)",
+          "url": "https://www.e-chords.com/tabs/aditya-rikhari/sahiba"
+        },
+        {
+          "label": "Chordify — original recording: B-flat minor, 100 BPM",
+          "url": "https://chordify.net/chords/aditya-rikhari-songs/sahiba-chords"
+        },
+        {
+          "label": "Strumfy — standard tuning and harmony",
+          "url": "https://strumfy.com/en/song/aditya-rikhari/sahiba-37041"
+        }
+      ],
+      "patterns": {
+        "ring": {
+          "label": "Held harmony — lead practice",
+          "s": "D.......",
+          "src": {
+            "label": "Original practice accompaniment, not measured recording rhythm"
+          },
+          "accent": {
+            "slots": [
+              0
+            ],
+            "kind": "suggested",
+            "label": "Single-chord entrance: emphasize the first attack gently; practice anchor, not a recorded accent."
+          }
+        },
+        "mid": {
+          "label": "Quarter note accompaniment exercise",
+          "s": "D.d.d.d.",
+          "src": {
+            "label": "Original practice accompaniment, not measured recording rhythm"
+          },
+          "accent": {
+            "slots": [
+              0
+            ],
+            "kind": "suggested",
+            "label": "Original lead accompaniment exercise: emphasize the first chord attack only."
+          }
+        },
+        "full": {
+          "label": "Held harmony — lead practice",
+          "s": "D.......",
+          "src": {
+            "label": "Original practice accompaniment, not measured recording rhythm"
+          },
+          "accent": {
+            "slots": [
+              0
+            ],
+            "kind": "suggested",
+            "label": "Single-chord entrance: emphasize the first attack gently; practice anchor, not a recorded accent."
+          }
+        }
+      },
+      "strums": [
+        {
+          "label": "Lead backing practice — one chord attack per bar",
+          "s": "D.......",
+          "src": {
+            "label": "Original practice accompaniment, not measured recording rhythm"
+          },
+          "accent": {
+            "slots": [
+              0
+            ],
+            "kind": "suggested",
+            "label": "Single-chord entrance: emphasize the first attack gently; practice anchor, not a recorded accent."
+          }
+        }
+      ],
+      "versions": {
+        "simple": {
+          "label": "Lead practice · backing harmony (draft)",
+          "desc": "Focus on single-note melody and phrasing, not strumming. The chart below is a repeating harmony exercise; use the lead workspace above and the external tab lessons for the actual full-song melody.",
+          "src": {
+            "label": "Strumfy — standard tuning and harmony",
+            "url": "https://strumfy.com/en/song/aditya-rikhari/sahiba-37041"
+          },
+          "sections": [
+            {
+              "name": "Lead backing loop — not full-song timing",
+              "feel": "ring",
+              "bars": [
+                "Bbm",
+                "Fm",
+                "Ebm",
+                "Gb",
+                "Bbm",
+                "Fm",
+                "Ebm",
+                "Ab"
+              ]
+            }
+          ]
+        }
+      },
+      "notes": [
+        "Lead guitar is the primary arrangement. Learn the vocal-style melody phrase by phrase using the linked tab cover and solo tutorial.",
+        "B-flat minor pentatonic (Bb, Db, Eb, F, Ab) around frets 6–9 is a starting point; the song can use other notes and positions.",
+        "Practice at 50–60 BPM, then 75, 90, 100. Use alternate picking, slides, hammer-ons, controlled bends and vibrato.",
+        "The supplied video is retained exactly as provided; its contents and note timing could not be independently inspected. No note-for-note full song transcription or measured sync is claimed."
+      ],
+      "sources": [
+        {
+          "label": "Chordify — original recording: B-flat minor, 100 BPM",
+          "url": "https://chordify.net/chords/aditya-rikhari-songs/sahiba-chords"
+        },
+        {
+          "label": "Strumfy — standard tuning and harmony",
+          "url": "https://strumfy.com/en/song/aditya-rikhari/sahiba-37041"
+        },
+        {
+          "label": "Kush Plays — electric guitar solo lesson with tab",
+          "url": "https://www.youtube.com/watch?v=mLytRj-I31k"
+        },
+        {
+          "label": "Mike Atsushi — electric guitar cover with tabs",
+          "url": "https://www.youtube.com/watch?v=rT2uoeqy8HI"
+        },
+        {
+          "label": "E-Chords — lead tab reference (community transcription)",
+          "url": "https://www.e-chords.com/tabs/aditya-rikhari/sahiba"
+        },
+        {
+          "label": "User-provided full-song video (not independently inspected)",
+          "url": "https://youtu.be/ZhhBlQC_5N8?is=E23UbSqfe_VhQnna"
+        }
+      ],
+      "qa": {
+        "g1": true,
+        "g2": true,
+        "g3": false,
+        "g4": false,
+        "g5": false,
+        "g6": false,
+        "g7": false,
+        "g8": false,
+        "g9": false,
+        "disputed": "Reference harmony agrees; lead cover timing, full melody, and exact section structure unverified. Practice only."
+      },
+      "electric": {
+        "pickup": 4,
+        "volume": 10,
+        "tone1": 8,
+        "tone2": 9,
+        "sections": {
+          "Clean melody": [
+            "Clean",
+            3,
+            2,
+            5,
+            6,
+            6,
+            3,
+            2
+          ],
+          "Distorted chorus": [
+            "Crunch",
+            5,
+            2,
+            5,
+            7,
+            6,
+            3,
+            2
+          ],
+          "Sustained lead": [
+            "Brown",
+            4,
+            2,
+            5,
+            7,
+            5,
+            3,
+            2
+          ]
+        }
+      }
+    }
+  ]
+}

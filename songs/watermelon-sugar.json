@@ -51,7 +51,16 @@
           "url": "https://www.youtube.com/watch?v=l9gEAU3Mzp8&t=45s"
         }
       ],
-      "practiceBpm": 65
+      "practiceBpm": 65,
+      "accent": {
+        "slots": [
+          4,
+          13
+        ],
+        "kind": "suggested",
+        "label": "Suggested syncopated backbeat: beat 2 and the first attack after the skipped beat 4 (4e).",
+        "url": "https://www.guitarzero2hero.com/lesson/2765/accent-the-2-4-rhythm-exercise"
+      }
     }
   },
   "strums": [
@@ -73,7 +82,16 @@
           "label": "JustinGuitar community — Old Faithful with optional final upstroke (technique)",
           "url": "https://community.justinguitar.com/t/missing-down-strums-the-pattern/159245"
         }
-      ]
+      ],
+      "accent": {
+        "slots": [
+          2,
+          6
+        ],
+        "kind": "suggested",
+        "label": "Backbeat emphasis (beats 2 and 4); practice guidance, not a recording transcription.",
+        "url": "https://www.guitarzero2hero.com/lesson/2765/accent-the-2-4-rhythm-exercise"
+      }
     },
     {
       "difficulty": "Medium",
@@ -89,7 +107,16 @@
           "label": "GuitarZero2Hero — easy lesson at 0:45; screenshot at 1:43",
           "url": "https://www.youtube.com/watch?v=l9gEAU3Mzp8&t=45s"
         }
-      ]
+      ],
+      "accent": {
+        "slots": [
+          4,
+          13
+        ],
+        "kind": "suggested",
+        "label": "Suggested syncopated backbeat: beat 2 and the first attack after the skipped beat 4 (4e).",
+        "url": "https://www.guitarzero2hero.com/lesson/2765/accent-the-2-4-rhythm-exercise"
+      }
     },
     {
       "difficulty": "Hard",
@@ -109,7 +136,16 @@
           "label": "Zager Guitar — section 4; matching pattern",
           "url": "https://blog.zagerguitar.com/fun-songs-to-learn-on-the-guitar/"
         }
-      ]
+      ],
+      "accent": {
+        "slots": [
+          4,
+          13
+        ],
+        "kind": "suggested",
+        "label": "Suggested syncopated backbeat: beat 2 and the first attack after the skipped beat 4 (4e).",
+        "url": "https://www.guitarzero2hero.com/lesson/2765/accent-the-2-4-rhythm-exercise"
+      }
     }
   ],
   "versions": {

@@ -1,978 +1,1040 @@
 {
- "songbook": 1,
- "songs": [
-  {
-   "id": "nalone-pongenu",
-   "order": 6,
-   "title": "Nalone Pongenu Narmada",
-   "artist": "Harris Jayaraj",
-   "from": "Surya S/o Krishnan (Telugu) · Vaaranam Aayiram",
-   "key": "A (G shapes, capo 2)",
-   "capo": 2,
-   "bpm": 115,
-   "beatsPerBar": 4,
-   "subdiv": 4,
-   "timeLabel": "4/4 · 16ths",
-   "length": "6:15",
-   "firstBeat": 0.778,
-   "youtube": "https://www.youtube.com/watch?v=8HyuVJZe5Xk",
-   "patterns": {
-    "ring": {
-     "label": "Intro — let it ring (Naadan: hold, one up-stroke)",
-     "s": "D...............",
-     "src": {
-      "label": "Naadan intro (hold, one up-stroke)",
-      "url": "https://www.naadanchords.com/nenjukkul-peidhidum-vaaranam-aayiram"
-     }
-    },
-    "mid": {
-     "label": "Tutorial pattern (Hard), as the recording plays it",
-     "s": "D.dud.D.duduD.du",
-     "src": {
-      "label": "Your YouTube tutorial / recording"
-     }
-    },
-    "full": {
-     "label": "Tutorial pattern (Hard), as the recording plays it",
-     "s": "D.dud.D.duduD.du",
-     "src": {
-      "label": "Your YouTube tutorial / recording"
-     }
+  "songbook": 1,
+  "songs": [
+    {
+      "id": "nalone-pongenu",
+      "order": 6,
+      "title": "Nalone Pongenu Narmada",
+      "artist": "Harris Jayaraj",
+      "from": "Surya S/o Krishnan (Telugu) · Vaaranam Aayiram",
+      "key": "A (G shapes, capo 2)",
+      "capo": 2,
+      "bpm": 115,
+      "beatsPerBar": 4,
+      "subdiv": 4,
+      "timeLabel": "4/4 · 16ths",
+      "length": "6:15",
+      "firstBeat": 0.778,
+      "youtube": "https://www.youtube.com/watch?v=8HyuVJZe5Xk",
+      "patterns": {
+        "ring": {
+          "label": "Intro — let it ring (Naadan: hold, one up-stroke)",
+          "s": "D...............",
+          "src": {
+            "label": "Naadan intro (hold, one up-stroke)",
+            "url": "https://www.naadanchords.com/nenjukkul-peidhidum-vaaranam-aayiram"
+          },
+          "accent": {
+            "slots": [
+              0
+            ],
+            "kind": "suggested",
+            "label": "Single-chord entrance: emphasize the first attack gently; practice anchor, not a recorded accent."
+          }
+        },
+        "mid": {
+          "label": "Tutorial pattern (Hard), as the recording plays it",
+          "s": "D.dud.D.duduD.du",
+          "src": {
+            "label": "Your YouTube tutorial / recording"
+          },
+          "accent": {
+            "slots": [
+              0,
+              6,
+              12
+            ],
+            "kind": "documented",
+            "label": "Existing Songbook tutorial/recording analysis: beat 1, & of 2, beat 4."
+          }
+        },
+        "full": {
+          "label": "Tutorial pattern (Hard), as the recording plays it",
+          "s": "D.dud.D.duduD.du",
+          "src": {
+            "label": "Your YouTube tutorial / recording"
+          },
+          "accent": {
+            "slots": [
+              0,
+              6,
+              12
+            ],
+            "kind": "documented",
+            "label": "Existing Songbook tutorial/recording analysis: beat 1, & of 2, beat 4."
+          }
+        }
+      },
+      "strums": [
+        {
+          "label": "Easy — straight 8ths D U D U D U D U",
+          "s": "DUDUDUDU",
+          "src": {
+            "label": "IndianGuitarTabs 'DUDU DUDU' + Naadan 'D UDUD'",
+            "url": "https://www.indianguitartabs.com/chords/threads/naalone-pongenu-narmada-chords-from-the-telugu-movie-surya-so-krishnan.48747/"
+          },
+          "accent": {
+            "slots": [
+              0,
+              3,
+              6
+            ],
+            "kind": "suggested",
+            "label": "Practice adaptation of the existing recording's stresses: beat 1, & of 2, and beat 4."
+          }
+        },
+        {
+          "label": "Medium — D – DUDUD – DUDUDUDU (MJ Music Notes), 16ths, from beat 1",
+          "s": "D.DUDUD.DUDUDUDU",
+          "src": {
+            "label": "MJ Music Notes",
+            "url": "https://mjmusicnotes.com/nalone-pongenu-narmada-guitar-chords/"
+          },
+          "accent": {
+            "slots": [
+              0,
+              6,
+              12
+            ],
+            "kind": "suggested",
+            "label": "Practice adaptation of the existing recording's stresses: beat 1, & of 2, and beat 4."
+          }
+        },
+        {
+          "label": "Hard — your YouTube tutorial (D D U | D U D | D U D | D U D, cycle starts on the & of 2), as the recording plays it; accents on beat 1, the & of 2 and beat 4",
+          "s": "D.dud.D.duduD.du",
+          "src": {
+            "label": "Your YouTube tutorial (confirmed by the recording)"
+          },
+          "accent": {
+            "slots": [
+              0,
+              6,
+              12
+            ],
+            "kind": "documented",
+            "label": "Existing Songbook tutorial/recording analysis: beat 1, & of 2, beat 4."
+          }
+        },
+        {
+          "label": "Tutorial — D-DU | DUDU | DUDU | DUDU with accents: part 1 first down (beat 1), part 2 second down (& of 2), part 3 second up (a of 3), part 4 first down (beat 4)",
+          "s": "D.duduDududUDudu",
+          "src": {
+            "label": "Your YouTube tutorial — strum chart + accents at 3:10–4:11"
+          },
+          "accent": {
+            "slots": [
+              0,
+              6,
+              11,
+              12
+            ],
+            "kind": "documented",
+            "label": "User-provided tutorial accent chart at 3:10–4:11: beat 1, & of 2, a of 3, beat 4."
+          }
+        }
+      ],
+      "versions": {
+        "simple": {
+          "label": "Easy",
+          "desc": "From MJ Music Notes (written for this Telugu version): capo 2, five open chords G Em D C Am — no Bm, no F. Verse G · Em D · C · D; 'Oh shaanti' Am G D; 'Edho okati' G C G / Em C G then G D.",
+          "sections": [
+            {
+              "name": "Intro",
+              "feel": "ring",
+              "bars": [
+                "Am",
+                "G",
+                "D",
+                "D",
+                "Am",
+                "G",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Intro strum",
+              "feel": "mid",
+              "bars": [
+                "G",
+                "G",
+                "G",
+                "G"
+              ]
+            },
+            {
+              "name": "Verse 1",
+              "feel": "mid",
+              "bars": [
+                "G",
+                "G",
+                "Em",
+                "D",
+                "C",
+                "C",
+                "D",
+                "D",
+                "G",
+                "G",
+                "Em",
+                "D",
+                "C",
+                "C",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Chorus 1",
+              "feel": "full",
+              "bars": [
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Verse 2",
+              "feel": "mid",
+              "bars": [
+                "G",
+                "G",
+                "Em",
+                "D",
+                "C",
+                "C",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Interlude 1",
+              "feel": "mid",
+              "bars": [
+                "G",
+                "G",
+                "Em",
+                "D",
+                "C",
+                "C",
+                "D",
+                "D",
+                "G",
+                "G",
+                "Em",
+                "D",
+                "C",
+                "C",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Pre-chorus 1",
+              "feel": "full",
+              "bars": [
+                "G",
+                "C:2 G:2",
+                "Em",
+                "C:2 G:2",
+                "G",
+                "C:2 G:2",
+                "Em",
+                "C:2 G:2",
+                "G",
+                "D",
+                "G",
+                "D"
+              ]
+            },
+            {
+              "name": "Bridge 1",
+              "feel": "full",
+              "bars": [
+                "Am",
+                "G",
+                "Am",
+                "G",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Verse 3",
+              "feel": "mid",
+              "bars": [
+                "G",
+                "G",
+                "Em",
+                "D",
+                "C",
+                "C",
+                "D",
+                "D",
+                "G",
+                "G",
+                "Em",
+                "D",
+                "C",
+                "C",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Interlude 2",
+              "feel": "full",
+              "bars": [
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "C",
+                "G",
+                "C",
+                "G"
+              ]
+            },
+            {
+              "name": "Pre-chorus 2",
+              "feel": "full",
+              "bars": [
+                "G",
+                "C:2 G:2",
+                "Em",
+                "C:2 G:2",
+                "G",
+                "C:2 G:2",
+                "Em",
+                "C:2 G:2",
+                "G",
+                "D",
+                "G",
+                "D"
+              ]
+            },
+            {
+              "name": "Bridge 2",
+              "feel": "full",
+              "bars": [
+                "Am",
+                "G",
+                "Am",
+                "G",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Verse 4",
+              "feel": "mid",
+              "bars": [
+                "G",
+                "G",
+                "Em",
+                "D",
+                "C",
+                "C",
+                "D",
+                "D",
+                "G",
+                "G",
+                "Em",
+                "D",
+                "C",
+                "C",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Chorus 2",
+              "feel": "full",
+              "bars": [
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D"
+              ]
+            },
+            {
+              "name": "Outro",
+              "feel": "ring",
+              "bars": [
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "C",
+                "G",
+                "C",
+                "G"
+              ]
+            }
+          ],
+          "src": {
+            "label": "MJ Music Notes",
+            "url": "https://mjmusicnotes.com/nalone-pongenu-narmada-guitar-chords/"
+          }
+        },
+        "intermediate": {
+          "label": "Medium",
+          "desc": "From Naadan Chords (key A), confirmed by UG ver 2, IndianGuitarTabs and your recording: capo 2, verse G · Em D · Bm C · D, 'Oh shaanti' Am G D, bridge Am C G / Am G F / Am G D. Adds Bm and F.",
+          "sections": [
+            {
+              "name": "Intro",
+              "feel": "ring",
+              "bars": [
+                "Am",
+                "G:2 D:2",
+                "D",
+                "D",
+                "Am:2 G:2",
+                "G:2 Am:2",
+                "Am",
+                "D"
+              ]
+            },
+            {
+              "name": "Intro strum",
+              "feel": "mid",
+              "bars": [
+                "G:2 Gsus2:2",
+                "G:2 Gsus2:2",
+                "G:2 Gsus2:2",
+                "G:2 Gsus2:2"
+              ]
+            },
+            {
+              "name": "Verse 1",
+              "feel": "mid",
+              "bars": [
+                "G",
+                "G",
+                "Em",
+                "D",
+                "Bm",
+                "C",
+                "D",
+                "D",
+                "G",
+                "G",
+                "Em",
+                "D",
+                "Bm",
+                "C",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Chorus 1",
+              "feel": "full",
+              "bars": [
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Verse 2",
+              "feel": "mid",
+              "bars": [
+                "G",
+                "G",
+                "Em",
+                "D",
+                "Bm",
+                "C",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Interlude 1",
+              "feel": "mid",
+              "bars": [
+                "G",
+                "G",
+                "Em",
+                "D",
+                "Bm",
+                "C",
+                "D",
+                "D",
+                "G",
+                "G",
+                "Em",
+                "D",
+                "Bm",
+                "C",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Pre-chorus 1",
+              "feel": "full",
+              "bars": [
+                "G",
+                "C:2 G:2",
+                "Em",
+                "C:2 G:2",
+                "G",
+                "C:2 G:2",
+                "Em",
+                "C:2 G:2",
+                "G",
+                "A:2 D:2",
+                "G",
+                "A:2 D:2"
+              ]
+            },
+            {
+              "name": "Bridge 1",
+              "feel": "full",
+              "bars": [
+                "Am:3 C:1",
+                "C:1 G:3",
+                "Am:3 C:1",
+                "C:1 G:3",
+                "Am:2 G:1 F:1",
+                "F",
+                "Am:2 G:1 D:1",
+                "D",
+                "Am:2 G:1 F:1",
+                "F",
+                "Am:2 G:1 D:1",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Verse 3",
+              "feel": "mid",
+              "bars": [
+                "G",
+                "G",
+                "Em",
+                "D",
+                "Bm",
+                "C",
+                "D",
+                "D",
+                "G",
+                "G",
+                "Em",
+                "D",
+                "Bm",
+                "C",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Interlude 2",
+              "feel": "full",
+              "bars": [
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "C",
+                "G",
+                "C",
+                "G"
+              ]
+            },
+            {
+              "name": "Pre-chorus 2",
+              "feel": "full",
+              "bars": [
+                "G",
+                "C:2 G:2",
+                "Em",
+                "C:2 G:2",
+                "G",
+                "C:2 G:2",
+                "Em",
+                "C:2 G:2",
+                "G",
+                "A:2 D:2",
+                "G",
+                "A:2 D:2"
+              ]
+            },
+            {
+              "name": "Bridge 2",
+              "feel": "full",
+              "bars": [
+                "Am:3 C:1",
+                "C:1 G:3",
+                "Am:3 C:1",
+                "C:1 G:3",
+                "Am:2 G:1 F:1",
+                "F",
+                "Am:2 G:1 D:1",
+                "D",
+                "Am:2 G:1 Bm:1",
+                "Bm",
+                "Am:2 G:1 D:1",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Verse 4",
+              "feel": "mid",
+              "bars": [
+                "G",
+                "G",
+                "Em",
+                "D",
+                "Bm",
+                "C",
+                "D",
+                "D",
+                "G",
+                "G",
+                "Em",
+                "D",
+                "Bm",
+                "C",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Chorus 2",
+              "feel": "full",
+              "bars": [
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D"
+              ]
+            },
+            {
+              "name": "Outro",
+              "feel": "ring",
+              "bars": [
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "C",
+                "G",
+                "C",
+                "G"
+              ]
+            }
+          ],
+          "src": {
+            "label": "Naadan Chords",
+            "url": "https://www.naadanchords.com/nenjukkul-peidhidum-vaaranam-aayiram"
+          }
+        },
+        "band": {
+          "label": "Hard",
+          "desc": "Naadan Chords plus the colour chords from UG ver 2 (G ↔ Gsus2 on the first verse line) and IndianGuitarTabs (Csus2, Dsus2 → D at the line ends), placed beat by beat to your recording. Gsus2 = 3x0233, Csus2 = x30033, Dsus2 = xx0230.",
+          "sections": [
+            {
+              "name": "Intro",
+              "feel": "ring",
+              "bars": [
+                "Am:3 D:1",
+                "G:2 Am:1 D:1",
+                "D",
+                "D",
+                "Am:1 D:1 G:2",
+                "G:1 Bm:1 Am:2",
+                "Am",
+                "D:3 G:1"
+              ]
+            },
+            {
+              "name": "Intro strum",
+              "feel": "mid",
+              "bars": [
+                "G:2 Gsus2:1 G:1",
+                "G:2 Gsus2:1 G:1",
+                "G:2 Gsus2:1 G:1",
+                "G:2 Gsus2:1 G:1"
+              ]
+            },
+            {
+              "name": "Verse 1",
+              "feel": "mid",
+              "bars": [
+                "G:2 Gsus2:2",
+                "G:2 Gsus2:2",
+                "Em",
+                "D",
+                "Bm",
+                "Csus2",
+                "Dsus2:2 D:2",
+                "D",
+                "G:2 Gsus2:2",
+                "G:2 Gsus2:2",
+                "Em",
+                "D",
+                "Bm",
+                "Csus2",
+                "Dsus2:2 D:2",
+                "D"
+              ]
+            },
+            {
+              "name": "Chorus 1",
+              "feel": "full",
+              "bars": [
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Verse 2",
+              "feel": "mid",
+              "bars": [
+                "G:2 Gsus2:2",
+                "G:2 Gsus2:2",
+                "Em",
+                "D",
+                "Bm",
+                "Csus2",
+                "Dsus2:2 D:2",
+                "D"
+              ]
+            },
+            {
+              "name": "Interlude 1",
+              "feel": "mid",
+              "bars": [
+                "G:2 Gsus2:2",
+                "G:2 Gsus2:2",
+                "Em",
+                "D",
+                "Bm",
+                "Csus2",
+                "Dsus2:2 D:2",
+                "D",
+                "G:2 Gsus2:2",
+                "G:2 Gsus2:2",
+                "Em",
+                "D",
+                "Bm",
+                "Csus2",
+                "Dsus2:2 D:2",
+                "D"
+              ]
+            },
+            {
+              "name": "Pre-chorus 1",
+              "feel": "full",
+              "bars": [
+                "G",
+                "C:2 G:2",
+                "Em",
+                "C:2 G:2",
+                "G",
+                "C:2 G:2",
+                "Em",
+                "C:2 G:2",
+                "G",
+                "A:2 D:2",
+                "G",
+                "A:2 D:2"
+              ]
+            },
+            {
+              "name": "Bridge 1",
+              "feel": "full",
+              "bars": [
+                "Am:3 C:1",
+                "C:1 G:3",
+                "Am:3 C:1",
+                "C:1 G:3",
+                "Am:2 G:1 F:1",
+                "F",
+                "Am:2 G:1 D:1",
+                "D",
+                "Am:2 G:1 F:1",
+                "F",
+                "Am:2 G:1 D:1",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Verse 3",
+              "feel": "mid",
+              "bars": [
+                "G:2 Gsus2:2",
+                "G:2 Gsus2:2",
+                "Em",
+                "D",
+                "Bm",
+                "Csus2",
+                "Dsus2:2 D:2",
+                "D",
+                "G:2 Gsus2:2",
+                "G:2 Gsus2:2",
+                "Em",
+                "D",
+                "Bm",
+                "Csus2",
+                "Dsus2:2 D:2",
+                "D"
+              ]
+            },
+            {
+              "name": "Interlude 2",
+              "feel": "full",
+              "bars": [
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "C",
+                "G",
+                "C",
+                "G"
+              ]
+            },
+            {
+              "name": "Pre-chorus 2",
+              "feel": "full",
+              "bars": [
+                "G",
+                "C:2 G:2",
+                "Em",
+                "C:2 G:2",
+                "G",
+                "C:2 G:2",
+                "Em",
+                "C:2 G:2",
+                "G",
+                "A:2 D:2",
+                "G",
+                "A:2 D:2"
+              ]
+            },
+            {
+              "name": "Bridge 2",
+              "feel": "full",
+              "bars": [
+                "Am:3 C:1",
+                "C:1 G:3",
+                "Am:3 C:1",
+                "C:1 G:3",
+                "Am:2 G:1 F:1",
+                "F",
+                "Am:2 G:1 D:1",
+                "D",
+                "Am:2 G:1 Bm:1",
+                "Bm",
+                "Am:2 G:1 D:1",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Verse 4",
+              "feel": "mid",
+              "bars": [
+                "G:2 Gsus2:2",
+                "G:2 Gsus2:2",
+                "Em",
+                "D",
+                "Bm",
+                "Csus2",
+                "Dsus2:2 D:2",
+                "D",
+                "G:2 Gsus2:2",
+                "G:2 Gsus2:2",
+                "Em",
+                "D",
+                "Bm",
+                "Csus2",
+                "Dsus2:2 D:2",
+                "D"
+              ]
+            },
+            {
+              "name": "Chorus 2",
+              "feel": "full",
+              "bars": [
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D"
+              ]
+            },
+            {
+              "name": "Outro",
+              "feel": "ring",
+              "bars": [
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "Am:1 G:2 D:1",
+                "D",
+                "C",
+                "G",
+                "C",
+                "G"
+              ]
+            }
+          ],
+          "src": {
+            "label": "Naadan + Ultimate Guitar ver 2 + IndianGuitarTabs",
+            "url": "https://tabs.ultimate-guitar.com/tab/surya-so-krishnan/naalone-pongenu-narmada-chords-3120929"
+          }
+        }
+      },
+      "notes": [
+        "Capo 2, G shapes (sounds in A). 115 BPM, timed to your MP3 (first beat 0.78 s; bar lines re-checked against the bass and chord changes on 2026-11-12).",
+        "Strumming (your tutorial): keep the hand moving in 16ths and play D D U | D U D | D U D | D U D — 12 strokes, 4 misses. Counted from beat 1 of the bar: D . d u d . D . d u d u D . d u — the tutorial's cycle starts on the & of 2. Accent beat 1 (the heaviest hit in the recording), the & of 2 and beat 4.",
+        "Tutorial strum chart: D-DU | DUDU | DUDU | DUDU — each part is one beat of 16ths, starting on beat 1. Accents (tutorial 3:10–4:11): part 1 first down = beat 1, part 2 second down = & of 2, part 3 second up = a of 3, part 4 first down = beat 4. Beat 1, beat 4 and the & of 2 are also the three hardest guitar hits in the recording.",
+        "Intro strum G ↔ Gsus2 (capo 2; A ↔ Asus2 in the tutorial): keep strumming and lift your index finger on the first up-stroke of part 3, put it back on the last up-stroke of part 4. Gsus2 = 3x0233.",
+        "Intro lick on the B and G strings (capo 2): B 0-2-3-5-3/5p3-2-0, then G 2-2, B 5-5; second time end G 2-2-2, B 2-0.",
+        "'Oh shaanti' lines: Am (1 beat) G (2 beats) D (1 beat), then a full bar of D.",
+        "Hard chords: Bm → Bm7 (x20202) or D/F#; F → Fmaj7 (xx3210)."
+      ],
+      "sources": [
+        {
+          "label": "Naadan Chords (key A, 115 BPM)",
+          "url": "https://www.naadanchords.com/nenjukkul-peidhidum-vaaranam-aayiram"
+        },
+        {
+          "label": "ChordU lesson (A E Bm D F#m)",
+          "url": "https://chordu.com/chords-tabs-nalone-pongenu-nenjukkul-peidhidum-guitar-lead-lesson-surya-son-of-krishnan-vaaranam-aayiram-id_aJZIq3_nkoE"
+        },
+        {
+          "label": "Chordify (Bm A E D)",
+          "url": "https://chordify.net/chords/harris-jayaraj-songs/nenjukkul-peidhidum-chords?version=youtube%3ALSZL8wsHaiY"
+        },
+        {
+          "label": "MJ Music Notes — Telugu version: capo 2, G Em D C Am, 115 BPM, strum D–DUDUD–DUDUDUDU",
+          "url": "https://mjmusicnotes.com/nalone-pongenu-narmada-guitar-chords/"
+        },
+        {
+          "label": "Indian Guitar Tabs forum — original key A, intro/strum notes",
+          "url": "https://www.indianguitartabs.com/chords/threads/naalone-pongenu-narmada-full-song-chords-in-orginal-scale.54697/"
+        },
+        {
+          "label": "Ultimate Guitar ver 2 (key A, A↔Asus2, Telugu lyrics)",
+          "url": "https://tabs.ultimate-guitar.com/tab/surya-so-krishnan/naalone-pongenu-narmada-chords-3120929"
+        },
+        {
+          "label": "IndianGuitarTabs — Telugu thread ('DUDU DUDU DU')",
+          "url": "https://www.indianguitartabs.com/chords/threads/naalone-pongenu-narmada-chords-from-the-telugu-movie-surya-so-krishnan.48747/"
+        },
+        {
+          "label": "Your recording (Naalona Pongenu MP3)",
+          "url": "#"
+        }
+      ],
+      "links": [
+        {
+          "label": "Telugu video (Sony Music South)",
+          "url": "https://www.youtube.com/watch?v=8HyuVJZe5Xk"
+        },
+        {
+          "label": "Lead riff lesson",
+          "url": "https://www.youtube.com/watch?v=aJZIq3_nkoE"
+        }
+      ],
+      "qa": {
+        "g1": true,
+        "g2": true,
+        "g3": true,
+        "g8": true,
+        "g4": true,
+        "g5": true,
+        "g6": true,
+        "g7": true,
+        "top1": 0.858,
+        "top2": 0.977,
+        "bpm_measured": 114.96,
+        "disputed": "Gate 6 scored on the instruments only (Demucs stems): on the full mix the sung melody pulls the A chords towards Asus2 (75.7%). Easy follows MJ Music Notes (no Bm/F); UG ver 2's F#m on chorus lines 2/4 and A–F#m–E in 'Edho okati' not used — the recording plays A and A–D–A. | 2026-11-12 re-check: bar lines were 1 beat late (bass 6x stronger and most chord changes on the old beat 4) — map shifted −1 beat; chart fit 0.47 → 0.61. Reviewed claims: 'Velayentha' G–A–D kept (A heard 2 beats in both pre-choruses, UG/MJ drop it); 'Naathoti raa' Am–C–G kept (no F heard; F belongs to 'Eeme evaro').",
+        "g9": true
+      },
+      "rev": 4,
+      "map": [
+        0.778,
+        17.613,
+        25.972,
+        59.385,
+        78.147,
+        94.842,
+        128.256,
+        153.287,
+        180.431,
+        213.798,
+        234.696,
+        259.727,
+        286.848,
+        320.238,
+        336.934
+      ]
     }
-   },
-   "strums": [
-    {
-     "label": "Easy — straight 8ths D U D U D U D U",
-     "s": "DUDUDUDU",
-     "src": {
-      "label": "IndianGuitarTabs 'DUDU DUDU' + Naadan 'D UDUD'",
-      "url": "https://www.indianguitartabs.com/chords/threads/naalone-pongenu-narmada-chords-from-the-telugu-movie-surya-so-krishnan.48747/"
-     }
-    },
-    {
-     "label": "Medium — D – DUDUD – DUDUDUDU (MJ Music Notes), 16ths, from beat 1",
-     "s": "D.DUDUD.DUDUDUDU",
-     "src": {
-      "label": "MJ Music Notes",
-      "url": "https://mjmusicnotes.com/nalone-pongenu-narmada-guitar-chords/"
-     }
-    },
-    {
-     "label": "Hard — your YouTube tutorial (D D U | D U D | D U D | D U D, cycle starts on the & of 2), as the recording plays it; accents on beat 1, the & of 2 and beat 4",
-     "s": "D.dud.D.duduD.du",
-     "src": {
-      "label": "Your YouTube tutorial (confirmed by the recording)"
-     }
-    },
-    {
-     "label": "Tutorial — D-DU | DUDU | DUDU | DUDU with accents: part 1 first down (beat 1), part 2 second down (& of 2), part 3 second up (a of 3), part 4 first down (beat 4)",
-     "s": "D.duduDududUDudu",
-     "src": {
-      "label": "Your YouTube tutorial — strum chart + accents at 3:10–4:11"
-     }
-    }
-   ],
-   "versions": {
-    "simple": {
-     "label": "Easy",
-     "desc": "From MJ Music Notes (written for this Telugu version): capo 2, five open chords G Em D C Am — no Bm, no F. Verse G · Em D · C · D; 'Oh shaanti' Am G D; 'Edho okati' G C G / Em C G then G D.",
-     "sections": [
-      {
-       "name": "Intro",
-       "feel": "ring",
-       "bars": [
-        "Am",
-        "G",
-        "D",
-        "D",
-        "Am",
-        "G",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Intro strum",
-       "feel": "mid",
-       "bars": [
-        "G",
-        "G",
-        "G",
-        "G"
-       ]
-      },
-      {
-       "name": "Verse 1",
-       "feel": "mid",
-       "bars": [
-        "G",
-        "G",
-        "Em",
-        "D",
-        "C",
-        "C",
-        "D",
-        "D",
-        "G",
-        "G",
-        "Em",
-        "D",
-        "C",
-        "C",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Chorus 1",
-       "feel": "full",
-       "bars": [
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Verse 2",
-       "feel": "mid",
-       "bars": [
-        "G",
-        "G",
-        "Em",
-        "D",
-        "C",
-        "C",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Interlude 1",
-       "feel": "mid",
-       "bars": [
-        "G",
-        "G",
-        "Em",
-        "D",
-        "C",
-        "C",
-        "D",
-        "D",
-        "G",
-        "G",
-        "Em",
-        "D",
-        "C",
-        "C",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Pre-chorus 1",
-       "feel": "full",
-       "bars": [
-        "G",
-        "C:2 G:2",
-        "Em",
-        "C:2 G:2",
-        "G",
-        "C:2 G:2",
-        "Em",
-        "C:2 G:2",
-        "G",
-        "D",
-        "G",
-        "D"
-       ]
-      },
-      {
-       "name": "Bridge 1",
-       "feel": "full",
-       "bars": [
-        "Am",
-        "G",
-        "Am",
-        "G",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Verse 3",
-       "feel": "mid",
-       "bars": [
-        "G",
-        "G",
-        "Em",
-        "D",
-        "C",
-        "C",
-        "D",
-        "D",
-        "G",
-        "G",
-        "Em",
-        "D",
-        "C",
-        "C",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Interlude 2",
-       "feel": "full",
-       "bars": [
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "C",
-        "G",
-        "C",
-        "G"
-       ]
-      },
-      {
-       "name": "Pre-chorus 2",
-       "feel": "full",
-       "bars": [
-        "G",
-        "C:2 G:2",
-        "Em",
-        "C:2 G:2",
-        "G",
-        "C:2 G:2",
-        "Em",
-        "C:2 G:2",
-        "G",
-        "D",
-        "G",
-        "D"
-       ]
-      },
-      {
-       "name": "Bridge 2",
-       "feel": "full",
-       "bars": [
-        "Am",
-        "G",
-        "Am",
-        "G",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Verse 4",
-       "feel": "mid",
-       "bars": [
-        "G",
-        "G",
-        "Em",
-        "D",
-        "C",
-        "C",
-        "D",
-        "D",
-        "G",
-        "G",
-        "Em",
-        "D",
-        "C",
-        "C",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Chorus 2",
-       "feel": "full",
-       "bars": [
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D"
-       ]
-      },
-      {
-       "name": "Outro",
-       "feel": "ring",
-       "bars": [
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "C",
-        "G",
-        "C",
-        "G"
-       ]
-      }
-     ],
-     "src": {
-      "label": "MJ Music Notes",
-      "url": "https://mjmusicnotes.com/nalone-pongenu-narmada-guitar-chords/"
-     }
-    },
-    "intermediate": {
-     "label": "Medium",
-     "desc": "From Naadan Chords (key A), confirmed by UG ver 2, IndianGuitarTabs and your recording: capo 2, verse G · Em D · Bm C · D, 'Oh shaanti' Am G D, bridge Am C G / Am G F / Am G D. Adds Bm and F.",
-     "sections": [
-      {
-       "name": "Intro",
-       "feel": "ring",
-       "bars": [
-        "Am",
-        "G:2 D:2",
-        "D",
-        "D",
-        "Am:2 G:2",
-        "G:2 Am:2",
-        "Am",
-        "D"
-       ]
-      },
-      {
-       "name": "Intro strum",
-       "feel": "mid",
-       "bars": [
-        "G:2 Gsus2:2",
-        "G:2 Gsus2:2",
-        "G:2 Gsus2:2",
-        "G:2 Gsus2:2"
-       ]
-      },
-      {
-       "name": "Verse 1",
-       "feel": "mid",
-       "bars": [
-        "G",
-        "G",
-        "Em",
-        "D",
-        "Bm",
-        "C",
-        "D",
-        "D",
-        "G",
-        "G",
-        "Em",
-        "D",
-        "Bm",
-        "C",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Chorus 1",
-       "feel": "full",
-       "bars": [
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Verse 2",
-       "feel": "mid",
-       "bars": [
-        "G",
-        "G",
-        "Em",
-        "D",
-        "Bm",
-        "C",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Interlude 1",
-       "feel": "mid",
-       "bars": [
-        "G",
-        "G",
-        "Em",
-        "D",
-        "Bm",
-        "C",
-        "D",
-        "D",
-        "G",
-        "G",
-        "Em",
-        "D",
-        "Bm",
-        "C",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Pre-chorus 1",
-       "feel": "full",
-       "bars": [
-        "G",
-        "C:2 G:2",
-        "Em",
-        "C:2 G:2",
-        "G",
-        "C:2 G:2",
-        "Em",
-        "C:2 G:2",
-        "G",
-        "A:2 D:2",
-        "G",
-        "A:2 D:2"
-       ]
-      },
-      {
-       "name": "Bridge 1",
-       "feel": "full",
-       "bars": [
-        "Am:3 C:1",
-        "C:1 G:3",
-        "Am:3 C:1",
-        "C:1 G:3",
-        "Am:2 G:1 F:1",
-        "F",
-        "Am:2 G:1 D:1",
-        "D",
-        "Am:2 G:1 F:1",
-        "F",
-        "Am:2 G:1 D:1",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Verse 3",
-       "feel": "mid",
-       "bars": [
-        "G",
-        "G",
-        "Em",
-        "D",
-        "Bm",
-        "C",
-        "D",
-        "D",
-        "G",
-        "G",
-        "Em",
-        "D",
-        "Bm",
-        "C",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Interlude 2",
-       "feel": "full",
-       "bars": [
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "C",
-        "G",
-        "C",
-        "G"
-       ]
-      },
-      {
-       "name": "Pre-chorus 2",
-       "feel": "full",
-       "bars": [
-        "G",
-        "C:2 G:2",
-        "Em",
-        "C:2 G:2",
-        "G",
-        "C:2 G:2",
-        "Em",
-        "C:2 G:2",
-        "G",
-        "A:2 D:2",
-        "G",
-        "A:2 D:2"
-       ]
-      },
-      {
-       "name": "Bridge 2",
-       "feel": "full",
-       "bars": [
-        "Am:3 C:1",
-        "C:1 G:3",
-        "Am:3 C:1",
-        "C:1 G:3",
-        "Am:2 G:1 F:1",
-        "F",
-        "Am:2 G:1 D:1",
-        "D",
-        "Am:2 G:1 Bm:1",
-        "Bm",
-        "Am:2 G:1 D:1",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Verse 4",
-       "feel": "mid",
-       "bars": [
-        "G",
-        "G",
-        "Em",
-        "D",
-        "Bm",
-        "C",
-        "D",
-        "D",
-        "G",
-        "G",
-        "Em",
-        "D",
-        "Bm",
-        "C",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Chorus 2",
-       "feel": "full",
-       "bars": [
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D"
-       ]
-      },
-      {
-       "name": "Outro",
-       "feel": "ring",
-       "bars": [
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "C",
-        "G",
-        "C",
-        "G"
-       ]
-      }
-     ],
-     "src": {
-      "label": "Naadan Chords",
-      "url": "https://www.naadanchords.com/nenjukkul-peidhidum-vaaranam-aayiram"
-     }
-    },
-    "band": {
-     "label": "Hard",
-     "desc": "Naadan Chords plus the colour chords from UG ver 2 (G ↔ Gsus2 on the first verse line) and IndianGuitarTabs (Csus2, Dsus2 → D at the line ends), placed beat by beat to your recording. Gsus2 = 3x0233, Csus2 = x30033, Dsus2 = xx0230.",
-     "sections": [
-      {
-       "name": "Intro",
-       "feel": "ring",
-       "bars": [
-        "Am:3 D:1",
-        "G:2 Am:1 D:1",
-        "D",
-        "D",
-        "Am:1 D:1 G:2",
-        "G:1 Bm:1 Am:2",
-        "Am",
-        "D:3 G:1"
-       ]
-      },
-      {
-       "name": "Intro strum",
-       "feel": "mid",
-       "bars": [
-        "G:2 Gsus2:1 G:1",
-        "G:2 Gsus2:1 G:1",
-        "G:2 Gsus2:1 G:1",
-        "G:2 Gsus2:1 G:1"
-       ]
-      },
-      {
-       "name": "Verse 1",
-       "feel": "mid",
-       "bars": [
-        "G:2 Gsus2:2",
-        "G:2 Gsus2:2",
-        "Em",
-        "D",
-        "Bm",
-        "Csus2",
-        "Dsus2:2 D:2",
-        "D",
-        "G:2 Gsus2:2",
-        "G:2 Gsus2:2",
-        "Em",
-        "D",
-        "Bm",
-        "Csus2",
-        "Dsus2:2 D:2",
-        "D"
-       ]
-      },
-      {
-       "name": "Chorus 1",
-       "feel": "full",
-       "bars": [
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Verse 2",
-       "feel": "mid",
-       "bars": [
-        "G:2 Gsus2:2",
-        "G:2 Gsus2:2",
-        "Em",
-        "D",
-        "Bm",
-        "Csus2",
-        "Dsus2:2 D:2",
-        "D"
-       ]
-      },
-      {
-       "name": "Interlude 1",
-       "feel": "mid",
-       "bars": [
-        "G:2 Gsus2:2",
-        "G:2 Gsus2:2",
-        "Em",
-        "D",
-        "Bm",
-        "Csus2",
-        "Dsus2:2 D:2",
-        "D",
-        "G:2 Gsus2:2",
-        "G:2 Gsus2:2",
-        "Em",
-        "D",
-        "Bm",
-        "Csus2",
-        "Dsus2:2 D:2",
-        "D"
-       ]
-      },
-      {
-       "name": "Pre-chorus 1",
-       "feel": "full",
-       "bars": [
-        "G",
-        "C:2 G:2",
-        "Em",
-        "C:2 G:2",
-        "G",
-        "C:2 G:2",
-        "Em",
-        "C:2 G:2",
-        "G",
-        "A:2 D:2",
-        "G",
-        "A:2 D:2"
-       ]
-      },
-      {
-       "name": "Bridge 1",
-       "feel": "full",
-       "bars": [
-        "Am:3 C:1",
-        "C:1 G:3",
-        "Am:3 C:1",
-        "C:1 G:3",
-        "Am:2 G:1 F:1",
-        "F",
-        "Am:2 G:1 D:1",
-        "D",
-        "Am:2 G:1 F:1",
-        "F",
-        "Am:2 G:1 D:1",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Verse 3",
-       "feel": "mid",
-       "bars": [
-        "G:2 Gsus2:2",
-        "G:2 Gsus2:2",
-        "Em",
-        "D",
-        "Bm",
-        "Csus2",
-        "Dsus2:2 D:2",
-        "D",
-        "G:2 Gsus2:2",
-        "G:2 Gsus2:2",
-        "Em",
-        "D",
-        "Bm",
-        "Csus2",
-        "Dsus2:2 D:2",
-        "D"
-       ]
-      },
-      {
-       "name": "Interlude 2",
-       "feel": "full",
-       "bars": [
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "C",
-        "G",
-        "C",
-        "G"
-       ]
-      },
-      {
-       "name": "Pre-chorus 2",
-       "feel": "full",
-       "bars": [
-        "G",
-        "C:2 G:2",
-        "Em",
-        "C:2 G:2",
-        "G",
-        "C:2 G:2",
-        "Em",
-        "C:2 G:2",
-        "G",
-        "A:2 D:2",
-        "G",
-        "A:2 D:2"
-       ]
-      },
-      {
-       "name": "Bridge 2",
-       "feel": "full",
-       "bars": [
-        "Am:3 C:1",
-        "C:1 G:3",
-        "Am:3 C:1",
-        "C:1 G:3",
-        "Am:2 G:1 F:1",
-        "F",
-        "Am:2 G:1 D:1",
-        "D",
-        "Am:2 G:1 Bm:1",
-        "Bm",
-        "Am:2 G:1 D:1",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Verse 4",
-       "feel": "mid",
-       "bars": [
-        "G:2 Gsus2:2",
-        "G:2 Gsus2:2",
-        "Em",
-        "D",
-        "Bm",
-        "Csus2",
-        "Dsus2:2 D:2",
-        "D",
-        "G:2 Gsus2:2",
-        "G:2 Gsus2:2",
-        "Em",
-        "D",
-        "Bm",
-        "Csus2",
-        "Dsus2:2 D:2",
-        "D"
-       ]
-      },
-      {
-       "name": "Chorus 2",
-       "feel": "full",
-       "bars": [
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D"
-       ]
-      },
-      {
-       "name": "Outro",
-       "feel": "ring",
-       "bars": [
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "Am:1 G:2 D:1",
-        "D",
-        "C",
-        "G",
-        "C",
-        "G"
-       ]
-      }
-     ],
-     "src": {
-      "label": "Naadan + Ultimate Guitar ver 2 + IndianGuitarTabs",
-      "url": "https://tabs.ultimate-guitar.com/tab/surya-so-krishnan/naalone-pongenu-narmada-chords-3120929"
-     }
-    }
-   },
-   "notes": [
-    "Capo 2, G shapes (sounds in A). 115 BPM, timed to your MP3 (first beat 0.78 s; bar lines re-checked against the bass and chord changes on 2026-11-12).",
-    "Strumming (your tutorial): keep the hand moving in 16ths and play D D U | D U D | D U D | D U D — 12 strokes, 4 misses. Counted from beat 1 of the bar: D . d u d . D . d u d u D . d u — the tutorial's cycle starts on the & of 2. Accent beat 1 (the heaviest hit in the recording), the & of 2 and beat 4.",
-    "Tutorial strum chart: D-DU | DUDU | DUDU | DUDU — each part is one beat of 16ths, starting on beat 1. Accents (tutorial 3:10–4:11): part 1 first down = beat 1, part 2 second down = & of 2, part 3 second up = a of 3, part 4 first down = beat 4. Beat 1, beat 4 and the & of 2 are also the three hardest guitar hits in the recording.",
-    "Intro strum G ↔ Gsus2 (capo 2; A ↔ Asus2 in the tutorial): keep strumming and lift your index finger on the first up-stroke of part 3, put it back on the last up-stroke of part 4. Gsus2 = 3x0233.",
-    "Intro lick on the B and G strings (capo 2): B 0-2-3-5-3/5p3-2-0, then G 2-2, B 5-5; second time end G 2-2-2, B 2-0.",
-    "'Oh shaanti' lines: Am (1 beat) G (2 beats) D (1 beat), then a full bar of D.",
-    "Hard chords: Bm → Bm7 (x20202) or D/F#; F → Fmaj7 (xx3210)."
-   ],
-   "sources": [
-    {
-     "label": "Naadan Chords (key A, 115 BPM)",
-     "url": "https://www.naadanchords.com/nenjukkul-peidhidum-vaaranam-aayiram"
-    },
-    {
-     "label": "ChordU lesson (A E Bm D F#m)",
-     "url": "https://chordu.com/chords-tabs-nalone-pongenu-nenjukkul-peidhidum-guitar-lead-lesson-surya-son-of-krishnan-vaaranam-aayiram-id_aJZIq3_nkoE"
-    },
-    {
-     "label": "Chordify (Bm A E D)",
-     "url": "https://chordify.net/chords/harris-jayaraj-songs/nenjukkul-peidhidum-chords?version=youtube%3ALSZL8wsHaiY"
-    },
-    {
-     "label": "MJ Music Notes — Telugu version: capo 2, G Em D C Am, 115 BPM, strum D–DUDUD–DUDUDUDU",
-     "url": "https://mjmusicnotes.com/nalone-pongenu-narmada-guitar-chords/"
-    },
-    {
-     "label": "Indian Guitar Tabs forum — original key A, intro/strum notes",
-     "url": "https://www.indianguitartabs.com/chords/threads/naalone-pongenu-narmada-full-song-chords-in-orginal-scale.54697/"
-    },
-    {
-     "label": "Ultimate Guitar ver 2 (key A, A↔Asus2, Telugu lyrics)",
-     "url": "https://tabs.ultimate-guitar.com/tab/surya-so-krishnan/naalone-pongenu-narmada-chords-3120929"
-    },
-    {
-     "label": "IndianGuitarTabs — Telugu thread ('DUDU DUDU DU')",
-     "url": "https://www.indianguitartabs.com/chords/threads/naalone-pongenu-narmada-chords-from-the-telugu-movie-surya-so-krishnan.48747/"
-    },
-    {
-     "label": "Your recording (Naalona Pongenu MP3)",
-     "url": "#"
-    }
-   ],
-   "links": [
-    {
-     "label": "Telugu video (Sony Music South)",
-     "url": "https://www.youtube.com/watch?v=8HyuVJZe5Xk"
-    },
-    {
-     "label": "Lead riff lesson",
-     "url": "https://www.youtube.com/watch?v=aJZIq3_nkoE"
-    }
-   ],
-   "qa": {
-    "g1": true,
-    "g2": true,
-    "g3": true,
-    "g8": true,
-    "g4": true,
-    "g5": true,
-    "g6": true,
-    "g7": true,
-    "top1": 0.858,
-    "top2": 0.977,
-    "bpm_measured": 114.96,
-    "disputed": "Gate 6 scored on the instruments only (Demucs stems): on the full mix the sung melody pulls the A chords towards Asus2 (75.7%). Easy follows MJ Music Notes (no Bm/F); UG ver 2's F#m on chorus lines 2/4 and A–F#m–E in 'Edho okati' not used — the recording plays A and A–D–A. | 2026-11-12 re-check: bar lines were 1 beat late (bass 6x stronger and most chord changes on the old beat 4) — map shifted −1 beat; chart fit 0.47 → 0.61. Reviewed claims: 'Velayentha' G–A–D kept (A heard 2 beats in both pre-choruses, UG/MJ drop it); 'Naathoti raa' Am–C–G kept (no F heard; F belongs to 'Eeme evaro').",
-    "g9": true
-   },
-   "rev": 4,
-   "map": [
-    0.778,
-    17.613,
-    25.972,
-    59.385,
-    78.147,
-    94.842,
-    128.256,
-    153.287,
-    180.431,
-    213.798,
-    234.696,
-    259.727,
-    286.848,
-    320.238,
-    336.934
-   ]
-  }
- ]
+  ]
 }

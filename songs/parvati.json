@@ -1,613 +1,662 @@
 {
- "songbook": 1,
- "songs": [
-  {
-   "artist": "Sadhu Tiwari",
-   "beatsPerBar": 4,
-   "bpm": 86.1,
-   "capo": 1,
-   "firstBeat": 0.906,
-   "from": "Hanuman Ansh",
-   "key": "E♭ (D shapes, capo 1)",
-   "length": "4:45",
-   "notes": [
-    "Capo 1, D shapes (sounds in E♭). 86 BPM, timed to your MP3.",
-    "Chorus: Am → C on “kaay zid kar rahi…”, D – C – Am on “jaake sees pe ganga…”, D – F – G – D on “Bholenath”.",
-    "One-beat chords get one down strum, not the whole pattern.",
-    "Lyrics: open “Parvati — lyrics and chords.txt” in the Lyrics panel.",
-    "D or Dsus2? Measured in your recording: verses = plain D (the F# is there); chorus D bars and the outro = Dsus2 (xx0230 — just lift the finger on the high E string). The singer leans on that note in the choruses.",
-    "Chord changes with the Easy strum (↓ · ↓ ↑ ✕ ↑ ↓ ↑): half-bar changes (C–Am, F–G) switch on the chuck ✕ at beat 3; bar-to-bar changes during the last ↓ ↑ before beat 1; 'Am then C' bars switch right after the first ↓."
-   ],
-   "order": 1,
-   "patterns": {
-    "ring": {
-     "label": "One strum, let ring",
-     "s": "D...............",
-     "src": {
-      "label": "Measured: intro/outro guitar holds the chord"
-     }
-    },
-    "mid": {
-     "label": "Recording feel (Hard pattern)",
-     "s": "..d..u..D..uD..u",
-     "src": {
-      "label": "Measured from your recording"
-     }
-    },
-    "full": {
-     "label": "Recording feel (Hard pattern)",
-     "s": "..d..u..D..uD..u",
-     "src": {
-      "label": "Measured from your recording"
-     }
+  "songbook": 1,
+  "songs": [
+    {
+      "artist": "Sadhu Tiwari",
+      "beatsPerBar": 4,
+      "bpm": 86.1,
+      "capo": 1,
+      "firstBeat": 0.906,
+      "from": "Hanuman Ansh",
+      "key": "E♭ (D shapes, capo 1)",
+      "length": "4:45",
+      "notes": [
+        "Capo 1, D shapes (sounds in E♭). 86 BPM, timed to your MP3.",
+        "Chorus: Am → C on “kaay zid kar rahi…”, D – C – Am on “jaake sees pe ganga…”, D – F – G – D on “Bholenath”.",
+        "One-beat chords get one down strum, not the whole pattern.",
+        "Lyrics: open “Parvati — lyrics and chords.txt” in the Lyrics panel.",
+        "D or Dsus2? Measured in your recording: verses = plain D (the F# is there); chorus D bars and the outro = Dsus2 (xx0230 — just lift the finger on the high E string). The singer leans on that note in the choruses.",
+        "Chord changes with the Easy strum (↓ · ↓ ↑ ✕ ↑ ↓ ↑): half-bar changes (C–Am, F–G) switch on the chuck ✕ at beat 3; bar-to-bar changes during the last ↓ ↑ before beat 1; 'Am then C' bars switch right after the first ↓."
+      ],
+      "order": 1,
+      "patterns": {
+        "ring": {
+          "label": "One strum, let ring",
+          "s": "D...............",
+          "src": {
+            "label": "Measured: intro/outro guitar holds the chord"
+          },
+          "accent": {
+            "slots": [
+              0
+            ],
+            "kind": "suggested",
+            "label": "Single-chord entrance: emphasize the first attack gently; practice anchor, not a recorded accent."
+          }
+        },
+        "mid": {
+          "label": "Recording feel (Hard pattern)",
+          "s": "..d..u..D..uD..u",
+          "src": {
+            "label": "Measured from your recording"
+          },
+          "accent": {
+            "slots": [
+              8,
+              12
+            ],
+            "kind": "documented",
+            "label": "Existing Songbook measurement of your guitar recording: beats 3 and 4."
+          }
+        },
+        "full": {
+          "label": "Recording feel (Hard pattern)",
+          "s": "..d..u..D..uD..u",
+          "src": {
+            "label": "Measured from your recording"
+          },
+          "accent": {
+            "slots": [
+              8,
+              12
+            ],
+            "kind": "documented",
+            "label": "Existing Songbook measurement of your guitar recording: beats 3 and 4."
+          }
+        }
+      },
+      "sources": [
+        {
+          "label": "ChordsFactory / Sagar Roy (capo 1, D C Am A Em F G, strum D UUD UUD DU)",
+          "url": "https://chordsfactory.com/parvati-guitar-chords-hanuman-ansh/"
+        },
+        {
+          "label": "Your Ultimate Guitar sheet (abhishekyadav123)",
+          "url": "#"
+        },
+        {
+          "label": "Your recording (Parvati MP3)",
+          "url": "#"
+        }
+      ],
+      "title": "Parvati",
+      "youtube": "https://www.youtube.com/watch?v=nJlbqQEFYaE",
+      "id": "parvati",
+      "subdiv": 4,
+      "versions": {
+        "simple": {
+          "label": "Easy",
+          "desc": "bibekac's Easy Guitar Lesson chord set (capo 1: D, Am, C, G, F) on your UG sheet's progression, with F played as open Fmaj7 (xx3210) — Easy is open chords only.",
+          "sections": [
+            {
+              "name": "Intro",
+              "feel": "ring",
+              "bars": [
+                "D",
+                "D",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Opening verse",
+              "feel": "mid",
+              "bars": [
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Chorus 1",
+              "feel": "full",
+              "bars": [
+                "Am:1 C:3",
+                "C",
+                "Am:1 C:3",
+                "D",
+                "Am:1 C:3",
+                "D",
+                "D",
+                "C Am",
+                "D",
+                "C Am",
+                "D",
+                "Fmaj7:2 G:2",
+                "D",
+                "D",
+                "C Am",
+                "D",
+                "Fmaj7:2 G:2",
+                "D"
+              ]
+            },
+            {
+              "name": "Verse 1",
+              "feel": "mid",
+              "bars": [
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Chorus 2",
+              "feel": "full",
+              "bars": [
+                "Am:1 C:3",
+                "C",
+                "Am:1 C:3",
+                "D",
+                "D",
+                "D",
+                "C Am",
+                "D",
+                "C Am",
+                "D",
+                "Fmaj7:2 G:2",
+                "D",
+                "D",
+                "C Am",
+                "D",
+                "Fmaj7:2 G:2",
+                "D"
+              ]
+            },
+            {
+              "name": "Verse 2",
+              "feel": "mid",
+              "bars": [
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "C",
+                "G",
+                "G:2 D:2",
+                "D"
+              ]
+            },
+            {
+              "name": "Chorus 3",
+              "feel": "full",
+              "bars": [
+                "Am:1 C:3",
+                "C",
+                "Am:1 C:3",
+                "D",
+                "D",
+                "D",
+                "C Am",
+                "D",
+                "C Am",
+                "D",
+                "Fmaj7:2 G:2",
+                "D",
+                "D",
+                "C Am",
+                "D",
+                "Fmaj7:2 G:2",
+                "D"
+              ]
+            },
+            {
+              "name": "Outro",
+              "feel": "ring",
+              "bars": [
+                "D",
+                "D",
+                "D",
+                "D",
+                "D"
+              ]
+            }
+          ],
+          "src": {
+            "label": "bibekac — Easy Guitar Lesson (chords) + your UG sheet (progression)",
+            "url": "https://www.youtube.com/watch?v=s5DazZFfeFU"
+          }
+        },
+        "intermediate": {
+          "label": "Medium",
+          "desc": "Your Ultimate Guitar sheet, timed to the recording: Am → C, and F → G on “Bholenath” (capo 1).",
+          "sections": [
+            {
+              "name": "Intro",
+              "feel": "ring",
+              "bars": [
+                "D",
+                "D",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Opening verse",
+              "feel": "mid",
+              "bars": [
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Chorus 1",
+              "feel": "full",
+              "bars": [
+                "Am:1 C:3",
+                "C",
+                "Am:1 C:3",
+                "D",
+                "Am:1 C:3",
+                "D",
+                "D",
+                "C Am",
+                "D",
+                "C Am",
+                "D",
+                "F:2 G:2",
+                "D",
+                "D",
+                "C Am",
+                "D",
+                "F:2 G:2",
+                "D"
+              ]
+            },
+            {
+              "name": "Verse 1",
+              "feel": "mid",
+              "bars": [
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Chorus 2",
+              "feel": "full",
+              "bars": [
+                "Am:1 C:3",
+                "C",
+                "Am:1 C:3",
+                "D",
+                "D",
+                "D",
+                "C Am",
+                "D",
+                "C Am",
+                "D",
+                "F:2 G:2",
+                "D",
+                "D",
+                "C Am",
+                "D",
+                "F:2 G:2",
+                "D"
+              ]
+            },
+            {
+              "name": "Verse 2",
+              "feel": "mid",
+              "bars": [
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "C",
+                "G",
+                "G:2 D:2",
+                "D"
+              ]
+            },
+            {
+              "name": "Chorus 3",
+              "feel": "full",
+              "bars": [
+                "Am:1 C:3",
+                "C",
+                "Am:1 C:3",
+                "D",
+                "D",
+                "D",
+                "C Am",
+                "D",
+                "C Am",
+                "D",
+                "F:2 G:2",
+                "D",
+                "D",
+                "C Am",
+                "D",
+                "F:2 G:2",
+                "D"
+              ]
+            },
+            {
+              "name": "Outro",
+              "feel": "ring",
+              "bars": [
+                "D",
+                "D",
+                "D",
+                "D",
+                "D"
+              ]
+            }
+          ],
+          "src": {
+            "label": "Your Ultimate Guitar sheet",
+            "url": "https://tabs.ultimate-guitar.com/tab/misc-soundtrack/hanuman-ansh-parvati-chords-6580607"
+          }
+        },
+        "band": {
+          "label": "Hard",
+          "desc": "ChordsFactory adds Em on “Itne seedhe” (D Em F G D) and A major on “saanp” (both heard in the recording). bibekac's “Dsus2 or D”: the recording plays Dsus2 in the chorus D bars and the outro, plain D in the verses. Dsus2 = xx0230 (lift the high-E finger).",
+          "sections": [
+            {
+              "name": "Intro",
+              "feel": "ring",
+              "bars": [
+                "D",
+                "D",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Opening verse",
+              "feel": "mid",
+              "bars": [
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Chorus 1",
+              "feel": "full",
+              "bars": [
+                "Am:1 C:3",
+                "C",
+                "Am:1 C:3",
+                "Dsus2",
+                "Am:1 C:3",
+                "Dsus2",
+                "Dsus2",
+                "C:2 A:2",
+                "Dsus2",
+                "C:2 A:2",
+                "D:2 Em:2",
+                "F:2 G:2",
+                "Dsus2",
+                "Dsus2",
+                "C:2 A:2",
+                "D:2 Em:2",
+                "F:2 G:2",
+                "Dsus2"
+              ]
+            },
+            {
+              "name": "Verse 1",
+              "feel": "mid",
+              "bars": [
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D"
+              ]
+            },
+            {
+              "name": "Chorus 2",
+              "feel": "full",
+              "bars": [
+                "Am:1 C:3",
+                "C",
+                "Am:1 C:3",
+                "Dsus2",
+                "Dsus2",
+                "Dsus2",
+                "C:2 A:2",
+                "Dsus2",
+                "C:2 A:2",
+                "D:2 Em:2",
+                "F:2 G:2",
+                "Dsus2",
+                "Dsus2",
+                "C:2 A:2",
+                "D:2 Em:2",
+                "F:2 G:2",
+                "Dsus2"
+              ]
+            },
+            {
+              "name": "Verse 2",
+              "feel": "mid",
+              "bars": [
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "D",
+                "C",
+                "G",
+                "G:2 D:2",
+                "D"
+              ]
+            },
+            {
+              "name": "Chorus 3",
+              "feel": "full",
+              "bars": [
+                "Am:1 C:3",
+                "C",
+                "Am:1 C:3",
+                "Dsus2",
+                "Dsus2",
+                "Dsus2",
+                "C:2 A:2",
+                "Dsus2",
+                "C:2 A:2",
+                "D:2 Em:2",
+                "F:2 G:2",
+                "Dsus2",
+                "Dsus2",
+                "C:2 A:2",
+                "D:2 Em:2",
+                "F:2 G:2",
+                "Dsus2"
+              ]
+            },
+            {
+              "name": "Outro",
+              "feel": "ring",
+              "bars": [
+                "Dsus2",
+                "Dsus2",
+                "Dsus2",
+                "Dsus2",
+                "Dsus2"
+              ]
+            }
+          ],
+          "src": {
+            "label": "Sagar Roy / ChordsFactory + bibekac",
+            "url": "https://chordsfactory.com/parvati-guitar-chords-hanuman-ansh/"
+          }
+        }
+      },
+      "strums": [
+        {
+          "label": "Easy — DDU CU DU (C = chuck, mute with the palm), 8ths",
+          "s": "D.DUXUDU",
+          "src": {
+            "label": "bibekac — Easy Guitar Lesson",
+            "url": "https://www.youtube.com/watch?v=s5DazZFfeFU"
+          },
+          "accent": {
+            "slots": [
+              2,
+              6
+            ],
+            "kind": "suggested",
+            "label": "Backbeat emphasis (beats 2 and 4); practice guidance, not a recording transcription.",
+            "url": "https://www.guitarzero2hero.com/lesson/2765/accent-the-2-4-rhythm-exercise"
+          }
+        },
+        {
+          "label": "Medium — D UUD UUD DU, read on 16ths as D · UUD · UUD · DU",
+          "s": "D..U.UD..U.UD.DU",
+          "src": {
+            "label": "Sagar Roy lesson / ChordsFactory",
+            "url": "https://chordsfactory.com/parvati-guitar-chords-hanuman-ansh/"
+          },
+          "accent": {
+            "slots": [
+              5,
+              12
+            ],
+            "kind": "suggested",
+            "label": "Practice backbeat: beat 2 is skipped, so emphasize its next played stroke (2e), plus beat 4.",
+            "url": "https://www.guitarzero2hero.com/lesson/2765/accent-the-2-4-rhythm-exercise"
+          }
+        },
+        {
+          "label": "Hard — the recording's guitar: & of 1, e of 2, 3, a of 3, 4, a of 4 (accents on 3 and 4)",
+          "s": "..d..u..D..uD..u",
+          "src": {
+            "label": "Measured from your recording (guitar stem, Verse 2 / Chorus 2)"
+          },
+          "accent": {
+            "slots": [
+              8,
+              12
+            ],
+            "kind": "documented",
+            "label": "Existing Songbook measurement of your guitar recording: beats 3 and 4."
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "Original song",
+          "url": "https://www.youtube.com/watch?v=nJlbqQEFYaE"
+        },
+        {
+          "label": "bibekac lesson",
+          "url": "https://www.youtube.com/watch?v=s5DazZFfeFU"
+        },
+        {
+          "label": "Sagar Roy lesson",
+          "url": "https://www.youtube.com/watch?v=5EgAqxpCixg"
+        }
+      ],
+      "timeLabel": "4/4 · 16ths",
+      "qa": {
+        "g1": true,
+        "g2": true,
+        "g3": true,
+        "g4": true,
+        "g5": true,
+        "g6": true,
+        "g7": true,
+        "top1": 0.842,
+        "bpm_measured": 86.1,
+        "disputed": "Chorus 1 bar 5: the sheet's Am → C is heard as G in the recording; kept the sheet so the lyrics line up. Old chart (C instead of F → G) scored 81%, the sheet 84%.",
+        "g8": true,
+        "g9": true
+      },
+      "map": [
+        0.906,
+        12.056,
+        31.602,
+        81.827,
+        129.289,
+        176.727,
+        224.189,
+        271.441
+      ],
+      "rev": 4,
+      "startSection": "Opening verse"
     }
-   },
-   "sources": [
-    {
-     "label": "ChordsFactory / Sagar Roy (capo 1, D C Am A Em F G, strum D UUD UUD DU)",
-     "url": "https://chordsfactory.com/parvati-guitar-chords-hanuman-ansh/"
-    },
-    {
-     "label": "Your Ultimate Guitar sheet (abhishekyadav123)",
-     "url": "#"
-    },
-    {
-     "label": "Your recording (Parvati MP3)",
-     "url": "#"
-    }
-   ],
-   "title": "Parvati",
-   "youtube": "https://www.youtube.com/watch?v=nJlbqQEFYaE",
-   "id": "parvati",
-   "subdiv": 4,
-   "versions": {
-    "simple": {
-     "label": "Easy",
-     "desc": "bibekac's Easy Guitar Lesson chord set (capo 1: D, Am, C, G, F) on your UG sheet's progression, with F played as open Fmaj7 (xx3210) — Easy is open chords only.",
-     "sections": [
-      {
-       "name": "Intro",
-       "feel": "ring",
-       "bars": [
-        "D",
-        "D",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Opening verse",
-       "feel": "mid",
-       "bars": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Chorus 1",
-       "feel": "full",
-       "bars": [
-        "Am:1 C:3",
-        "C",
-        "Am:1 C:3",
-        "D",
-        "Am:1 C:3",
-        "D",
-        "D",
-        "C Am",
-        "D",
-        "C Am",
-        "D",
-        "Fmaj7:2 G:2",
-        "D",
-        "D",
-        "C Am",
-        "D",
-        "Fmaj7:2 G:2",
-        "D"
-       ]
-      },
-      {
-       "name": "Verse 1",
-       "feel": "mid",
-       "bars": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Chorus 2",
-       "feel": "full",
-       "bars": [
-        "Am:1 C:3",
-        "C",
-        "Am:1 C:3",
-        "D",
-        "D",
-        "D",
-        "C Am",
-        "D",
-        "C Am",
-        "D",
-        "Fmaj7:2 G:2",
-        "D",
-        "D",
-        "C Am",
-        "D",
-        "Fmaj7:2 G:2",
-        "D"
-       ]
-      },
-      {
-       "name": "Verse 2",
-       "feel": "mid",
-       "bars": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "C",
-        "G",
-        "G:2 D:2",
-        "D"
-       ]
-      },
-      {
-       "name": "Chorus 3",
-       "feel": "full",
-       "bars": [
-        "Am:1 C:3",
-        "C",
-        "Am:1 C:3",
-        "D",
-        "D",
-        "D",
-        "C Am",
-        "D",
-        "C Am",
-        "D",
-        "Fmaj7:2 G:2",
-        "D",
-        "D",
-        "C Am",
-        "D",
-        "Fmaj7:2 G:2",
-        "D"
-       ]
-      },
-      {
-       "name": "Outro",
-       "feel": "ring",
-       "bars": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-       ]
-      }
-     ],
-     "src": {
-      "label": "bibekac — Easy Guitar Lesson (chords) + your UG sheet (progression)",
-      "url": "https://www.youtube.com/watch?v=s5DazZFfeFU"
-     }
-    },
-    "intermediate": {
-     "label": "Medium",
-     "desc": "Your Ultimate Guitar sheet, timed to the recording: Am → C, and F → G on “Bholenath” (capo 1).",
-     "sections": [
-      {
-       "name": "Intro",
-       "feel": "ring",
-       "bars": [
-        "D",
-        "D",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Opening verse",
-       "feel": "mid",
-       "bars": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Chorus 1",
-       "feel": "full",
-       "bars": [
-        "Am:1 C:3",
-        "C",
-        "Am:1 C:3",
-        "D",
-        "Am:1 C:3",
-        "D",
-        "D",
-        "C Am",
-        "D",
-        "C Am",
-        "D",
-        "F:2 G:2",
-        "D",
-        "D",
-        "C Am",
-        "D",
-        "F:2 G:2",
-        "D"
-       ]
-      },
-      {
-       "name": "Verse 1",
-       "feel": "mid",
-       "bars": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Chorus 2",
-       "feel": "full",
-       "bars": [
-        "Am:1 C:3",
-        "C",
-        "Am:1 C:3",
-        "D",
-        "D",
-        "D",
-        "C Am",
-        "D",
-        "C Am",
-        "D",
-        "F:2 G:2",
-        "D",
-        "D",
-        "C Am",
-        "D",
-        "F:2 G:2",
-        "D"
-       ]
-      },
-      {
-       "name": "Verse 2",
-       "feel": "mid",
-       "bars": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "C",
-        "G",
-        "G:2 D:2",
-        "D"
-       ]
-      },
-      {
-       "name": "Chorus 3",
-       "feel": "full",
-       "bars": [
-        "Am:1 C:3",
-        "C",
-        "Am:1 C:3",
-        "D",
-        "D",
-        "D",
-        "C Am",
-        "D",
-        "C Am",
-        "D",
-        "F:2 G:2",
-        "D",
-        "D",
-        "C Am",
-        "D",
-        "F:2 G:2",
-        "D"
-       ]
-      },
-      {
-       "name": "Outro",
-       "feel": "ring",
-       "bars": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-       ]
-      }
-     ],
-     "src": {
-      "label": "Your Ultimate Guitar sheet",
-      "url": "https://tabs.ultimate-guitar.com/tab/misc-soundtrack/hanuman-ansh-parvati-chords-6580607"
-     }
-    },
-    "band": {
-     "label": "Hard",
-     "desc": "ChordsFactory adds Em on “Itne seedhe” (D Em F G D) and A major on “saanp” (both heard in the recording). bibekac's “Dsus2 or D”: the recording plays Dsus2 in the chorus D bars and the outro, plain D in the verses. Dsus2 = xx0230 (lift the high-E finger).",
-     "sections": [
-      {
-       "name": "Intro",
-       "feel": "ring",
-       "bars": [
-        "D",
-        "D",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Opening verse",
-       "feel": "mid",
-       "bars": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Chorus 1",
-       "feel": "full",
-       "bars": [
-        "Am:1 C:3",
-        "C",
-        "Am:1 C:3",
-        "Dsus2",
-        "Am:1 C:3",
-        "Dsus2",
-        "Dsus2",
-        "C:2 A:2",
-        "Dsus2",
-        "C:2 A:2",
-        "D:2 Em:2",
-        "F:2 G:2",
-        "Dsus2",
-        "Dsus2",
-        "C:2 A:2",
-        "D:2 Em:2",
-        "F:2 G:2",
-        "Dsus2"
-       ]
-      },
-      {
-       "name": "Verse 1",
-       "feel": "mid",
-       "bars": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D"
-       ]
-      },
-      {
-       "name": "Chorus 2",
-       "feel": "full",
-       "bars": [
-        "Am:1 C:3",
-        "C",
-        "Am:1 C:3",
-        "Dsus2",
-        "Dsus2",
-        "Dsus2",
-        "C:2 A:2",
-        "Dsus2",
-        "C:2 A:2",
-        "D:2 Em:2",
-        "F:2 G:2",
-        "Dsus2",
-        "Dsus2",
-        "C:2 A:2",
-        "D:2 Em:2",
-        "F:2 G:2",
-        "Dsus2"
-       ]
-      },
-      {
-       "name": "Verse 2",
-       "feel": "mid",
-       "bars": [
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "D",
-        "C",
-        "G",
-        "G:2 D:2",
-        "D"
-       ]
-      },
-      {
-       "name": "Chorus 3",
-       "feel": "full",
-       "bars": [
-        "Am:1 C:3",
-        "C",
-        "Am:1 C:3",
-        "Dsus2",
-        "Dsus2",
-        "Dsus2",
-        "C:2 A:2",
-        "Dsus2",
-        "C:2 A:2",
-        "D:2 Em:2",
-        "F:2 G:2",
-        "Dsus2",
-        "Dsus2",
-        "C:2 A:2",
-        "D:2 Em:2",
-        "F:2 G:2",
-        "Dsus2"
-       ]
-      },
-      {
-       "name": "Outro",
-       "feel": "ring",
-       "bars": [
-        "Dsus2",
-        "Dsus2",
-        "Dsus2",
-        "Dsus2",
-        "Dsus2"
-       ]
-      }
-     ],
-     "src": {
-      "label": "Sagar Roy / ChordsFactory + bibekac",
-      "url": "https://chordsfactory.com/parvati-guitar-chords-hanuman-ansh/"
-     }
-    }
-   },
-   "strums": [
-    {
-     "label": "Easy — DDU CU DU (C = chuck, mute with the palm), 8ths",
-     "s": "D.DUXUDU",
-     "src": {
-      "label": "bibekac — Easy Guitar Lesson",
-      "url": "https://www.youtube.com/watch?v=s5DazZFfeFU"
-     }
-    },
-    {
-     "label": "Medium — D UUD UUD DU, read on 16ths as D · UUD · UUD · DU",
-     "s": "D..U.UD..U.UD.DU",
-     "src": {
-      "label": "Sagar Roy lesson / ChordsFactory",
-      "url": "https://chordsfactory.com/parvati-guitar-chords-hanuman-ansh/"
-     }
-    },
-    {
-     "label": "Hard — the recording's guitar: & of 1, e of 2, 3, a of 3, 4, a of 4 (accents on 3 and 4)",
-     "s": "..d..u..D..uD..u",
-     "src": {
-      "label": "Measured from your recording (guitar stem, Verse 2 / Chorus 2)"
-     }
-    }
-   ],
-   "links": [
-    {
-     "label": "Original song",
-     "url": "https://www.youtube.com/watch?v=nJlbqQEFYaE"
-    },
-    {
-     "label": "bibekac lesson",
-     "url": "https://www.youtube.com/watch?v=s5DazZFfeFU"
-    },
-    {
-     "label": "Sagar Roy lesson",
-     "url": "https://www.youtube.com/watch?v=5EgAqxpCixg"
-    }
-   ],
-   "timeLabel": "4/4 · 16ths",
-   "qa": {
-    "g1": true,
-    "g2": true,
-    "g3": true,
-    "g4": true,
-    "g5": true,
-    "g6": true,
-    "g7": true,
-    "top1": 0.842,
-    "bpm_measured": 86.1,
-    "disputed": "Chorus 1 bar 5: the sheet's Am → C is heard as G in the recording; kept the sheet so the lyrics line up. Old chart (C instead of F → G) scored 81%, the sheet 84%.",
-    "g8": true,
-    "g9": true
-   },
-   "map": [
-    0.906,
-    12.056,
-    31.602,
-    81.827,
-    129.289,
-    176.727,
-    224.189,
-    271.441
-   ],
-   "rev": 4,
-   "startSection": "Opening verse"
-  }
- ]
+  ]
 }
